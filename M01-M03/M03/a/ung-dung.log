@@ -1,0 +1,6 @@
+2026-12-30T01:00:00.000Z INFO  bao-cao start n=30000
+2026-12-30T01:00:00.004Z INFO  GET /orders?date=2026-12-29
+2026-12-30T01:00:00.180Z WARN  GET /orders slow response, connection reused=false
+2026-12-30T01:00:00.304Z INFO  GET /orders 200 rows=30000
+2026-12-30T01:00:01.112Z INFO  bao-cao done soDon=29950
+2026-12-30T01:00:01.113Z WARN  bao-cao took 1113ms, budget 500ms

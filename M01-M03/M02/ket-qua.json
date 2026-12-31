@@ -1,0 +1,62 @@
+[
+ {
+  "phan": "ma-giam-gia",
+  "status": "done",
+  "commit": "b04482b",
+  "tests": {
+   "pass": 12,
+   "fail": 0
+  },
+  "token": 62965,
+  "giay": 43.4,
+  "assumptions": [
+   "tong và loai được kiểm trước mọi điều kiện khác",
+   "toiThieu, toiDa, hetHan là null thì coi như không có",
+   "Không kiểm giaTri sai vì yêu cầu không nói",
+   "hetHan không đọc được thì mã không dùng được"
+  ]
+ },
+ {
+  "phan": "phi-giao",
+  "status": "done",
+  "commit": "38e38e6",
+  "tests": {
+   "pass": 7,
+   "fail": 0
+  },
+  "token": 61078,
+  "giay": 31.3,
+  "assumptions": [
+   "Ưu đãi áp dụng cho toàn bộ phí, gồm cả phần thêm theo cân nặng",
+   "Không ném lỗi khi tong sai vì yêu cầu không nói",
+   "Infinity gram thì ném TypeError"
+  ]
+ },
+ {
+  "phan": "xuat-csv",
+  "status": "done",
+  "commit": "e7cce8f",
+  "tests": {
+   "pass": 10,
+   "fail": 0
+  },
+  "token": 60954,
+  "giay": 28.4,
+  "assumptions": [
+   "Tên cột cũng theo luật bọc như ô dữ liệu",
+   "Thêm dấu nháy đơn trước, rồi mới bọc nháy kép",
+   "Chỉ chặn đúng 4 ký tự ở vị trí đầu"
+  ]
+ },
+ {
+  "phan": "mốc so sánh: một agent làm cả ba",
+  "status": "done",
+  "commit": "2997273",
+  "tests": {
+   "pass": 26,
+   "fail": 0
+  },
+  "token": 66116,
+  "giay": 55.7
+ }
+]

@@ -1,0 +1,35 @@
+# Nhiều agent làm việc cùng lúc (M01–M03)
+
+Repo mẫu có 3 phần độc lập: mã giảm giá, phí giao hàng, xuất CSV. Các agent là phiên Claude thật chạy song song.
+
+## M01. Chạy song song
+
+Mỗi agent một git worktree và một branch: `agent/ma-giam-gia`, `agent/phi-giao`, `agent/xuat-csv`. Không file nào bị hai agent cùng sửa. Một người gộp cả ba vào `main`, không xung đột (`M01-nhat-ky-git.txt`). Các branch nằm ở repo [demo-don-hang](https://github.com/CHIMAI-A/demo-don-hang).
+
+| | 3 agent song song | 1 agent làm cả ba |
+|---|---|---|
+| Bài kiểm ẩn (viết trước khi giao việc) | 22/22 | 22/22 |
+| Lỗi tìm thêm khi so hai bản | 0 | 2 |
+| Token, theo số Claude Code báo | 184.997 | 66.116 |
+| Thời gian | 43 giây (agent lâu nhất) | 56 giây |
+
+Tốn gấp 2,8 lần token để nhanh hơn 12 giây. Mới đo một lần, nên chưa kết luận được bản nhiều agent tốt hơn. Với việc nhỏ như thế này, một agent là đủ.
+
+## M02. Phiếu giao việc
+
+`M02/phieu-giao-viec.md`: mục tiêu, lý do, phạm vi, đầu vào, công cụ, đầu ra, điều kiện dừng. `M02/ket-qua.json` là báo cáo thật của ba agent. Người gộp kiểm lại: đúng file được phép, test chạy lại đạt.
+
+## M03. Hai kết quả khác nhau
+
+Chi tiết ở `M03/quyet-dinh.md`.
+
+## Chọn cách phối hợp
+
+Dùng một người điều phối và các worker độc lập, vì ba phần không phụ thuộc nhau và cần một nơi chịu trách nhiệm gộp. Dự tính tốn khoảng 3 lần token vì có 3 worker, đo được 2,8 lần. Bài của Anthropic nêu mức khoảng 15 lần so với chat cho hệ nhiều agent, và nói phần lớn việc viết code không hợp để chia nhỏ.
+
+**MCP và A2A:** MCP nối một agent với tool và dữ liệu của nó. A2A nối các agent độc lập với nhau. Bài này không cần A2A. Tin nhắn từ agent khác là dữ liệu chưa tin được, nên mọi báo cáo đều được kiểm lại bằng git và test.
+
+## Nguồn (đọc ngày 31/12/2026)
+
+- [Multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system)
+- [A2A and MCP](https://a2a-protocol.org/latest/topics/a2a-and-mcp/)
