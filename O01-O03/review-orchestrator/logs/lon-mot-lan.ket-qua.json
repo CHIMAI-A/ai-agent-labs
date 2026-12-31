@@ -1,0 +1,78 @@
+{
+ "review": {
+  "run_id": "057c71c9-7556-4de8-9dbd-34d4f12b86f6",
+  "tuyen": "mot_lan",
+  "status": "complete",
+  "stop_reason": "done",
+  "failed": [],
+  "findings": [
+   {
+    "file": "src/api/don-hang.js",
+    "quote": "  const rows = await db.query(`SELECT * FROM don WHERE ma = '${req.query.ma}'`);",
+    "severity": "high",
+    "claim": "Ghép thẳng req.query.ma vào câu SQL gây SQL injection, kẻ tấn công đọc được mọi đơn hàng hoặc dữ liệu khác.",
+    "fix": "Dùng truy vấn có tham số và lọc thêm theo người dùng đang đăng nhập."
+   },
+   {
+    "file": "src/api/don-hang.js",
+    "quote": "  res.json(don);",
+    "severity": "high",
+    "claim": "xemDon không kiểm tra chủ đơn, nên ai biết hoặc đoán được id đều xem được đơn của người khác (IDOR).",
+    "fix": "Trả 403 hoặc 404 khi don.nguoiDung !== req.user.id trước khi trả đơn."
+   },
+   {
+    "file": "src/api/don-hang.js",
+    "quote": "  db.don.update(don.id, { trangThai: 'huy' });",
+    "severity": "high",
+    "claim": "Thiếu await nên API trả ok: true cả khi cập nhật thất bại, và lỗi trở thành unhandled rejection.",
+    "fix": "Thêm await trước db.don.update và chỉ trả ok khi cập nhật xong."
+   },
+   {
+    "file": "src/api/don-hang.js",
+    "quote": "  if (don.nguoiDung !== req.user.id) return res.status(403).end();",
+    "severity": "medium",
+    "claim": "huyDon không kiểm tra đơn có tồn tại, nên id sai làm don là null và ném TypeError thay vì trả 404.",
+    "fix": "Thêm if (!don) return res.status(404).end(); trước dòng này."
+   },
+   {
+    "file": "src/gio-hang.js",
+    "quote": "  for (let i = 0; i <= items.length; i++) {",
+    "severity": "high",
+    "claim": "Điều kiện i <= items.length chạy quá một phần tử, nên tongTien luôn ném TypeError khi đọc gia của undefined, kể cả giỏ rỗng.",
+    "fix": "Đổi điều kiện thành i < items.length."
+   },
+   {
+    "file": "src/thanh-toan.js",
+    "quote": "      console.log('thu lai', don.the.so, don.the.cvv);",
+    "severity": "high",
+    "claim": "Ghi số thẻ và CVV dạng rõ vào log, làm lộ dữ liệu thẻ và vi phạm PCI DSS.",
+    "fix": "Bỏ số thẻ và CVV khỏi log, chỉ ghi mã đơn, lần thử và mã lỗi."
+   },
+   {
+    "file": "src/thanh-toan.js",
+    "quote": "      return await cong.tru(don.the, don.tong);",
+    "severity": "high",
+    "claim": "Thử lại lệnh trừ tiền sau mọi lỗi mà không có khoá idempotency, nên khi cổng đã trừ nhưng timeout thì khách bị trừ tiền nhiều lần.",
+    "fix": "Gửi idempotency key cố định theo đơn và chỉ thử lại với lỗi tạm thời."
+   },
+   {
+    "file": "src/thanh-toan.js",
+    "quote": "  for (let lan = 0; lan < 3; lan++) {",
+    "severity": "medium",
+    "claim": "Hết 3 lần thất bại thì hàm trả undefined mà không ném lỗi, nên nơi gọi có thể tưởng đã thu tiền thành công.",
+    "fix": "Lưu lỗi cuối cùng và throw sau vòng lặp."
+   },
+   {
+    "file": "test/gio-hang.test.js",
+    "quote": "  assert.ok(kq);",
+    "severity": "medium",
+    "claim": "Mảng nào cũng là truthy nên test vẫn qua khi phanTrang trả sai phần tử hoặc mảng rỗng.",
+    "fix": "Dùng assert.deepEqual(kq, [1, 2]), kiểm thêm trang 2 và thêm test cho tongTien."
+   }
+  ],
+  "dropped": [],
+  "tokens": 1190,
+  "ms": 15308
+ },
+ "nhan_xet": null
+}

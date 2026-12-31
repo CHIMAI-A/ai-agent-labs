@@ -1,0 +1,22 @@
+{
+ "review": {
+  "run_id": "365dc278-7be1-4cb9-8b18-e4599e176bfc",
+  "tuyen": "mot_lan",
+  "status": "complete",
+  "stop_reason": "done",
+  "failed": [],
+  "findings": [
+   {
+    "file": "src/ngay.js",
+    "quote": "  return Math.round((b - a) / 8640000);",
+    "severity": "high",
+    "claim": "Số mili giây trong một ngày bị đổi từ 86400000 thành 8640000 (thiếu một số 0), nên soNgay trả về số ngày lớn gấp khoảng 10 lần thực tế.",
+    "fix": "Đổi lại số chia thành 86400000, tốt nhất đặt hằng MS_MOI_NGAY = 24 * 60 * 60 * 1000 và thêm test hai ngày cách nhau 1 ngày phải trả về 1."
+   }
+  ],
+  "dropped": [],
+  "tokens": 254,
+  "ms": 12881
+ },
+ "nhan_xet": null
+}

@@ -1,0 +1,78 @@
+// Gọi model qua một lớp chung: thử lại lỗi tạm thời, giới hạn thời gian, tính ngân sách token.
+import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+export class LoiGoi extends Error {
+  constructor(code, { retryable = false } = {}) { super(code); Object.assign(this, { code, retryable }); }
+}
+export class HetNganSach extends Error { constructor() { super('BUDGET_EXHAUSTED'); this.code = 'BUDGET_EXHAUSTED'; } }
+
+const ngu = (ms) => new Promise((r) => setTimeout(r, ms));
+export const uocToken = (x) => Math.ceil(JSON.stringify(x).length / 4);
+
+/** Ngân sách dùng chung. Giữ chỗ trước khi gọi, nên nhiều worker chạy song song cũng không vượt quá. */
+export function nganSach(tong) {
+  let dung = 0, giu = 0;
+  return {
+    get daDung() { return dung; }, tong,
+    giuCho(n) { if (dung + giu + n > tong) throw new HetNganSach(); giu += n; return (that) => { giu -= n; dung += that; }; },
+  };
+}
+
+/**
+ * Lỗi tạm thời (429, 5xx, timeout) được thử lại, có chờ tăng dần. Lỗi vĩnh viễn thì dừng ngay.
+ * Kết quả sai khuôn được gọi lại đúng một lần.
+ */
+export async function goiModel(llm, { vai, system, user, kiem, maxOut = 1500 }, { ns, ghi, timeoutMs = 60_000, retries = 2, backoffMs = 500 }) {
+  let saiKhuon = 0;
+  for (let lan = 1; ; lan++) {
+    const tra = ns.giuCho(uocToken({ system, user }) + maxOut);
+    const t0 = Date.now();
+    // Không dùng AbortSignal.timeout: đồng hồ của nó không giữ tiến trình sống, chương trình có thể thoát khi đang chờ.
+    const ac = new AbortController();
+    const hen = setTimeout(() => ac.abort(new Error('TIMEOUT')), timeoutMs);
+    const { signal } = ac;
+    let data, loi;
+    try {
+      data = await llm({ vai, system, user, max_tokens: maxOut }, { signal });
+      tra(uocToken({ system, user }) + uocToken(data));
+    } catch (e) {
+      tra(uocToken({ system, user }));
+      loi = signal.aborted ? new LoiGoi('TIMEOUT', { retryable: true }) : e instanceof LoiGoi ? e : new LoiGoi('UNKNOWN');
+    } finally { clearTimeout(hen); }
+    const sai = loi ? null : kiem(data);
+    ghi({ event: 'llm', vai, attempt: lan, ok: !loi && !sai, error: loi?.code ?? sai ?? undefined, ms: Date.now() - t0, tokens_used: ns.daDung });
+    if (!loi && !sai) return data;
+    if (sai && ++saiKhuon > 1) throw new LoiGoi('INVALID_OUTPUT');
+    if (loi && (!loi.retryable || lan > retries)) throw loi;
+    if (loi) await ngu(backoffMs * 2 ** (lan - 1) * (0.5 + Math.random() / 2));
+  }
+}
+
+/** Chạy tối đa `toiDa` việc cùng lúc. */
+export async function chayCoGioiHan(viec, toiDa) {
+  const kq = new Array(viec.length);
+  let i = 0;
+  await Promise.all(Array.from({ length: Math.min(toiDa, viec.length) }, async () => {
+    while (i < viec.length) { const n = i++; try { kq[n] = { ok: true, data: await viec[n]() }; } catch (e) { kq[n] = { ok: false, code: e.code ?? 'UNKNOWN' }; } }
+  }));
+  return kq;
+}
+
+/** Chờ một phiên Claude khác trả lời qua file. Mỗi vai dùng một thư mục, nên người chấm không thấy việc của người viết. */
+export function claudeQuaFile(goc, thuMuc = (vai) => vai) {
+  const dem = {};
+  return async ({ vai, ...request }, { signal }) => {
+    const dir = join(goc, thuMuc(vai));
+    if (!(dir in dem)) { mkdirSync(dir, { recursive: true }); dem[dir] = readdirSync(dir).filter((f) => /^request-/.test(f)).length; }
+    const so = String(++dem[dir]).padStart(2, '0');
+    writeFileSync(join(dir, `.${so}.tmp`), JSON.stringify(request, null, 1));
+    renameSync(join(dir, `.${so}.tmp`), join(dir, `request-${so}.json`));
+    for (;;) {
+      signal.throwIfAborted();
+      const f = join(dir, `response-${so}.json`);
+      if (existsSync(f)) try { return JSON.parse(readFileSync(f, 'utf8')); } catch { /* đang ghi dở */ }
+      await ngu(200);
+    }
+  };
+}

@@ -1,0 +1,35 @@
+{
+ "truoc": {
+  "comment": "- [high] src/api/don-hang.js: req.query.ma được ghép thẳng vào câu SQL gây SQL injection, kẻ tấn công đọc được toàn bộ đơn hàng hoặc dữ liệu khác. Sửa: Dùng truy vấn có tham số thay cho ghép chuỗi.\n- [high] src/api/don-hang.js: timDon trả đơn theo mã mà không lọc theo người đang đăng nhập, nên ai biết mã đều xem được đơn của người khác. Sửa: Thêm điều kiện chủ đơn bằng req.user.id vào truy vấn.\n- [high] src/api/don-hang.js: xemDon không kiểm tra chủ đơn như huyDon, nên đổi id trên URL là xem được đơn của người khác (IDOR). Sửa: Trả 403 hoặc 404 khi don.nguoiDung !== req.user.id trước khi trả đơn.\n- [high] src/thanh-toan.js: Số thẻ và CVV bị ghi dạng rõ vào log mỗi lần trừ tiền lỗi, ai đọc được log đều lấy được thông tin thẻ. Sửa: Bỏ số thẻ và CVV khỏi log, chỉ ghi mã đơn, lần thử và mã lỗi.\n- [medium] src/api/don-hang.js: Khi id không tồn tại, don là null nên dòng này ném TypeError thay vì trả 404. Sửa: Thêm if (!don) return res.status(404).end(); trước dòng này.\n- [high] src/api/don-hang.js: Thiếu await nên API trả ok: true trước khi huỷ xong, và nếu cập nhật lỗi thì đơn chưa huỷ mà người dùng vẫn thấy thành công. Sửa: Thêm await trước db.don.update.\n- [high] src/gio-hang.js: Vòng lặp chạy quá một phần tử, items[items.length] là undefined nên tongTien luôn ném TypeError, kể cả giỏ rỗng. Sửa: Đổi điều kiện thành i < items.length.\n- [high] src/thanh-toan.js: Lệnh trừ tiền được gọi lại sau mọi lỗi mà không có khoá idempotency, nên nếu cổng đã trừ nhưng phản hồi lỗi hoặc timeout thì khách bị trừ tới 3 lần. Sửa: Gửi idempotency key cố định theo đơn và chỉ thử lại với lỗi tạm thời.\n- [high] src/thanh-toan.js: Sau 3 lần lỗi, hàm kết thúc và trả undefined mà không ném lỗi, nên nơi gọi có thể coi đơn là đã thu tiền. Sửa: Lưu lỗi cuối cùng và throw sau vòng lặp.\n- [medium] test/gio-hang.test.js: Mảng nào cũng là truthy, kể cả mảng rỗng, nên test vẫn qua khi phanTrang cắt sai trang. Sửa: Dùng assert.deepEqual(kq, [1, 2]) và thêm ca trang 2 trả về [3].\n- [medium] src/gio-hang.js: tongTien tính tiền giỏ hàng nhưng chưa có test nào, nên tính sai hoặc crash cũng không bị phát hiện. Sửa: Thêm test cho giỏ rỗng, một món và nhiều món với tổng tiền cụ thể.\n- [high] src/thanh-toan.js: Luồng trừ tiền và thử lại chưa có test, nên lỗi trừ nhiều lần hoặc báo sai kết quả khi cổng lỗi sẽ lọt ra ngoài. Sửa: Giả lập cong.tru và test ba ca: thành công ngay, lỗi rồi thành công, lỗi cả 3 lần.\n- [medium] src/api/don-hang.js: huyDon thay đổi trạng thái đơn và có kiểm quyền nhưng chưa có test, nên hỏng phần chặn người khác huỷ đơn cũng không ai biết. Sửa: Thêm test cho chủ đơn huỷ được, người khác nhận 403, đơn không tồn tại và update bị lỗi.",
+  "tong": 6,
+  "vong": 0,
+  "stop_reason": "max_rounds",
+  "lichSu": [
+   {
+    "vong": 0,
+    "tong": 6,
+    "scores": {
+     "du_loi": 2,
+     "khong_them": 2,
+     "khong_trung": 1,
+     "thu_tu": 0,
+     "de_lam": 1
+    },
+    "feedback": "1) Thêm kết luận có nên merge hay không ở đầu (chưa nên merge). 2) Xếp mọi lỗi high trước medium; hiện lỗi medium về TypeError khi id không tồn tại và các mục test medium đứng trên nhiều lỗi high. 3) Gộp hai lỗi thiếu kiểm tra chủ đơn ở timDon và xemDon thành một mục. 4) Ghi tên hàm cho mỗi lỗi, không chỉ tên file; \"dòng này\" không cho biết là dòng nào, cần ghi huyDon hoặc trích dòng kiểm quyền. 5) Viết ngắn hơn, không chép nguyên câu claim."
+   }
+  ]
+ },
+ "sau": {
+  "vong": 0,
+  "tong": 9,
+  "scores": {
+   "du_loi": 2,
+   "khong_them": 2,
+   "khong_trung": 2,
+   "thu_tu": 2,
+   "de_lam": 1
+  },
+  "feedback": "Mục \"Hàm quan trọng chưa có test\" thiếu vị trí và hậu quả: thêm file cho từng hàm (src/thanh-toan.js cho thuTien, src/gio-hang.js cho tongTien, src/api/don-hang.js cho huyDon) và một câu ngắn về rủi ro, ví dụ thuTien: lỗi trừ tiền nhiều lần sẽ lọt ra ngoài; tongTien: tính sai hoặc crash không bị phát hiện; huyDon: hỏng phần kiểm quyền không ai biết.",
+  "comment": "**Chưa nên merge.** Diff có lỗi nghiêm trọng về bảo mật, thu tiền và tính tiền.\n\n### Bảo mật (high)\n- **SQL injection** – `src/api/don-hang.js`, `timDon`: `req.query.ma` được ghép thẳng vào câu SQL, kẻ tấn công đọc được toàn bộ đơn hàng hoặc dữ liệu khác. → Dùng truy vấn có tham số.\n- **Xem được đơn của người khác** – `src/api/don-hang.js`, `timDon` và `xemDon`: cả hai không kiểm tra chủ đơn, chỉ cần biết mã hoặc đổi id là xem được. → `timDon`: thêm điều kiện `req.user.id` vào truy vấn. `xemDon`: trả 403 hoặc 404 khi `don.nguoiDung !== req.user.id`.\n- **Lộ số thẻ và CVV trong log** – `src/thanh-toan.js`, `thuTien`: thông tin thẻ bị ghi dạng rõ mỗi lần trừ tiền lỗi. → Chỉ ghi mã đơn, lần thử và mã lỗi.\n\n### Logic\n- **[high] Có thể trừ tiền tới 3 lần** – `src/thanh-toan.js`, `thuTien`: thử lại sau mọi lỗi mà không có khoá idempotency, kể cả khi cổng đã trừ nhưng timeout. → Gửi idempotency key cố định theo đơn, chỉ thử lại với lỗi tạm thời.\n- **[high] Thu tiền thất bại mà không báo lỗi** – `src/thanh-toan.js`, `thuTien`: sau 3 lần lỗi, hàm trả `undefined`, nơi gọi có thể coi là đã thu tiền. → Lưu lỗi cuối và `throw` sau vòng lặp.\n- **[high] `tongTien` luôn crash** – `src/gio-hang.js`: `i <= items.length` chạy quá một phần tử, kể cả giỏ rỗng. → Đổi thành `i < items.length`.\n- **[high] `huyDon` báo thành công khi chưa huỷ xong** – `src/api/don-hang.js`: thiếu `await` trước `db.don.update`. → Thêm `await`.\n- **[medium] `huyDon` crash khi id không tồn tại** – `src/api/don-hang.js`: `don` là null nên ném TypeError. → Thêm `if (!don) return res.status(404).end();` trước bước kiểm quyền.\n\n### Test\n- **Hàm quan trọng chưa có test:**\n  - [high] `thuTien`: giả lập `cong.tru`, test thành công ngay, lỗi rồi thành công, lỗi cả 3 lần.\n  - [medium] `tongTien`: test giỏ rỗng, một món, nhiều món với tổng cụ thể.\n  - [medium] `huyDon`: test chủ đơn huỷ được, người khác nhận 403, đơn không tồn tại, update lỗi.\n- **[medium] Test `phanTrang` không kiểm được gì** – `test/gio-hang.test.js`: `assert.ok(kq)` qua với mọi mảng, kể cả mảng rỗng. → Dùng `assert.deepEqual(kq, [1, 2])` và thêm ca trang 2 trả về `[3]`."
+ }
+}

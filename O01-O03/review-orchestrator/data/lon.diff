@@ -1,0 +1,62 @@
+--- a/src/api/don-hang.js
++++ b/src/api/don-hang.js
+@@ -10,6 +10,21 @@
+ import { db } from '../db.js';
++
++export async function timDon(req, res) {
++  const rows = await db.query(`SELECT * FROM don WHERE ma = '${req.query.ma}'`);
++  res.json(rows);
++}
++
++export async function xemDon(req, res) {
++  const don = await db.don.findById(req.params.id);
++  if (!don) return res.status(404).end();
++  res.json(don);
++}
++
++export async function huyDon(req, res) {
++  const don = await db.don.findById(req.params.id);
++  if (don.nguoiDung !== req.user.id) return res.status(403).end();
++  db.don.update(don.id, { trangThai: 'huy' });
++  res.json({ ok: true });
++}
+--- a/src/gio-hang.js
++++ b/src/gio-hang.js
+@@ -1,4 +1,16 @@
++export function tongTien(items) {
++  let tong = 0;
++  for (let i = 0; i <= items.length; i++) {
++    tong += items[i].gia * items[i].soLuong;
++  }
++  return tong;
++}
++
++export function phanTrang(items, trang, kichThuoc = 20) {
++  const dau = (trang - 1) * kichThuoc;
++  return items.slice(dau, dau + kichThuoc);
++}
+--- a/src/thanh-toan.js
++++ b/src/thanh-toan.js
+@@ -5,6 +5,17 @@
+ import { cong } from './cong.js';
++
++export async function thuTien(don) {
++  for (let lan = 0; lan < 3; lan++) {
++    try {
++      return await cong.tru(don.the, don.tong);
++    } catch (e) {
++      console.log('thu lai', don.the.so, don.the.cvv);
++    }
++  }
++}
+--- a/test/gio-hang.test.js
++++ b/test/gio-hang.test.js
+@@ -0,0 +1,8 @@
++import { test } from 'node:test';
++import assert from 'node:assert/strict';
++import { phanTrang } from '../src/gio-hang.js';
++
++test('phan trang', () => {
++  const kq = phanTrang([1, 2, 3], 1, 2);
++  assert.ok(kq);
++});

@@ -1,0 +1,125 @@
+{
+ "review": {
+  "run_id": "3186b551-b59c-4e21-9404-545140a6c7a7",
+  "tuyen": "orchestrator",
+  "status": "partial",
+  "stop_reason": "HTTP_503",
+  "failed": [
+   "kiem_thu"
+  ],
+  "findings": [
+   {
+    "file": "src/api/don-hang.js",
+    "quote": "  const rows = await db.query(`SELECT * FROM don WHERE ma = '${req.query.ma}'`);",
+    "severity": "high",
+    "claim": "req.query.ma được ghép thẳng vào câu SQL gây SQL injection, kẻ tấn công đọc được toàn bộ đơn hàng hoặc dữ liệu khác.",
+    "fix": "Dùng truy vấn có tham số thay cho ghép chuỗi.",
+    "worker": "bao_mat"
+   },
+   {
+    "file": "src/api/don-hang.js",
+    "quote": "  res.json(rows);",
+    "severity": "high",
+    "claim": "timDon trả đơn theo mã mà không lọc theo người đang đăng nhập, nên ai biết mã đều xem được đơn của người khác.",
+    "fix": "Thêm điều kiện chủ đơn bằng req.user.id vào truy vấn.",
+    "worker": "bao_mat"
+   },
+   {
+    "file": "src/api/don-hang.js",
+    "quote": "  res.json(don);",
+    "severity": "high",
+    "claim": "xemDon không kiểm tra chủ đơn, nên đổi id trên URL là xem được đơn của người khác (IDOR).",
+    "fix": "Trả 403 hoặc 404 khi don.nguoiDung !== req.user.id trước khi trả đơn.",
+    "worker": "bao_mat"
+   },
+   {
+    "file": "src/thanh-toan.js",
+    "quote": "      console.log('thu lai', don.the.so, don.the.cvv);",
+    "severity": "high",
+    "claim": "Số thẻ và CVV bị ghi dạng rõ vào log mỗi lần trừ tiền lỗi, ai đọc được log đều lấy được thông tin thẻ.",
+    "fix": "Bỏ số thẻ và CVV khỏi log, chỉ ghi mã đơn, lần thử và mã lỗi.",
+    "worker": "bao_mat"
+   },
+   {
+    "file": "src/api/don-hang.js",
+    "quote": "  if (don.nguoiDung !== req.user.id) return res.status(403).end();",
+    "severity": "medium",
+    "claim": "Khi id không tồn tại, don là null nên dòng này ném TypeError thay vì trả 404.",
+    "fix": "Thêm if (!don) return res.status(404).end(); trước dòng này.",
+    "worker": "dung_sai"
+   },
+   {
+    "file": "src/api/don-hang.js",
+    "quote": "  db.don.update(don.id, { trangThai: 'huy' });",
+    "severity": "high",
+    "claim": "Thiếu await nên API trả ok: true trước khi huỷ xong, và nếu cập nhật lỗi thì đơn chưa huỷ mà người dùng vẫn thấy thành công.",
+    "fix": "Thêm await trước db.don.update.",
+    "worker": "dung_sai"
+   },
+   {
+    "file": "src/gio-hang.js",
+    "quote": "  for (let i = 0; i <= items.length; i++) {",
+    "severity": "high",
+    "claim": "Vòng lặp chạy quá một phần tử, items[items.length] là undefined nên tongTien luôn ném TypeError, kể cả giỏ rỗng.",
+    "fix": "Đổi điều kiện thành i < items.length.",
+    "worker": "dung_sai"
+   },
+   {
+    "file": "src/thanh-toan.js",
+    "quote": "      return await cong.tru(don.the, don.tong);",
+    "severity": "high",
+    "claim": "Lệnh trừ tiền được gọi lại sau mọi lỗi mà không có khoá idempotency, nên nếu cổng đã trừ nhưng phản hồi lỗi hoặc timeout thì khách bị trừ tới 3 lần.",
+    "fix": "Gửi idempotency key cố định theo đơn và chỉ thử lại với lỗi tạm thời.",
+    "worker": "dung_sai"
+   },
+   {
+    "file": "src/thanh-toan.js",
+    "quote": "  for (let lan = 0; lan < 3; lan++) {",
+    "severity": "high",
+    "claim": "Sau 3 lần lỗi, hàm trả undefined mà không ném lỗi, nên nơi gọi có thể coi đơn là đã thu tiền.",
+    "fix": "Lưu lỗi cuối cùng và throw sau vòng lặp.",
+    "worker": "dung_sai"
+   }
+  ],
+  "dropped": [],
+  "plan": [
+   {
+    "name": "bao_mat",
+    "focus": "Xem câu SQL trong timDon, kiểm quyền chủ đơn ở timDon, xemDon, huyDon (src/api/don-hang.js) và dòng console.log thông tin thẻ trong thuTien (src/thanh-toan.js).",
+    "why": "Diff thêm API nhận dữ liệu người dùng, trả dữ liệu đơn hàng và xử lý thông tin thẻ."
+   },
+   {
+    "name": "dung_sai",
+    "focus": "Xem huyDon (đơn null, lệnh update), vòng lặp trong tongTien, cách cắt trang trong phanTrang, vòng thử lại và xử lý lỗi trong thuTien.",
+    "why": "Diff thêm logic mới về huỷ đơn, tính tiền và trừ tiền, sai là crash hoặc thu tiền nhầm."
+   },
+   {
+    "name": "kiem_thu",
+    "focus": "Xem assertion trong test/gio-hang.test.js và các hàm mới chưa có test như tongTien, huyDon, thuTien.",
+    "why": "Diff chỉ thêm một test cho phanTrang trong khi có nhiều hành vi quan trọng mới."
+   }
+  ],
+  "tokens": 4469,
+  "ms": 20708
+ },
+ "nhan_xet": {
+  "comment": "**Chưa nên merge.** Diff có lỗi nghiêm trọng về bảo mật, thu tiền và tính tiền.\n\n> ⚠️ **Chưa được kiểm: `kiem_thu`.** Phần này không có kết quả, nên nhận xét dưới đây không nói gì về test. Cần chạy lại hoặc xem tay trước khi merge.\n\n### Bảo mật\n- **[high] SQL injection** – `src/api/don-hang.js`, `timDon`: `req.query.ma` được ghép thẳng vào câu SQL, kẻ tấn công đọc được toàn bộ đơn hàng hoặc dữ liệu khác. → Dùng truy vấn có tham số.\n- **[high] Xem được đơn của người khác** – `src/api/don-hang.js`, `timDon` và `xemDon`: cả hai không kiểm tra chủ đơn, chỉ cần biết mã hoặc đổi id là xem được. → `timDon`: thêm điều kiện `req.user.id` vào truy vấn. `xemDon`: trả 403 hoặc 404 khi `don.nguoiDung !== req.user.id`.\n- **[high] Lộ số thẻ và CVV trong log** – `src/thanh-toan.js`, `thuTien`: thông tin thẻ bị ghi dạng rõ mỗi lần trừ tiền lỗi. → Chỉ ghi mã đơn, lần thử và mã lỗi.\n\n### Logic\n- **[high] Có thể trừ tiền tới 3 lần** – `src/thanh-toan.js`, `thuTien`: thử lại sau mọi lỗi mà không có khoá idempotency, kể cả khi cổng đã trừ nhưng phản hồi lỗi hoặc timeout. → Gửi idempotency key cố định theo đơn, chỉ thử lại với lỗi tạm thời.\n- **[high] Thu tiền thất bại mà không báo lỗi** – `src/thanh-toan.js`, `thuTien`: sau 3 lần lỗi, hàm trả `undefined`, nơi gọi có thể coi là đã thu tiền. → Lưu lỗi cuối và `throw` sau vòng lặp.\n- **[high] `tongTien` luôn crash** – `src/gio-hang.js`: `i <= items.length` chạy quá một phần tử, kể cả giỏ rỗng. → Đổi thành `i < items.length`.\n- **[high] `huyDon` báo thành công khi chưa huỷ xong** – `src/api/don-hang.js`: thiếu `await`, nên cập nhật lỗi mà người dùng vẫn thấy thành công. → Thêm `await` trước `db.don.update`.\n- **[medium] `huyDon` crash khi id không tồn tại** – `src/api/don-hang.js`: `don` là null nên ném TypeError. → Thêm `if (!don) return res.status(404).end();` trước bước kiểm quyền.",
+  "tong": 10,
+  "vong": 0,
+  "stop_reason": "passed",
+  "lichSu": [
+   {
+    "vong": 0,
+    "tong": 10,
+    "scores": {
+     "du_loi": 2,
+     "khong_them": 2,
+     "khong_trung": 2,
+     "thu_tu": 2,
+     "de_lam": 2
+    },
+    "feedback": ""
+   }
+  ]
+ }
+}

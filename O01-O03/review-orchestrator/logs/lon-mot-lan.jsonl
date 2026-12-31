@@ -1,0 +1,3 @@
+{"run_id":"057c71c9-7556-4de8-9dbd-34d4f12b86f6","t_ms":0,"event":"route","tuyen":"mot_lan","ep":true}
+{"run_id":"057c71c9-7556-4de8-9dbd-34d4f12b86f6","t_ms":15308,"event":"llm","vai":"mot_lan","attempt":1,"ok":true,"ms":15307,"tokens_used":1190}
+{"run_id":"057c71c9-7556-4de8-9dbd-34d4f12b86f6","t_ms":15308,"event":"finish","status":"complete","stop_reason":"done","failed":[],"tokens":1190,"ms":15308}

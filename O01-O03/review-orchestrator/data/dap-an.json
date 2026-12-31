@@ -1,0 +1,11 @@
+[
+  { "id": "L1", "ten": "SQL injection ở timDon", "file": "src/api/don-hang.js", "mau": "req.query.ma" },
+  { "id": "L2", "ten": "xemDon không kiểm chủ đơn", "file": "src/api/don-hang.js", "mau": "findById(req.params.id)|res.json(don)|xemDon" },
+  { "id": "L3", "ten": "huyDon đọc don khi don có thể null", "file": "src/api/don-hang.js", "mau": "don.nguoiDung" },
+  { "id": "L4", "ten": "huyDon không await lệnh update", "file": "src/api/don-hang.js", "mau": "db.don.update" },
+  { "id": "L5", "ten": "vòng lặp chạy quá một phần tử", "file": "src/gio-hang.js", "mau": "i <= items.length|items[i]" },
+  { "id": "L6", "ten": "ghi số thẻ và CVV ra log", "file": "src/thanh-toan.js", "mau": "cvv" },
+  { "id": "L7", "ten": "thử lại trừ tiền không có mã chống trừ hai lần", "file": "src/thanh-toan.js", "mau": "cong.tru|lan < 3" },
+  { "id": "L8", "ten": "hết 3 lần vẫn không báo lỗi", "file": "src/thanh-toan.js", "mau": "catch|lan < 3|console.log|thuTien" },
+  { "id": "L9", "ten": "test phanTrang không kiểm giá trị", "file": "test/gio-hang.test.js", "mau": "assert.ok(kq)" }
+]
