@@ -9,7 +9,7 @@ Mỗi agent một git worktree và một branch: `agent/ma-giam-gia`, `agent/phi
 | | 3 agent song song | 1 agent làm cả ba |
 |---|---|---|
 | Bài kiểm ẩn (viết trước khi giao việc) | 22/22 | 22/22 |
-| Lỗi tìm thêm khi so hai bản | 0 | 2 |
+| Khi so hai bản trên 28.436 input | Không thấy lỗi | 1 lỗi rõ ràng (33.299 thay vì 33.300), 1 chỗ yêu cầu chưa nói rõ (`toiDa: null`) |
 | Token, theo số Claude Code báo | 184.997 | 66.116 |
 | Thời gian | 43 giây (agent lâu nhất) | 56 giây |
 

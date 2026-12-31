@@ -79,7 +79,7 @@ Hook thoát với mã khác 0 và 2 thì lệnh vẫn chạy, nên mọi lỗi t
 
 ## A07. Subagent
 
-`A07/.claude/agents/doc-log-ci.md`: đọc đúng một log dài, chỉ có Read và Grep, trả về JSON. Hai subagent chạy song song với hai log độc lập. `A07/kiem.js` kiểm lại trích dẫn với log gốc.
+`A07/.claude/agents/doc-log-ci.md`: đọc đúng một log dài, chỉ có Read và Grep, trả về JSON. Hai subagent chạy song song với hai log độc lập. Lần chạy này dùng agent Explore có sẵn, được dặn đọc và làm theo file vai trò đó. Agent `doc-log-ci` chưa được cài và gọi đúng tên. `A07/kiem.js` kiểm lại trích dẫn với log gốc.
 
 Kết quả: cả hai tìm đúng lỗi gốc. Agent chính nhận 630 và 1.098 ký tự thay vì 47.726 và 63.534. Một subagent trả thừa một trường, và báo rằng nó đã dùng lệnh grep qua Bash vì phiên đó không có tool Grep. Bài học: giới hạn tool phải đặt ở cấu hình, không chỉ viết trong lời dặn.
 
