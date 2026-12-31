@@ -42,12 +42,12 @@ export async function goiModel(llm, { vai, system, user, kiem, maxOut = 1500 }, 
     const ac = new AbortController();
     const hen = setTimeout(() => ac.abort(new Error('TIMEOUT')), timeoutMs);
     const { signal } = ac;
-    let data, loi;
+    let data, loi, that; // API thật báo số token đã dùng qua thucDung, còn model giả thì ước lượng
     try {
-      data = await llm({ vai, system, user, max_tokens: maxOut }, { signal });
-      tra(uocToken({ system, user }), uocToken(data));
+      data = await llm({ vai, system, user, max_tokens: maxOut }, { signal, thucDung: (vao, ra) => { that = [vao, ra]; } });
+      tra(...(that ?? [uocToken({ system, user }), uocToken(data)]));
     } catch (e) {
-      tra(uocToken({ system, user }), 0);
+      tra(...(that ?? [uocToken({ system, user }), 0]));
       loi = signal.aborted ? new LoiGoi('TIMEOUT', { retryable: true }) : e instanceof LoiGoi ? e : new LoiGoi('UNKNOWN');
     } finally { clearTimeout(hen); }
     const sai = loi ? null : kiem(data);

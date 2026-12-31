@@ -7,7 +7,7 @@ Bài thực hành khoá học AI, phần agent, nhiều agent, điều phối, w
 | A01–A08 | Agent điều tra lỗi CI: vòng lặp, kế hoạch, eval, quyền, ngữ cảnh, hook, subagent, trace | [ci-agent](A01-A08/ci-agent) |
 | M01–M03 | Ba agent làm song song, phiếu giao việc, xử lý kết quả khác nhau | [M01-M03](M01-M03), branch ở [demo-don-hang](https://github.com/CHIMAI-A/demo-don-hang) |
 | O01–O03 | Orchestrator review code: định tuyến, ngân sách, tổng hợp | [review-orchestrator](O01-O03/review-orchestrator) |
-| W01–W03 | Workflow viết release notes có cổng kiểm và người duyệt | [release-notes](W01-W03/release-notes) |
+| W01–W04 | Workflow viết release notes có cổng kiểm, người duyệt, trace và báo cáo chi phí | [release-notes](W01-W03/release-notes) |
 | H01–H02 | Harness, và log nạp skill | [H01-H02](H01-H02) |
 | R01–R02 | RAG có trích nguồn và bộ câu hỏi đánh giá | [rag-onboarding](R01-R02/rag-onboarding) |
 

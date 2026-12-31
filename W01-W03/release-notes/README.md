@@ -1,4 +1,4 @@
-# Release notes (W01–W03)
+# Release notes (W01–W04)
 
 Workflow viết release notes từ danh sách thay đổi. Các bước cố định, model chỉ làm phần cần đọc hiểu. Dữ liệu là giả lập.
 
@@ -7,7 +7,7 @@ Workflow viết release notes từ danh sách thay đổi. Các bước cố đ�
 ```
 
 ```bash
-node --test                 # 7 test, dùng model giả
+node --test                 # 14 test, dùng model giả
 node cli.js theo-doi        # số đo từ log
 ```
 
@@ -76,6 +76,24 @@ Giới hạn: hai phiên viết v1 và v2 dùng chung một thư mục tạm, n�
 
 **Chưa có:** người dùng thật, và chưa bản nào được người duyệt phát hành. Vì vậy W03 mới sẵn sàng để dùng, chưa phải đã triển khai.
 
+## W04. Chạy trên bộ công cụ đã duyệt
+
+**Trạng thái: phần kỹ thuật đã xong và thử với máy chủ giả. Chưa gọi API thật, chưa có người duyệt bộ công cụ.** Vì vậy W04 chưa đạt.
+
+| Cần có | Đã làm |
+|---|---|
+| Bộ công cụ được duyệt | `stack.json` ghi nhà cung cấp, máy chủ, danh sách model, ngân sách tháng. `nguoi_duyet` để trống thì code chặn, không request nào đi ra. Đổi công cụ khác thì viết lại một hàm trong `src/stack.js`, workflow giữ nguyên |
+| Bí mật | SDK tự lấy khoá từ môi trường. Code không đọc, không in, không ghi khoá. Test kiểm khoá không có trong log, trace, sổ chi phí, và quét cả thư mục bài |
+| Trace | OpenTelemetry của SDK. Mỗi lần chạy là một span cha, mỗi lần gọi model là một span con. Chỉ xuất thời gian, trạng thái, số token, không xuất nội dung |
+| Báo cáo chi phí | `node cli.js chi-phi`: tiền theo bước và theo phiên bản, tính riêng token vào, ghi cache, đọc cache, token ra. Cảnh báo từ 80% ngân sách tháng, chặn khi hết |
+
+Kết quả chạy thử cả workflow qua SDK: `w04/ket-qua.md` (tạo lại bằng `node w04/thu.js`, số token là số giả).
+
+Lần thử đầu lộ ra một lỗi: ba nhánh song song giữ chỗ 0,48 USD, cộng phần đã dùng thì quá trần 0,5 USD của một lần chạy, nên nhánh thứ ba bị chặn. Trần cho chế độ API được nâng lên 1 USD.
+
+Để chạy thật: người có quyền điền `nguoi_duyet` và `ngay_duyet`, người chạy đăng nhập bằng `ant auth login` (hoặc đặt `ANTHROPIC_API_KEY`, cách cài: [ant CLI](https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart)), rồi `node cli.js viet v1.4.0 --api`. Model Opus 5.6 yêu cầu lưu dữ liệu 30 ngày, nên cần hỏi trước khi dùng dữ liệu thật.
+
 ## Nguồn (đọc ngày 31/12/2026)
 
 - [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
+- [Giá model và giá cache](https://platform.claude.com/docs/en/about-claude/pricing)

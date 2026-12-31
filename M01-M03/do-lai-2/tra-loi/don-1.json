@@ -1,0 +1,167 @@
+{
+ "tokens": 79079,
+ "ms": 53070,
+ "tools": 9,
+ "findings": [
+  {
+   "file": "khuyen-mai.js",
+   "ham": "ghiDaDung",
+   "loi": "Khoá đếm lượt dùng lấy mã thô, không chuẩn hoá hoa/thường và khoảng trắng như conLuot, nên lượt đã dùng không được nhận ra với mã viết khác."
+  },
+  {
+   "file": "khuyen-mai.js",
+   "ham": "conHieuLuc",
+   "loi": "So với ketThuc là 00:00 của ngày kết thúc, nên mã bị hết hiệu lực sớm trong ngày kết thúc thay vì hết hiệu lực sau hết ngày kết thúc."
+  },
+  {
+   "file": "khuyen-mai.js",
+   "ham": "apDung",
+   "loi": "Kiểm đơn tối thiểu trên con (tiền còn lại) thay vì tiền hàng ban đầu."
+  },
+  {
+   "file": "khuyen-mai.js",
+   "ham": "apDung",
+   "loi": "Trần 50% chỉ áp cho từng mã, không áp cho tổng giảm, nên tổng giảm nhiều mã có thể vượt 50% tiền hàng ban đầu."
+  },
+  {
+   "file": "thanh-toan.js",
+   "ham": "thanhToan",
+   "loi": "Khi cùng khoá, chỉ so maDon và soTien, bỏ sót loaiTien nên không báo lỗi khi khác loại tiền."
+  },
+  {
+   "file": "thanh-toan.js",
+   "ham": "thanhToan",
+   "loi": "Promise lỗi từ #gui được lưu vào theoKhoa, nên giao dịch thất bại không dùng lại được khoá: mọi lần gọi sau đều trả lỗi cũ."
+  },
+  {
+   "file": "thanh-toan.js",
+   "ham": "phi",
+   "loi": "Dùng Math.round (làm tròn gần nhất) thay vì làm tròn lên đến đồng."
+  },
+  {
+   "file": "thanh-toan.js",
+   "ham": "hoan",
+   "loi": "Kiểm soTien với tổng gd.soTien mà không trừ phần đã hoàn, nên tổng hoàn có thể vượt số đã trả."
+  },
+  {
+   "file": "dat-lich.js",
+   "ham": "trungLich",
+   "loi": "Chỉ kiểm đệm 15 phút phía trước, nên lịch đứng trước cách dưới 15 phút phía sau không bị báo trùng."
+  },
+  {
+   "file": "dat-lich.js",
+   "ham": "phiHuy",
+   "loi": "Dùng điều kiện lớn hơn 24 giờ, nên huỷ đúng 24 giờ vẫn bị tính phí trong khi yêu cầu là từ 24 giờ trở lên thì miễn phí."
+  },
+  {
+   "file": "dat-lich.js",
+   "ham": "lapHangThang",
+   "loi": "Lấy ngày từ lần lặp trước nên ngày bị kẹp (ví dụ 30 tháng 2) không quay lại ngày 31 ở tháng dài sau đó."
+  },
+  {
+   "file": "dat-lich.js",
+   "ham": "khungTrong",
+   "loi": "Chỉ kiểm giờ bắt đầu nhỏ hơn dongCua, không kiểm khung kết thúc tu + dai nằm trọn trong giờ mở cửa."
+  },
+  {
+   "file": "csv.js",
+   "ham": "tachDong",
+   "loi": "Với dòng kết thúc CRLF, ký tự \\r bị giữ lại trong ô cuối dòng, không được bỏ."
+  },
+  {
+   "file": "csv.js",
+   "ham": "docSo",
+   "loi": "replace('.', '') chỉ xoá dấu chấm đầu tiên, nên số như 1.234.567,5 bị coi là không phải số và báo lỗi."
+  },
+  {
+   "file": "csv.js",
+   "ham": "nhap",
+   "loi": "Số dòng lỗi lấy i + 1 với i tính từ dòng dữ liệu đầu, nên thiếu một dòng so với quy định tiêu đề là dòng 1."
+  },
+  {
+   "file": "csv.js",
+   "ham": "o",
+   "loi": "Regex /^[=+@]/ thiếu dấu '-', nên ô chữ bắt đầu bằng '-' không được thêm dấu nháy khi xuất."
+  },
+  {
+   "file": "han-muc.js",
+   "ham": "xin",
+   "loi": "Lượt bị từ chối vẫn được push vào danh sách lượt gần đây nên vẫn bị tính vào hạn mức."
+  },
+  {
+   "file": "han-muc.js",
+   "ham": "#phaiCho",
+   "loi": "Lấy luc vừa thêm làm mốc nên số giây chờ luôn là 60 giây, không tính theo lượt cũ cần hết hạn để có chỗ."
+  },
+  {
+   "file": "han-muc.js",
+   "ham": "#ganDay",
+   "loi": "Điều kiện luc - t <= CUA_SO giữ lại lượt cách đúng 60 giây, trong khi yêu cầu là lượt đó không còn được tính."
+  },
+  {
+   "file": "han-muc.js",
+   "ham": "don",
+   "loi": "Xoá người dùng khi lượt cũ nhất (ds[0]) đã hết hạn dù vẫn còn lượt trong 60 giây gần nhất, nên mất các lượt đang còn hiệu lực."
+  },
+  {
+   "file": "cache.js",
+   "ham": "ghi",
+   "loi": "Khi đầy, vẫn bỏ một mục khác trước khi ghi đè khoá đang có, trong khi yêu cầu là ghi lại khoá đang có thì không bỏ khoá khác."
+  },
+  {
+   "file": "cache.js",
+   "ham": "doc",
+   "loi": "Đọc gia hạn han bằng dongHo() + hanMs, trong khi yêu cầu là đọc không kéo dài hạn."
+  },
+  {
+   "file": "cache.js",
+   "ham": "layHoacTao",
+   "loi": "Kiểm if (co) nên giá trị 0, chuỗi rỗng, false, null bị coi là chưa có và tạo lại, trong khi đây là giá trị hợp lệ."
+  },
+  {
+   "file": "cache.js",
+   "ham": "layHoacTao",
+   "loi": "Khi tạo lỗi, dangTao không được xoá, nên các lời gọi sau nhận lại promise lỗi thay vì được tạo lại."
+  },
+  {
+   "file": "bao-cao.js",
+   "ham": "ngayCua",
+   "loi": "Dùng toISOString (UTC) thay vì ngày theo giờ Việt Nam UTC+7."
+  },
+  {
+   "file": "bao-cao.js",
+   "ham": "doanhThuTheoNgay",
+   "loi": "Trừ tiền hoàn vào ngày của đơn gốc (ngay từ d.luc) thay vì ngày hoàn h.luc."
+  },
+  {
+   "file": "bao-cao.js",
+   "ham": "trungVi",
+   "loi": "Dùng sort() mặc định so sánh theo chuỗi, nên sắp xếp sai với số (ví dụ 10 đứng trước 9)."
+  },
+  {
+   "file": "bao-cao.js",
+   "ham": "topN",
+   "loi": "slice(0, n) cắt bỏ những người đồng hạng với người thứ N, trong khi yêu cầu là lấy đủ cả đồng hạng."
+  },
+  {
+   "file": "thong-bao.js",
+   "ham": "guiCoThuLai",
+   "loi": "TOI_DA = 3 là tổng số lần gửi, nên chỉ gửi lại tối đa 2 lần, trong khi yêu cầu là gửi lại tối đa 3 lần."
+  },
+  {
+   "file": "thong-bao.js",
+   "ham": "nenGuiLai",
+   "loi": "Điều kiện maLoi >= 500 không gửi lại lỗi 429, trong khi yêu cầu là 4xx không gửi lại nhưng trừ 429."
+  },
+  {
+   "file": "thong-bao.js",
+   "ham": "lucGui",
+   "loi": "Lúc 22:00 đến trước 24:00 vẫn đặt 07:00 cùng ngày, tức là thời điểm đã qua; phải chuyển sang 07:00 ngày hôm sau."
+  },
+  {
+   "file": "thong-bao.js",
+   "ham": "nenGui",
+   "loi": "Khoá chống trùng chỉ theo người nhận, nên tin khác loại gửi cho cùng người trong 10 phút bị bỏ, trong khi yêu cầu là trùng cả người nhận lẫn loại."
+  }
+ ]
+}

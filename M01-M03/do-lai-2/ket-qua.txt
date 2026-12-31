@@ -1,0 +1,9 @@
+| Lượt | Cách | Lỗi tìm được | Báo thêm ngoài đáp án | Token | Thời gian | Bỏ sót |
+|---|---|---|---|---|---|---|
+| 1 | một agent | 32/32 | 0 | 79079 | 53s | - |
+| 2 | một agent | 31/32 | 1 | 78399 | 50s | N19 |
+   ngoài đáp án: han-muc.js HanMuc.#phaiCho: Lấy gan[gan.length - 1] (chính lượt vừa bị từ chối) làm mốc, nên số giây chờ luôn ra 60 thay vì thời gian tới khi có chỗ trống, sai yêu cầu trả số giây ngắn nhất phải chờ.
+| 3 | một agent | 31/32 | 0 | 78248 | 49s | N20 |
+
+Trung bình một agent: (32 + 31 + 31) / 3 = 31,3/32. Theo luật dừng trong du-bao.md (từ 31/32 trở lên thì dừng), bên bốn agent không được chạy.
+Lượt 2, N19: đọc bằng mắt thì mô tả nói đúng lỗi, nhưng không có từ khoá trong đáp án. Đáp án không được sửa sau khi đã thấy kết quả, nên vẫn tính là sót.

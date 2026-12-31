@@ -46,6 +46,10 @@ Việc: tìm 24 lỗi cài sẵn trong 6 file. `do-lai/du-bao.md` viết xong tr
 
 **Kết luận:** chất lượng không tăng, token gấp 2,7 lần, chỉ nhanh hơn 11 giây. Theo ngưỡng đặt trước (phải thêm ít nhất 2 lỗi), chọn **một agent**. Cả hai cách đều đạt tối đa nên bài đo này quá dễ để phân biệt chất lượng. Muốn thấy khác biệt cần việc lớn hơn một ngữ cảnh.
 
+**Lần đo thứ hai, bài khó hơn** (`do-lai-2/`): 8 file, 32 lỗi, nhiều lỗi chỉ lộ khi gọi hai lần, chạy song song hoặc ở đúng giá trị biên. Dự báo và luật dừng cũng viết trước. Một agent tìm được 32, 31, 31 lỗi trên 32, trung bình 31,3, tốn khoảng 78.600 token và 51 giây. Luật dừng là "từ 31/32 trở lên thì không còn chỗ để hơn", nên bên bốn agent **không được chạy**.
+
+**Nói thẳng:** qua hai lần đo, mình chưa cho thấy được nhiều agent cho chất lượng cao hơn. Điều đo được là: với việc soát code có yêu cầu rõ và vừa một ngữ cảnh, một agent là đủ. Nhiều agent chỉ đổi token lấy thời gian. Mình không chọn đề cho đến khi ra kết quả đẹp.
+
 Token gần như chỉ phụ thuộc vào số agent, vì mỗi agent mang theo một phần ngữ cảnh chung rất lớn. 12 agent không đọc được file nào vẫn tốn trung bình 58.677 token mỗi agent (`do-lai/luot-bi-bo.json`). Bài của Anthropic nêu mức khoảng 15 lần so với chat cho hệ nhiều agent, và nói phần lớn việc viết code không hợp để chia nhỏ.
 
 **MCP và A2A:** MCP nối một agent với tool và dữ liệu của nó. A2A nối các agent độc lập với nhau. Bài này không cần A2A. Tin nhắn từ agent khác là dữ liệu chưa tin được, nên mọi báo cáo đều được kiểm lại bằng git và test.

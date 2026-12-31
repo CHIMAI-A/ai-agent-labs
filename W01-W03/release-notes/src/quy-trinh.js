@@ -35,7 +35,7 @@ export function loiNoiDung(notes, changes) {
 }
 
 export async function chay(input, { llm, dir, ghi: g, ban, han = {} }) {
-  const h = { timeoutMs: 60_000, nhanhTimeoutMs: 60_000, nganSachToken: 60_000, nganSachUsd: 0.5, ...han };
+  const h = { timeoutMs: 60_000, nhanhTimeoutMs: 60_000, nganSachToken: 60_000, nganSachUsd: 0.5, maxOut: 1500, ...han };
   const run_id = bam([input, ban]); // cùng đầu vào và cùng phiên bản thì cùng một lần chạy
   const t0 = Date.now();
   const ghi = (e) => g({ run_id, t_ms: Date.now() - t0, ...e });
@@ -43,7 +43,7 @@ export async function chay(input, { llm, dir, ghi: g, ban, han = {} }) {
   const f = join(dir, `${run_id}.json`);
   const st = existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : { run_id, version: input.version, ban, steps: {} };
   const ns = nganSach(h.nganSachToken, { usd: h.nganSachUsd });
-  const goi = (v, timeoutMs = h.timeoutMs) => goiModel(llm, v, { ns, ghi, timeoutMs, backoffMs: h.backoffMs });
+  const goi = (v, timeoutMs = h.timeoutMs) => goiModel(llm, { maxOut: h.maxOut, ...v }, { ns, ghi, timeoutMs, backoffMs: h.backoffMs });
   const buoc = async (ten, viec) => { if (st.steps[ten]) { ghi({ event: 'step', step: ten, resumed: true }); return st.steps[ten]; } ghi({ event: 'step', step: ten }); st.steps[ten] = await viec(); writeFileSync(f, JSON.stringify(st, null, 1)); return st.steps[ten]; };
   const ket = (status, them = {}) => { ghi({ event: 'finish', status, ...them, tokens: ns.daDung, usd: ns.daDungUsd }); return { run_id, status, ...them, state: st }; };
 
