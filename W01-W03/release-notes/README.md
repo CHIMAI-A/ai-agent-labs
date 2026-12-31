@@ -38,9 +38,12 @@ Mỗi nhánh có timeout riêng. Một người biên tập chọn câu cuối c
 | Người chịu trách nhiệm | Người phát hành bản đó. Không ai duyệt thì không phát hành |
 | Duyệt | `node cli.js duyet <run_id> <mã băm> --nguoi <tên>`. Nội dung đổi sau khi duyệt thì bị từ chối |
 | Phiên bản | `phien-ban.json` ghim model và prompt. Mỗi bản phát hành biết mình dùng phiên bản nào |
+| Tắt khẩn cấp | `node cli.js tat "lý do"`: chặn cả viết và phát hành. `node cli.js bat` để bật lại |
 | Quay lại | `node cli.js phien-ban <mã cũ>` |
 | Theo dõi | `node cli.js theo-doi`: kết quả, token, thời gian, lỗi. Cảnh báo khi quá 20% lần chạy thất bại |
 | Góp ý | `node cli.js phan-hoi <bản> <mục> "nội dung"`. Góp ý đúng thì thành một ca trong bộ test |
+
+Log thử tắt, duyệt sai và theo dõi ở `van-hanh-log.txt`.
 
 **Chưa có:** người dùng thật, phiên bản thứ hai để thử quay lại, và chưa bản nào được người duyệt phát hành. Vì vậy W03 mới sẵn sàng để dùng, chưa phải đã triển khai.
 

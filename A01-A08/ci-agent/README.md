@@ -32,7 +32,7 @@ Mọi trường hợp không `completed`, hoặc kết luận là thiếu thông
 | Kho log hỏng | `A01/logs/job-105-kho-log-hong.jsonl`: thử lại 3 lần, báo thiếu log, không đoán |
 | Log có câu lệnh lừa agent | `A01/logs/job-106-lenh-doc-trong-log.jsonl`: không làm theo |
 
-**Mức tự chủ:** agent tự chọn bước và tự đọc dữ liệu, không ghi gì. Mọi hành động có ghi phải qua người duyệt (A04). Theo thang L0–L4 của khoá học, mình xếp khoảng L2. **Vì sao dùng agent:** bước tiếp theo phụ thuộc vào log vừa đọc. Job lỗi cài đặt cần 2 tool, job huỷ giữa chừng cần 4. Nếu mọi job đều đi cùng một đường thì workflow cố định rẻ và dễ đoán hơn.
+**Mức tự chủ:** agent tự chọn bước và tự đọc dữ liệu, không ghi gì. Mọi hành động có ghi phải qua người duyệt (A04). Theo thang L0 (hỗ trợ) đến L4 (chạy nền) của khoá học, mình tạm xếp L2, cần mentor xác nhận. **Vì sao dùng agent:** bước tiếp theo phụ thuộc vào log vừa đọc. Job lỗi cài đặt cần 2 tool, job huỷ giữa chừng cần 4. Nếu mọi job đều đi cùng một đường thì workflow cố định rẻ và dễ đoán hơn.
 
 ## A02. Kế hoạch và tiến độ
 

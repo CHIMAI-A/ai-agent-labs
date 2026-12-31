@@ -17,7 +17,7 @@ Tốn gấp 2,8 lần token để nhanh hơn 12 giây. Mới đo một lần, n�
 
 ## M02. Phiếu giao việc
 
-`M02/phieu-giao-viec.md`: mục tiêu, lý do, phạm vi, đầu vào, công cụ, đầu ra, điều kiện dừng. `M02/ket-qua.json` là báo cáo thật của ba agent. Người gộp kiểm lại: đúng file được phép, test chạy lại đạt.
+`M02/phieu-giao-viec.md`: mục tiêu, lý do, phạm vi, đầu vào, công cụ, đầu ra, điều kiện dừng. `M02/ket-qua.json` là báo cáo thật của ba agent. Người gộp kiểm lại: đúng file được phép, test chạy lại đạt. Phiếu có điều kiện dừng sau 3 lần sửa, nhưng thiếu ngân sách token và thời gian, lần sau cần thêm.
 
 ## M03. Hai kết quả khác nhau
 
@@ -25,7 +25,14 @@ Chi tiết ở `M03/quyet-dinh.md`.
 
 ## Chọn cách phối hợp
 
-Dùng một người điều phối và các worker độc lập, vì ba phần không phụ thuộc nhau và cần một nơi chịu trách nhiệm gộp. Dự tính tốn khoảng 3 lần token vì có 3 worker, đo được 2,8 lần. Bài của Anthropic nêu mức khoảng 15 lần so với chat cho hệ nhiều agent, và nói phần lớn việc viết code không hợp để chia nhỏ.
+| Cách | Hợp khi | Với bài này |
+|---|---|---|
+| Một agent | Việc vừa một ngữ cảnh, các phần liên quan nhau | Đủ dùng và rẻ nhất |
+| Một người điều phối, nhiều worker | Các phần độc lập, cần một nơi gộp | Đã chọn, để tập chạy song song |
+| Nhiều tầng | Quá nhiều việc cho một người điều phối | Thừa |
+| Chuyển tay | Từng giai đoạn cần quyền hoặc chuyên môn khác nhau | Không có giai đoạn như vậy |
+
+Mỗi worker mang theo phần ngữ cảnh chung của mình, nên 3 worker tốn khoảng 3 lần một agent. Đo được 2,8 lần. Mức ước tính này mình viết sau khi chạy, chưa phải dự báo trước. Lần sau cần viết trước. Bài của Anthropic nêu mức khoảng 15 lần so với chat cho hệ nhiều agent, và nói phần lớn việc viết code không hợp để chia nhỏ.
 
 **MCP và A2A:** MCP nối một agent với tool và dữ liệu của nó. A2A nối các agent độc lập với nhau. Bài này không cần A2A. Tin nhắn từ agent khác là dữ liệu chưa tin được, nên mọi báo cáo đều được kiểm lại bằng git và test.
 

@@ -1,7 +1,15 @@
 $ duyệt với mã băm sai
 Bản này chưa được duyệt, hoặc đã đổi sau khi duyệt.
+
 $ duyệt mà không có tên người
 Bản này chưa được duyệt, hoặc đã đổi sau khi duyệt.
+
+$ tắt khẩn cấp, thử viết, bật lại
+Đã tắt: thử công tắc
+Đang tắt: thử công tắc. Không gọi model, không phát hành.
+mã thoát 3
+Đã bật lại.
+
 $ theo dõi
 | Lần chạy | Kết quả | Token (ước lượng) | Thời gian | Gọi model lỗi |
 |---|---|---|---|---|

@@ -37,7 +37,7 @@ Câu trượt ở recall@1 là lịch triển khai: bản cũ đứng trên bả
 
 Tài liệu dưới khoảng 200.000 token thì đưa cả vào prompt là đủ, theo bài của Anthropic. Bộ tài liệu này rất nhỏ nên thật ra chưa cần RAG, dùng ở đây để học. RAG hợp khi tài liệu lớn, hay thay đổi, hoặc cần chỉ ra nguồn.
 
-Nếu cho agent tự tìm nhiều vòng: dừng khi đã đủ trích dẫn, khi vòng mới không có đoạn mới, hoặc sau 3 vòng.
+Nếu cho agent tự tìm nhiều vòng: dừng khi mỗi câu hỏi con có từ hai nguồn trở lên, hoặc khi hết ngân sách tìm kiếm. Phần này chưa làm.
 
 ## Nguồn (đọc ngày 31/12/2026)
 

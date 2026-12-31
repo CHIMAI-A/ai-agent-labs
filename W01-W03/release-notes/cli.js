@@ -4,6 +4,7 @@
 //   node cli.js phan-hoi v1.4.0 C4 "nội dung"                   ghi góp ý của người dùng
 //   node cli.js theo-doi                                        số đo từ log và cảnh báo
 //   node cli.js phien-ban [mã]                                  xem, hoặc quay về phiên bản cũ
+//   node cli.js tat "lý do" | bat                               tắt khẩn cấp, bật lại
 import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
 import { claudeQuaFile } from './src/goi.js';
@@ -14,6 +15,9 @@ const u = (p) => new URL(p, import.meta.url);
 const doc = (p) => JSON.parse(readFileSync(u(p), 'utf8'));
 const pb = doc('phien-ban.json');
 const dong = (p) => (existsSync(u(p)) ? readFileSync(u(p), 'utf8').trim().split('\n').filter(Boolean).map(JSON.parse) : []);
+
+if (pb.tat && ['viet', 'duyet'].includes(lenh)) { console.error(`Đang tắt: ${pb.tat}. Không gọi model, không phát hành.`); process.exit(3); }
+const luuPb = () => writeFileSync(u('phien-ban.json'), `${JSON.stringify(pb, null, 2)}\n`);
 
 if (lenh === 'viet') {
   const that = claudeQuaFile(v.relay, (vai) => (['dung', 'de_doc', 'rui_ro'].includes(vai) ? 'xem' : 'lam'));
@@ -37,6 +41,8 @@ if (lenh === 'viet') {
   const hong = chayDs.filter(({ ev }) => ev.at(-1).status === 'failed').length, ph = dong('chay/phan-hoi.jsonl').length;
   console.log(`\nCảnh báo: ${[hong / chayDs.length > 0.2 && `${hong}/${chayDs.length} lần chạy thất bại, quá 20%`, ph >= 3 && `${ph} góp ý chưa xem`].filter(Boolean).join('; ') || 'không có'}. Góp ý đang chờ: ${ph}.`);
 } else if (lenh === 'phien-ban') {
-  if (a[0]) { if (!pb.ban[a[0]]) { console.error('Không có phiên bản này.'); process.exit(1); } pb.hien_tai = a[0]; writeFileSync(u('phien-ban.json'), `${JSON.stringify(pb, null, 2)}\n`); }
+  if (a[0]) { if (!pb.ban[a[0]]) { console.error('Không có phiên bản này.'); process.exit(1); } pb.hien_tai = a[0]; luuPb(); }
   console.log(`Đang dùng ${pb.hien_tai}: ${JSON.stringify(pb.ban[pb.hien_tai])}`);
-} else { console.error('Lệnh: viet, duyet, phan-hoi, theo-doi, phien-ban'); process.exit(2); }
+} else if (lenh === 'tat') { pb.tat = a[0] || 'không ghi lý do'; luuPb(); console.log(`Đã tắt: ${pb.tat}`);
+} else if (lenh === 'bat') { delete pb.tat; luuPb(); console.log('Đã bật lại.');
+} else { console.error('Lệnh: viet, duyet, phan-hoi, theo-doi, phien-ban, tat, bat'); process.exit(2); }

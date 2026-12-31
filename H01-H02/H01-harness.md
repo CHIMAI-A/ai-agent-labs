@@ -29,6 +29,15 @@ Ví dụ thật trong bài của mình: vòng lặp ở `src/agent.js` của ci-
 | Được | Thấy rõ từng yêu cầu, dễ sửa lỗi, ít phụ thuộc | Có sẵn quyền, hook, subagent, nén ngữ cảnh |
 | Mất | Tự lo thử lại, giới hạn, log | Thêm một lớp che prompt và phản hồi |
 
+| Nhu cầu | Tự viết trong bài này | Khi nào nên dùng đồ có sẵn |
+|---|---|---|
+| Lưu trạng thái | File JSON sau mỗi bước (A02) | Nhiều máy, nhiều người chạy cùng lúc |
+| Duyệt | Mã băm kế hoạch, bản nháp (A04, W01) | Cần màn hình duyệt và phân quyền |
+| Trace | JSONL có run_id (A08) | Cần tìm kiếm, cảnh báo trên nhiều dự án |
+| Sandbox | Chưa có, chỉ có tool chỉ đọc và hook | Agent phải chạy lệnh hoặc code lạ |
+
+Bài này chọn tự viết vì agent chỉ đọc, chạy trên một máy, và mục đích là hiểu từng bước. Nếu agent phải chạy lệnh thật thì mình chọn đồ có sẵn. Mình chưa dùng thử LangGraph hay Claude Agent SDK nên bảng này chưa so sánh bằng trải nghiệm.
+
 Nên bắt đầu từ vòng lặp đơn giản, và hiểu code bên dưới nếu dùng framework.
 
 ## Nguồn (đọc ngày 31/12/2026)
