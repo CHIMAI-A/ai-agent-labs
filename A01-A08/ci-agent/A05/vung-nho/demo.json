@@ -1,0 +1,7 @@
+{
+  "feature/coupon src/cart.js": {
+    "fact": "Lỗi đọc percent từ null khi giỏ hàng không có mã giảm giá lặp lại ở nhiều hàm trong src/cart.js: tinhTong dòng 18 (job-101) và tamTinh dòng 31 (job-108); cần kiểm tra null ở mọi chỗ đọc percent.",
+    "source": "job-101 (ghi nhớ cũ), job-108, get_test_results và get_ci_logs",
+    "date": "2026-12-31"
+  }
+}

@@ -1,0 +1,47 @@
+{
+ "tokens": 62812,
+ "ms": 18536,
+ "tools": 3,
+ "findings": [
+  {
+   "file": "giao-hang.js",
+   "ham": "ngayTinh",
+   "loi": "Dùng 'luc.getHours() > GIO_CHOT' nên đơn đặt đúng 16:00 vẫn tính là hôm nay; yêu cầu 'từ 16:00 trở đi' phải dùng '>=' để chuyển sang ngày hôm sau."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "ngayLamViecKe",
+   "loi": "Chỉ bỏ qua Chủ nhật một lần và ngày lễ một lần nên khi ngày lễ liền nhau, hoặc ngày lễ rơi ngay sau Chủ nhật, vẫn giao vào ngày nghỉ; cần lặp cho đến khi gặp ngày làm việc."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "phiGiao",
+   "loi": "Khi tong >= 500000 hàm trả về 0 ngay cả với hàng cồng kềnh (congKenh), trong khi yêu cầu chỉ miễn phí khi không phải hàng cồng kềnh."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "lichTuan",
+   "loi": "Gọi batDau.setDate(...) nên làm đổi ngày truyền vào, trái yêu cầu 'Không làm đổi ngày truyền vào'; cần dùng bản sao."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "hang",
+   "loi": "Dùng 'tongChiTieu > 5_000_000' nên đúng 5000000 không lên hạng vàng; yêu cầu 'hạng vàng từ 5000000' phải dùng '>='."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "conHan",
+   "loi": "Chỉ so hiệu getMonth() và bỏ qua năm lẫn ngày, nên điểm không hết hạn đúng sau 12 tháng (ví dụ tháng 1 năm trước vẫn còn hạn ở tháng 1 năm nay); cần so sánh với ngày lo.ngay cộng 12 tháng."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "dungDiem",
+   "loi": "Sắp xếp 'b.ngay - a.ngay' nên dùng điểm mới trước; yêu cầu 'Dùng điểm cũ trước' cần sắp xếp tăng dần theo ngày."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "hoanDon",
+   "loi": "Trừ điểm tính lại từ don.tien và hangHienTai thay vì trừ đúng don.diemDaCong đã cộng khi mua, nên sai khi hạng đã đổi hoặc công thức tính khác lúc mua."
+  }
+ ]
+}

@@ -37,7 +37,24 @@ Câu trượt ở recall@1 là lịch triển khai: bản cũ đứng trên bả
 
 Tài liệu dưới khoảng 200.000 token thì đưa cả vào prompt là đủ, theo bài của Anthropic. Bộ tài liệu này rất nhỏ nên thật ra chưa cần RAG, dùng ở đây để học. RAG hợp khi tài liệu lớn, hay thay đổi, hoặc cần chỉ ra nguồn.
 
-Nếu cho agent tự tìm nhiều vòng: dừng khi mỗi câu hỏi con có từ hai nguồn trở lên, hoặc khi hết ngân sách tìm kiếm. Phần này chưa làm.
+## Tìm nhiều vòng, có luật dừng
+
+`src/nhieu-vong.js`: model tách câu hỏi thành câu hỏi con, chọn từ khoá và chỉ ra đoạn có ích. **Code** quyết định khi nào dừng:
+
+1. Mỗi câu hỏi con có từ hai nguồn trở lên. Hai đoạn cùng một file chỉ tính là một nguồn. Id mà model bịa thì bị bỏ.
+2. Hoặc hết ngân sách tìm (mặc định 8 lần cho cả câu hỏi).
+
+Thêm một chốt an toàn: từ khoá của model và của code đều đã dùng hết thì dừng, vì tìm lại sẽ ra kết quả cũ.
+
+| Log thật | Dừng vì | Số lần tìm |
+|---|---|---|
+| `logs/du-nguon.jsonl` | Đủ hai nguồn mỗi ý ngay vòng 1 | 2 |
+| `logs/tim-them-vong.jsonl` | Vòng 1 còn thiếu, tìm thêm một vòng thì đủ | 3 |
+| `logs/het-ngan-sach.jsonl` | Hết ngân sách 5 lần. Phần có một nguồn vẫn trả lời, phần không có thì ghi "Không tìm thấy trong tài liệu." | 5 |
+
+**Lỗi đã sửa:** bản đầu để model tự nói "không cần tìm nữa", nên nó dừng khi mới có một nguồn (`logs/truoc-khi-sua/`). Giờ code tự tìm tiếp bằng chính câu hỏi khi model bỏ cuộc sớm.
+
+Phần này dùng thêm 2 tài liệu trong `tai-lieu-them/` để có ý xuất hiện ở hai nơi. Bộ đánh giá R02 vẫn chỉ dùng 7 tài liệu cũ. Đủ hai nguồn chưa chắc là đúng: một nguồn có thể đã cũ, nên câu trả lời vẫn phải theo ngày mới nhất.
 
 ## Nguồn (đọc ngày 31/12/2026)
 

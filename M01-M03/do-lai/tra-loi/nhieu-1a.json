@@ -1,0 +1,47 @@
+{
+ "tokens": 61531,
+ "ms": 12616,
+ "tools": 3,
+ "findings": [
+  {
+   "file": "gio-hang.js",
+   "ham": "themMon",
+   "loi": "Yêu cầu 'hai món là một khi cùng mã và cùng màu', nhưng hàm cungMon chỉ so sánh mã nên hai món khác màu bị gộp thành một."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "datSoLuong",
+   "loi": "Yêu cầu 'đặt số lượng 0 là bỏ món', nhưng biểu thức 'soLuong || x.soLuong' với 0 giữ nguyên số lượng cũ và không xoá món khỏi giỏ."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "tongTien",
+   "loi": "Yêu cầu 'tổng tiền chỉ làm tròn một lần, ở cuối', nhưng Math.round được gọi trong reduce nên làm tròn từng món."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "gopGio",
+   "loi": "Yêu cầu 'gộp giỏ thì cộng số lượng', nhưng code lấy Math.max của hai số lượng thay vì cộng lại."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "giuHang",
+   "loi": "Yêu cầu 'số bán được là tồn trừ phần đang giữ', nhưng kiểm tra 'this.ton[ma] < soLuong' bỏ qua phần đang giữ nên có thể giữ vượt quá số bán được."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "boGiu",
+   "loi": "Yêu cầu 'bỏ giữ không làm phần giữ xuống dưới 0', nhưng code trừ thẳng nên phần giữ có thể âm khi bỏ giữ quá số đang giữ."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "giuNhieu",
+   "loi": "Yêu cầu 'giữ nhiều món thì hoặc được hết, hoặc không giữ món nào', nhưng hàm ghi giữ từng món trước khi kiểm tra món sau nên có thể giữ một phần rồi trả false."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "canCanhBao",
+   "loi": "Yêu cầu 'cảnh báo khi số bán được bằng hoặc dưới ngưỡng', nhưng code dùng '<' nên bỏ sót trường hợp bằng ngưỡng."
+  }
+ ]
+}

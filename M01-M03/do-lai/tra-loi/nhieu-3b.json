@@ -1,0 +1,47 @@
+{
+ "tokens": 62614,
+ "ms": 17878,
+ "tools": 3,
+ "findings": [
+  {
+   "file": "giao-hang.js",
+   "ham": "ngayTinh",
+   "loi": "Yêu cầu 'từ 16:00 trở đi tính sang ngày hôm sau' nhưng code dùng getHours() > 16, nên đơn đặt đúng 16:00 vẫn bị tính là hôm nay; phải dùng >= 16."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "ngayLamViecKe",
+   "loi": "Yêu cầu 'không giao Chủ nhật và ngày lễ, kể cả nhiều ngày nghỉ liền nhau' nhưng code chỉ bù một lần cho Chủ nhật và một lần cho ngày lễ, nên lễ rồi Chủ nhật, hoặc hai ngày lễ liền nhau, vẫn giao vào ngày nghỉ; cần lặp cho đến khi không còn là Chủ nhật hoặc ngày lễ."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "phiGiao",
+   "loi": "Yêu cầu 'miễn phí giao từ 500000 trở lên, trừ hàng cồng kềnh' nhưng code trả 0 khi tong >= 500000 mà không kiểm tra congKenh, nên hàng cồng kềnh vẫn được miễn phí."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "lichTuan",
+   "loi": "Yêu cầu 'không làm đổi ngày truyền vào' nhưng hàm gọi batDau.setDate(...) nên sửa trực tiếp đối tượng Date người gọi truyền vào."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "hang",
+   "loi": "Yêu cầu 'hạng vàng từ 5000000' nhưng code dùng tongChiTieu > 5_000_000, nên đúng 5000000 bị xếp hạng bạc thay vì vàng; phải dùng >=."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "conHan",
+   "loi": "Yêu cầu 'điểm hết hạn sau đúng 12 tháng' nhưng code chỉ so chênh lệch số tháng trong năm (getMonth) và bỏ qua năm và ngày, nên điểm từ tháng 1 năm trước vẫn còn hạn ở tháng 1 năm nay, và điểm đủ 12 tháng vẫn được tính còn hạn."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "dungDiem",
+   "loi": "Yêu cầu 'dùng điểm cũ trước' nhưng code sắp xếp b.ngay - a.ngay (mới nhất trước), nên trừ điểm của lô mới trước."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "hoanDon",
+   "loi": "Yêu cầu 'trừ lại đúng số điểm đơn đó đã cộng' nhưng code tính lại bằng diemCuaDon(don.tien, hangHienTai) theo hạng hiện tại thay vì dùng don.diemDaCong và don.hangLucMua, nên số điểm trừ có thể sai khi hạng đã đổi."
+  }
+ ]
+}

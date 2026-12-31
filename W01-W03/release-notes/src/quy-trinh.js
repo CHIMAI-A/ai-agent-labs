@@ -19,6 +19,9 @@ export function dinhTuyen({ title }) {
 }
 
 const CAM = /https?:\/\/(?!docs\.)|localhost|sk-ant|password|@\w+\.\w+/i;
+// So nguyên con số, không so chuỗi con: "7" không khớp với "700". Chấp nhận hai cách viết khác: 5.000 là 5000, và 0,7 giây là 700 ms.
+const cacSo = (chu) => (chu.match(/\d+([.,]\d+)*/g) ?? []).map((x) => Number(/^\d{1,3}([.,]\d{3})+$/.test(x) && !/^0/.test(x) ? x.replace(/[.,]/g, '') : x.replace(',', '.')));
+const soLa = (chu, goc) => { const co = new Set(cacSo(goc)); const ms = new Set([...goc.matchAll(/(\d+) ?ms\b/g)].map((m) => Number(m[1]) / 1000)); return cacSo(chu).filter((x) => !co.has(x) && !ms.has(x)); };
 export function loiNoiDung(notes, changes) {
   const can = changes.filter((c) => c.type !== 'internal').map((c) => c.id);
   const co = notes.map((n) => n.id);
@@ -26,23 +29,23 @@ export function loiNoiDung(notes, changes) {
     ...can.filter((i) => !co.includes(i)).map((i) => `Thiếu ${i}.`),
     ...co.filter((i, k) => !can.includes(i) || co.indexOf(i) !== k).map((i) => `${i} thừa, trùng hoặc là việc nội bộ.`),
     ...notes.filter((n) => CAM.test(n.text)).map((n) => `${n.id} có thông tin không nên công bố.`),
-    ...notes.flatMap((n) => { const c = changes.find((x) => x.id === n.id); const so = (n.text.match(/\d+([.,]\d+)?/g) ?? []).map((s) => s.replace(',', '.')); return c ? so.filter((s) => !`${c.title} ${c.body}`.includes(s)).map((s) => `${n.id} có số ${s} không có trong thay đổi gốc.`) : []; }),
+    ...notes.flatMap((n) => { const c = changes.find((x) => x.id === n.id); return c ? soLa(n.text, `${c.title} ${c.body}`).map((x) => `${n.id} có số ${x} không có trong thay đổi gốc.`) : []; }),
     ...changes.filter((c) => c.breaking).flatMap((c) => (notes.find((n) => n.id === c.id)?.section === 'breaking' ? [] : [`${c.id} phải nằm ở mục breaking.`])),
   ];
 }
 
 export async function chay(input, { llm, dir, ghi: g, ban, han = {} }) {
-  const h = { timeoutMs: 60_000, nhanhTimeoutMs: 60_000, nganSachToken: 60_000, ...han };
+  const h = { timeoutMs: 60_000, nhanhTimeoutMs: 60_000, nganSachToken: 60_000, nganSachUsd: 0.5, ...han };
   const run_id = bam([input, ban]); // cùng đầu vào và cùng phiên bản thì cùng một lần chạy
   const t0 = Date.now();
   const ghi = (e) => g({ run_id, t_ms: Date.now() - t0, ...e });
   mkdirSync(dir, { recursive: true });
   const f = join(dir, `${run_id}.json`);
   const st = existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : { run_id, version: input.version, ban, steps: {} };
-  const ns = nganSach(h.nganSachToken);
+  const ns = nganSach(h.nganSachToken, { usd: h.nganSachUsd });
   const goi = (v, timeoutMs = h.timeoutMs) => goiModel(llm, v, { ns, ghi, timeoutMs, backoffMs: h.backoffMs });
   const buoc = async (ten, viec) => { if (st.steps[ten]) { ghi({ event: 'step', step: ten, resumed: true }); return st.steps[ten]; } ghi({ event: 'step', step: ten }); st.steps[ten] = await viec(); writeFileSync(f, JSON.stringify(st, null, 1)); return st.steps[ten]; };
-  const ket = (status, them = {}) => { ghi({ event: 'finish', status, ...them, tokens: ns.daDung }); return { run_id, status, ...them, state: st }; };
+  const ket = (status, them = {}) => { ghi({ event: 'finish', status, ...them, tokens: ns.daDung, usd: ns.daDungUsd }); return { run_id, status, ...them, state: st }; };
 
   try {
     const changes = await buoc('phan_loai', async () => {

@@ -1,0 +1,11 @@
+| Lượt | Cách | Lỗi tìm được | Báo thêm ngoài đáp án | Token | Thời gian | Bỏ sót |
+|---|---|---|---|---|---|---|
+| 1 | một agent | 24/24 | 0 | 69007 | 31s | - |
+| 2 | một agent | 24/24 | 0 | 68916 | 30s | - |
+| 3 | một agent | 24/24 | 0 | 68327 | 28s | - |
+| 1 | ba agent | 24/24 | 0 | 185552 | 19s | - |
+| 2 | ba agent | 24/24 | 1 | 186499 | 20s | - |
+| 3 | ba agent | 24/24 | 0 | 185799 | 18s | - |
+
+Trung bình: một agent 24.0/24, 68750 token, 30s. Ba agent 24.0/24, 185950 token, 19s.
+Chênh lệch: 0.0 lỗi, token gấp 2.70 lần, thời gian bằng 0.63 lần.

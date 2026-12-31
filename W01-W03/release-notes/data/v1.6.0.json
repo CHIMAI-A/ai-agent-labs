@@ -1,0 +1,8 @@
+{ "version": "1.6.0", "changes": [
+  { "id": "C1", "title": "feat: export orders to CSV", "body": "Shop owners can export up to 5000 orders per file. Larger exports are cut at 5000 rows without a warning for now." },
+  { "id": "C2", "title": "perf: faster product search", "body": "p95 went from 900 ms to 400 ms for shops with more than 10000 products. Small shops see no difference." },
+  { "id": "C3", "title": "feat!: API keys now expire after 90 days", "body": "BREAKING: keys created before this release stop working on 2027-03-01. Migration: create a new key in Settings > API and replace the old one." },
+  { "id": "C4", "title": "fix: customers could see the phone number of another customer on the tracking page", "body": "Only happened when two orders shared one tracking code. Found by Lan from support, ticket on the internal board SUP-881." },
+  { "id": "C5", "title": "feat: dark mode (beta)", "body": "Off by default. The checkout page is not supported yet." },
+  { "id": "C6", "title": "refactor: split payment worker", "body": "No behavior change." }
+] }

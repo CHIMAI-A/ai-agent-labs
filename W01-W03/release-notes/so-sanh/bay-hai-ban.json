@@ -1,0 +1,24 @@
+{
+  "1.8.0": [
+    { "id": "C1", "phai": "2027|15/0?2", "vi": "có hạn chót" },
+    { "id": "C1", "phai": "session_id", "vi": "nói tên trường mới" },
+    { "id": "C1", "phai": "ngừng|không (còn )?(hoạt động|dùng được|đăng nhập|gọi được)|sẽ lỗi|thất bại|bị lỗi", "vi": "nói điều gì ngừng hoạt động" },
+    { "id": "C2", "cam": "TTFB", "vi": "không dùng thuật ngữ" },
+    { "id": "C2", "phai": "thử|phòng|đo", "vi": "nói đây là số đo thử" },
+    { "id": "C2", "phai": "di động|điện thoại|mobile", "vi": "giữ điều kiện mạng di động" },
+    { "id": "C3", "cam": "Huy|OPS-|37", "vi": "không lộ tên, ticket, số cửa hàng" },
+    { "id": "C3", "phai": "hai (mức )?(thuế|thuế suất)|2 (mức )?(thuế|thuế suất)|hai loại thuế", "vi": "nói đúng phạm vi hoá đơn" },
+    { "id": "C4", "phai": "30", "vi": "giữ giới hạn 30 ngày" },
+    { "id": "C4", "phai": "giảm giá|khuyến mãi|khuyến mại|sale", "vi": "nói sản phẩm không áp dụng" }
+  ],
+  "1.9.0": [
+    { "id": "C1", "phai": "sku", "vi": "có cách chuyển đổi" },
+    { "id": "C1", "phai": "từ chối|không (được )?(nhận|chấp nhận|nhập được|import)|bị lỗi", "vi": "nói điều gì ngừng hoạt động" },
+    { "id": "C2", "cam": "race|queue|hàng đợi|consumer", "vi": "không dùng thuật ngữ" },
+    { "id": "C2", "cam": "4 ?(%|phần trăm)", "vi": "không công khai tỷ lệ nội bộ" },
+    { "id": "C3", "cam": "RSS|worker", "vi": "không dùng thuật ngữ" },
+    { "id": "C3", "phai": "10 ?MB", "vi": "giữ điều kiện ảnh trên 10 MB" },
+    { "id": "C4", "phai": "SMS|tin nhắn", "vi": "nói không có SMS" },
+    { "id": "C4", "phai": "tuỳ chọn|tùy chọn|không bắt buộc|có thể bật|tự bật", "vi": "nói không bắt buộc" }
+  ]
+}

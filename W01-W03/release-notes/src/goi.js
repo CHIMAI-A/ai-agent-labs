@@ -5,17 +5,27 @@ import { join } from 'node:path';
 export class LoiGoi extends Error {
   constructor(code, { retryable = false } = {}) { super(code); Object.assign(this, { code, retryable }); }
 }
-export class HetNganSach extends Error { constructor() { super('BUDGET_EXHAUSTED'); this.code = 'BUDGET_EXHAUSTED'; } }
+export class HetNganSach extends Error { constructor(code) { super(code); this.code = code; } }
+
+// USD cho một triệu token, https://platform.claude.com/docs/en/about-claude/pricing (đọc ngày 31/12/2026).
+export const GIA = { 'claude-opus-5-6': { vao: 4, ra: 20 }, 'claude-sonnet-5-6': { vao: 2, ra: 10 } };
 
 const ngu = (ms) => new Promise((r) => setTimeout(r, ms));
 export const uocToken = (x) => Math.ceil(JSON.stringify(x).length / 4);
 
-/** Ngân sách dùng chung. Giữ chỗ trước khi gọi, nên nhiều worker chạy song song cũng không vượt quá. */
-export function nganSach(tong) {
-  let dung = 0, giu = 0;
+/** Ngân sách dùng chung, tính theo token và theo tiền. Giữ chỗ trước khi gọi, nên nhiều worker chạy song song cũng không vượt quá. */
+export function nganSach(tong, { usd = Infinity, model = 'claude-opus-5-6' } = {}) {
+  const tien = (vao, ra) => (vao * GIA[model].vao + ra * GIA[model].ra) / 1e6;
+  let dung = 0, giu = 0, dungUsd = 0, giuUsd = 0;
   return {
-    get daDung() { return dung; }, tong,
-    giuCho(n) { if (dung + giu + n > tong) throw new HetNganSach(); giu += n; return (that) => { giu -= n; dung += that; }; },
+    get daDung() { return dung; }, get daDungUsd() { return Number(dungUsd.toFixed(6)); }, tong,
+    giuCho(vao, ra) {
+      const n = vao + ra, t = tien(vao, ra);
+      if (dung + giu + n > tong) throw new HetNganSach('BUDGET_EXHAUSTED');
+      if (dungUsd + giuUsd + t > usd) throw new HetNganSach('COST_EXHAUSTED');
+      giu += n; giuUsd += t;
+      return (v, r) => { giu -= n; giuUsd -= t; dung += v + r; dungUsd += tien(v, r); };
+    },
   };
 }
 
@@ -26,7 +36,7 @@ export function nganSach(tong) {
 export async function goiModel(llm, { vai, system, user, kiem, maxOut = 1500 }, { ns, ghi, timeoutMs = 60_000, retries = 2, backoffMs = 500 }) {
   let saiKhuon = 0;
   for (let lan = 1; ; lan++) {
-    const tra = ns.giuCho(uocToken({ system, user }) + maxOut);
+    const tra = ns.giuCho(uocToken({ system, user }), maxOut);
     const t0 = Date.now();
     // Không dùng AbortSignal.timeout: đồng hồ của nó không giữ tiến trình sống, chương trình có thể thoát khi đang chờ.
     const ac = new AbortController();
@@ -35,13 +45,13 @@ export async function goiModel(llm, { vai, system, user, kiem, maxOut = 1500 }, 
     let data, loi;
     try {
       data = await llm({ vai, system, user, max_tokens: maxOut }, { signal });
-      tra(uocToken({ system, user }) + uocToken(data));
+      tra(uocToken({ system, user }), uocToken(data));
     } catch (e) {
-      tra(uocToken({ system, user }));
+      tra(uocToken({ system, user }), 0);
       loi = signal.aborted ? new LoiGoi('TIMEOUT', { retryable: true }) : e instanceof LoiGoi ? e : new LoiGoi('UNKNOWN');
     } finally { clearTimeout(hen); }
     const sai = loi ? null : kiem(data);
-    ghi({ event: 'llm', vai, attempt: lan, ok: !loi && !sai, error: loi?.code ?? sai ?? undefined, ms: Date.now() - t0, tokens_used: ns.daDung });
+    ghi({ event: 'llm', vai, attempt: lan, ok: !loi && !sai, error: loi?.code ?? sai ?? undefined, ms: Date.now() - t0, tokens_used: ns.daDung, usd_used: ns.daDungUsd });
     if (!loi && !sai) return data;
     if (sai && ++saiKhuon > 1) throw new LoiGoi('INVALID_OUTPUT');
     if (loi && (!loi.retryable || lan > retries)) throw loi;

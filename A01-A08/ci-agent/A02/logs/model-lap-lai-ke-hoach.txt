@@ -1,0 +1,12 @@
+Bắt đầu refactor-1798731881559: Đổi tên hàm calc thành tinhTong trong mọi file, hành vi giữ nguyên
+s1 xong: Thêm tinhTong vào gia.js, tạm giữ calc làm tên cũ
+s2 hỏng: Không tìm thấy đúng một chỗ "total: calc(items)" trong src/hoa-don.js
+Model lập lại kế hoạch: Bước s2 hỏng vì tìm chuỗi "total: calc(items)", trong khi src/hoa-don.js hiện viết "tong: calc(items)". Kế hoạch mới dùng đúng chuỗi đang có trong file, chuyển lần lượt hoa-don.js và bao-cao.js sang tinhTong, rồi mới xoá tên cũ calc trong gia.js để test đạt sau từng bước.
+  bước mới s2b: Chuyển hoa-don.js sang tinhTong theo đúng nội dung hiện tại
+  bước mới s3: Chuyển bao-cao.js sang tinhTong
+  bước mới s4: Xoá tên cũ calc trong gia.js khi không còn file nào trong src dùng
+s2b xong: Chuyển hoa-don.js sang tinhTong theo đúng nội dung hiện tại
+s3 xong: Chuyển bao-cao.js sang tinhTong
+s4 xong: Xoá tên cũ calc trong gia.js khi không còn file nào trong src dùng
+Xong cả kế hoạch.
+mã thoát 0

@@ -1,0 +1,47 @@
+{
+ "tokens": 62329,
+ "ms": 15491,
+ "tools": 3,
+ "findings": [
+  {
+   "file": "gio-hang.js",
+   "ham": "themMon",
+   "loi": "Rule \"hai món là một khi cùng mã và cùng màu\" bị sai: hàm so khớp chỉ theo mã (cungMon chỉ so a.ma === b.ma), nên hai món cùng mã khác màu bị gộp thành một."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "datSoLuong",
+   "loi": "Rule \"đặt số lượng 0 là bỏ món\" bị sai: soLuong 0 bị coi là falsy nên biểu thức soLuong || x.soLuong giữ nguyên số cũ, món không bị bỏ."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "tongTien",
+   "loi": "Rule \"tổng tiền chỉ làm tròn một lần, ở cuối\" bị sai: Math.round được gọi trên từng món trong reduce, nên làm tròn nhiều lần."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "gopGio",
+   "loi": "Rule \"gộp giỏ thì cộng số lượng\" bị sai: dùng Math.max(cu.soLuong, mon.soLuong) thay vì cộng, nên số lượng không được cộng dồn."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "boGiu",
+   "loi": "Rule \"bỏ giữ không làm phần giữ xuống dưới 0\" bị sai: giu[ma] = giu - soLuong không có chặn dưới, phần giữ có thể thành số âm."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "canCanhBao",
+   "loi": "Rule \"cảnh báo khi số bán được bằng hoặc dưới ngưỡng\" bị sai: dùng banDuoc(ma) < nguong nên bỏ sót các món có số bán được đúng bằng ngưỡng."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "giuNhieu",
+   "loi": "Rule \"giữ nhiều món thì hoặc được hết, hoặc không giữ món nào\" bị sai: khi một món thiếu hàng, các món đứng trước đã được giữ trong giu nhưng không được hoàn lại, và hàm vẫn trả false."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "giuHang",
+   "loi": "Rule \"số bán được là tồn trừ phần đang giữ\" bị sai: kiểm tra this.ton[ma] < soLuong thay vì banDuoc(ma), nên có thể giữ vượt số bán được khi đã có phần giữ."
+  }
+ ]
+}

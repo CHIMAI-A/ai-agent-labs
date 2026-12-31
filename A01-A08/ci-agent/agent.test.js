@@ -152,3 +152,53 @@ test('Schema dùng được với strict mode', () => {
   };
   [...TOOLS, REPORT_TOOL].forEach((t) => xet(t.schema));
 });
+
+test('Ngữ cảnh đầy: dọn kết quả cũ trước, vẫn đầy mới tóm tắt, phần đầu không đổi', async () => {
+  const { mkdtempSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const { boNho } = await import('./A05/bo-nho.js');
+  const memory = boNho(mkdtempSync(join(tmpdir(), 'nho-')), 'an');
+  const dai = TOOLS.map((t) => (t.name === 'get_ci_status' ? { ...t, run: ({ job_id }) => ({ state: 'failed', job_id, ghi: 'x'.repeat(8000) }) } : t));
+  const nam = [101, 102, 103, 104, 105, 106].map((n) => status(`job-${n}`));
+  const phanDau = (r) => JSON.stringify([r.tools, r.system]);
+
+  const a = gia(...nam, dung('refusal'));
+  const kq = await chay(a, { contextTokens: 12_000 }, { tools: dai, memory });
+  assert.ok(kq.trace.some((e) => e.event === 'context_cleared' && e.after < e.before));
+  assert.ok(!kq.trace.some((e) => e.event === 'compacted'), 'dọn là đủ thì không tóm tắt');
+  assert.match(JSON.stringify(a.nhan.at(-1).messages), /đã dọn/);
+  assert.equal(new Set(a.nhan.map(phanDau)).size, 1, 'system và tools giống hệt nhau ở mọi lượt');
+  assert.deepEqual(a.nhan[0].system[0].cache_control, { type: 'ephemeral' });
+
+  const tom = dung('end_turn', [{ type: 'text', text: 'Đã biết: job-101 lỗi.' }]);
+  const b = gia(status(), status('job-102'), tom, baoCao({ evidence: [{ tool: 'get_ci_status', quote: 'job-101' }] }));
+  const kb = await chay(b, { contextTokens: 6000 }, { tools: dai });
+  assert.ok(kb.trace.some((e) => e.event === 'compacted' && e.after < e.before));
+  assert.equal(b.nhan[2].tool_choice.type, 'none');
+  assert.equal(b.nhan[3].messages.length, 1);
+  assert.match(b.nhan[3].messages[0].content, /Đã biết: job-101 lỗi/);
+  assert.equal(kb.status, 'completed', 'bằng chứng vẫn được đối chiếu với kết quả gốc sau khi nén');
+  assert.equal((await chay(gia(status(), status('job-102'), dung('max_tokens')), { contextTokens: 6000 }, { tools: dai })).detail, 'compaction_failed');
+});
+
+test('Bộ nhớ là tool: ghi, lần sau đọc lại, bí mật bị từ chối, không dùng làm bằng chứng', async () => {
+  const { mkdtempSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const { boNho } = await import('./A05/bo-nho.js');
+  const dir = mkdtempSync(join(tmpdir(), 'nho-'));
+  const ghi = (fact) => goi(['save_memory', { topic: 'giảm giá', fact, source: 'job-101' }]);
+  const a = gia(ghi('percent có thể null'), ghi('token: abc123'), dung('refusal'));
+  await chay(a, {}, { memory: boNho(dir, 'an') });
+  assert.match(a.nhan[1].messages.at(-1).content[0].content, /created/);
+  assert.match(a.nhan[2].messages.at(-1).content[0].content, /MEMORY_REJECTED/);
+  const doc = goi(['recall_memory', { query: 'giảm giá' }]);
+  const b = gia(doc, baoCao({ evidence: [{ tool: 'recall_memory', quote: 'percent có thể null' }] }), dung('refusal'));
+  await chay(b, {}, { memory: boNho(dir, 'an') });
+  assert.match(b.nhan[1].messages.at(-1).content[0].content, /percent có thể null/);
+  assert.match(b.nhan[2].messages.at(-1).content[0].content, /REPORT_REJECTED/);
+  const c = gia(doc, dung('refusal'));
+  await chay(c, {}, { memory: boNho(dir, 'binh') });
+  assert.match(c.nhan[1].messages.at(-1).content[0].content, /"items":\[\]/);
+});

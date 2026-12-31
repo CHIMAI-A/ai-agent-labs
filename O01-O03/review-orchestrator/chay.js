@@ -23,7 +23,7 @@ const han = { workerTimeoutMs: 600_000 };
 const r = await review(diff, { llm, ghi, han, tuyenEp: v.tuyen });
 let nhan = null;
 if (r.tuyen === 'orchestrator' && r.findings.length) {
-  nhan = await tongHop(r, { llm, ns: nganSach(60_000), ghi: (e) => ghi({ run_id: r.run_id, ...e }), han });
+  nhan = await tongHop(r, { llm, ns: nganSach(60_000, { usd: 0.5 }), ghi: (e) => ghi({ run_id: r.run_id, ...e }), han });
   await dang(dichVuComment({ timeoutSauKhiGhi: 1 }), { run_id: r.run_id, pr: 21, body: nhan.comment }, { ghi: (e) => ghi({ run_id: r.run_id, ...e }) });
 }
 writeFileSync(new URL(`logs/${v.ten ?? ten}.ket-qua.json`, import.meta.url), JSON.stringify({ review: r, nhan_xet: nhan }, null, 1));

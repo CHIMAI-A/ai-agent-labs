@@ -1,0 +1,57 @@
+$ node cli.js phien-ban 2026-12-31.2
+Đang dùng 2026-12-31.2: {"model":"claude-opus-5-6","prompt":"viet-v2","ghi_chu":"Nói rõ điều gì ngừng hoạt động, bỏ thuật ngữ và con số nội bộ"}
+
+$ node cli.js viet v1.8.0
+stopped ở cong_3_ban_cuoi
+- C2 có số 0.7 không có trong thay đổi gốc.
+- C2 có số 0.3 không có trong thay đổi gốc.
+
+--- Giả sử bản 2 có vấn đề: quay về bản 1
+$ node cli.js phien-ban 2026-12-31.1
+Đang dùng 2026-12-31.1: {"model":"claude-opus-5-6","prompt":"viet-v1","ghi_chu":"Bản đầu"}
+
+$ node cli.js viet v1.8.0
+stopped ở cong_3_ban_cuoi
+- C2 có số 0.7 không có trong thay đổi gốc.
+- C2 có số 0.3 không có trong thay đổi gốc.
+
+--- Xem prompt nào đã được dùng
+bản 2 gửi prompt có câu 'điều gì sẽ ngừng hoạt động': 1 lần
+--- Xong thử, dùng bản 2
+$ node cli.js phien-ban 2026-12-31.2
+Đang dùng 2026-12-31.2: {"model":"claude-opus-5-6","prompt":"viet-v2","ghi_chu":"Nói rõ điều gì ngừng hoạt động, bỏ thuật ngữ và con số nội bộ"}
+
+$ node cli.js theo-doi
+| Lần chạy | Kết quả | Token (ước lượng) | Thời gian | Gọi model lỗi |
+|---|---|---|---|---|
+| v1.4.0-nhanh-treo | waiting_approval | 2526 | 75s | 3 |
+| v1.4.0 | waiting_approval | 3464 | 28s | 0 |
+| v1.5.0 | stopped (cong_1_du_thong_tin) | 217 | 6s | 0 |
+| v1.8.0-ban-2 | stopped (cong_3_ban_cuoi) | 3423 | 28s | 0 |
+| v1.8.0-quay-lai-ban-1 | stopped (cong_3_ban_cuoi) | 3310 | 21s | 0 |
+
+Cảnh báo: không có. Góp ý đang chờ: 0.
+
+--- Sửa cổng 3 (đổi ms sang giây), chạy tiếp từ trạng thái đã lưu
+$ node cli.js viet v1.8.0 --log v1.8.0-ban-2-chay-tiep
+waiting_approval
+run_id 3f76fbc56804a654, mã băm a4e6815121e34fad
+
+# Phiên bản 1.8.0
+
+## Thay đổi cần chú ý
+
+- Từ ngày 15/02/2027, cách đăng nhập cũ (POST /v1/login) bị gỡ bỏ và phần mềm kết nối nào còn dùng sẽ không đăng nhập được; để chuyển đổi, hãy gọi POST /v2/session và đọc trường session_id thay cho token_id trong phản hồi.
+
+## Tính năng mới
+
+- Bạn có thể đặt lịch thay đổi giá trước tối đa 30 ngày, không áp dụng cho sản phẩm đang giảm giá.
+
+## Nhanh hơn
+
+- Trang thanh toán bắt đầu phản hồi nhanh hơn trên mạng di động, từ 0,7 giây xuống 0,3 giây trong thử nghiệm tại phòng lab của chúng tôi; trên máy tính không thay đổi.
+
+## Sửa lỗi
+
+- Đã sửa lỗi một số hóa đơn hiển thị sai thuế, chỉ xảy ra với hóa đơn có hai mức thuế suất.
+

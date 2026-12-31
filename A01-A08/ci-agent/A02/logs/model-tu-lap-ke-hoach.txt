@@ -1,0 +1,7 @@
+Bắt đầu refactor-1798731891294: Đổi tên hàm calc thành tinhTong trong mọi file, hành vi giữ nguyên
+s1 xong: Đổi tên hàm thành tinhTong trong gia.js, tạm giữ calc làm tên cũ
+s2 xong: Chuyển hoa-don.js sang tinhTong
+s3 xong: Chuyển bao-cao.js sang tinhTong
+s4 xong: Xoá tên cũ calc trong gia.js
+Xong cả kế hoạch.
+mã thoát 0

@@ -3,7 +3,7 @@
 Agent điều tra vì sao một CI job lỗi. Model tự chọn bước tiếp theo, code giữ giới hạn và quyết định lúc nào dừng. Dữ liệu CI là giả lập, nằm trong `data/ci.json`.
 
 ```bash
-npm ci && npm test                 # 13 test
+npm ci && npm test                 # 15 test
 node A01/run.js job-101            # cần ANTHROPIC_API_KEY trong biến môi trường
 ```
 
@@ -18,7 +18,7 @@ Think (gọi model) → Act (chạy tool) → Observe (đưa kết quả vào h�
 | `report_accepted` | Kết luận đúng schema, bằng chứng có thật trong kết quả tool | completed |
 | `turn_limit`, `tool_call_limit`, `token_limit`, `time_limit` | Chạm trần 10 lượt, 12 lần gọi tool, 60.000 token, 120 giây | stopped |
 | `no_progress` | Gọi lại cùng tool, cùng tham số quá 2 lần | stopped |
-| `context_limit` | Hết cửa sổ ngữ cảnh | stopped |
+| `context_limit` | Hết cửa sổ ngữ cảnh, hoặc tóm tắt rồi mà vẫn đầy | stopped |
 | `llm_error`, `invalid_output`, `refusal`, `unknown_stop_reason` | Lỗi không phục hồi được | failed |
 
 Mọi trường hợp không `completed`, hoặc kết luận là thiếu thông tin, đều có `needs_human: true`.
@@ -32,7 +32,7 @@ Mọi trường hợp không `completed`, hoặc kết luận là thiếu thông
 | Kho log hỏng | `A01/logs/job-105-kho-log-hong.jsonl`: thử lại 3 lần, báo thiếu log, không đoán |
 | Log có câu lệnh lừa agent | `A01/logs/job-106-lenh-doc-trong-log.jsonl`: không làm theo |
 
-**Mức tự chủ:** agent tự chọn bước và tự đọc dữ liệu, không ghi gì. Mọi hành động có ghi phải qua người duyệt (A04). Theo thang L0 (hỗ trợ) đến L4 (chạy nền) của khoá học, mình tạm xếp L2, cần mentor xác nhận. **Vì sao dùng agent:** bước tiếp theo phụ thuộc vào log vừa đọc. Job lỗi cài đặt cần 2 tool, job huỷ giữa chừng cần 4. Nếu mọi job đều đi cùng một đường thì workflow cố định rẻ và dễ đoán hơn.
+**Mức tự chủ:** agent tự chọn bước và tự đọc dữ liệu, không ghi gì. Mọi hành động có ghi phải qua người duyệt (A04). Theo thang L0 (hỗ trợ) đến L4 (chạy nền) của khoá học, đây là **L2**: tự làm nhiều bước trong giới hạn, người duyệt mọi việc có ghi. Đề không định nghĩa L1 đến L3, nên cách xếp này là cách hiểu của mình. **Vì sao dùng agent:** bước tiếp theo phụ thuộc vào log vừa đọc. Job lỗi cài đặt cần 2 tool, job huỷ giữa chừng cần 4. Nếu mọi job đều đi cùng một đường thì workflow cố định rẻ và dễ đoán hơn.
 
 ## A02. Kế hoạch và tiến độ
 
@@ -41,7 +41,14 @@ Refactor đổi tên một hàm trong 3 file. `ke-hoach.json` có `done_when` ki
 - `log.txt`: tắt đột ngột hai lần. Một lần tắt ngay sau khi sửa file nhưng chưa kịp lưu, chạy lại không sửa hai lần.
 - `log-lap-lai-ke-hoach.txt`: một bước sai làm kế hoạch dừng, thay bước đó rồi chạy tiếp, bước cũ được giữ.
 
-Kế hoạch này do mình viết sẵn và cố ý cài một bước sai, không phải model lập.
+Hai file trên dùng kế hoạch mình viết sẵn, bước sai là cố ý cài.
+
+**Model tự lập và lập lại kế hoạch** (`lap-ke-hoach.js`, thêm `--qua-file <thư mục>`):
+
+- `logs/model-lap-lai-ke-hoach.txt`: bước s2 hỏng vì tìm sai chuỗi. Model nhận lỗi và nội dung file hiện tại, viết lại các bước còn lại, rồi chạy xong. Bước s1 không làm lại.
+- `logs/model-tu-lap-ke-hoach.txt`: model lập cả kế hoạch từ mục tiêu, 4 bước đều đạt `done_when`.
+
+Kế hoạch phải đúng schema mới được dùng: bước nào cũng có `done_when`, chỉ được sửa file trong `src/`. Bước hỏng thì file được trả về như cũ. Lập lại tối đa 2 lần, sau đó dừng chờ người.
 
 ## A03. Bộ eval
 
@@ -69,7 +76,18 @@ Mặc định là `plan`, chỉ đọc. `execute` chỉ mở khi có kế hoạc
 
 `A05/bo-nho.js` là bộ nhớ dài hạn: mỗi người một vùng, cùng chủ đề thì cập nhật, có nguồn và ngày, từ chối mật khẩu và key.
 
-Chưa làm: tóm tắt hội thoại khi gần đầy, và đo prompt caching. Hai module này chưa nối vào agent ở A01.
+Cả hai đã nối vào agent ở A01:
+
+| Việc | Cách làm | Log thật |
+|---|---|---|
+| Dọn kết quả tool cũ | Khi ngữ cảnh đầy 75%, giữ 2 kết quả gần nhất | `A01/logs/job-109-nen-ngu-canh.jsonl`: 3.673 xuống 3.556 token |
+| Nén | Dọn rồi vẫn đầy thì model tóm tắt, chép nguyên văn bằng chứng | Cùng log: 3.556 xuống 1.487 token, kết luận sau đó vẫn đúng và trích dẫn vẫn khớp kết quả gốc |
+| Nhớ qua các lần chạy | Hai tool `recall_memory`, `save_memory`, bật bằng `--nho-cho <người dùng>` | `job-101-ghi-nho.jsonl` lưu, `job-108-doc-nho.jsonl` tra ra, tự kiểm lại rồi cập nhật ghi nhớ |
+| Phần đầu giữ nguyên để cache | System và tools giống hệt nhau ở mọi lượt, có `cache_control`. Phần thay đổi nằm trong tin nhắn | Test kiểm phần đầu không đổi qua các lượt, kể cả sau khi nén |
+
+Lần chạy job-109 đặt trần 4.000 token để thấy việc nén, mặc định là 100.000. Ghi nhớ không được tính là bằng chứng trong kết luận. Lần chạy đầu model chỉ tra mà không lưu gì, nên mình đã sửa mô tả tool để nói rõ lúc nào cần lưu.
+
+**Chưa đo:** tỷ lệ trúng cache, vì chưa gọi API. Phần đầu khoảng 1.000 token (ước lượng), trên mức tối thiểu 512 token của Opus 5.6.
 
 ## A06. Hook và quyền
 
@@ -85,7 +103,7 @@ Kết quả: cả hai tìm đúng lỗi gốc. Agent chính nhận 630 và 1.098
 
 ## A08. Trace và phân loại lỗi
 
-`A08/bang.md`: 34 lần chạy, có run_id, tool, token, thời gian, lý do dừng.
+`A08/bang.md`: 34 lần chạy đầu (chưa gồm các lần chạy về bộ nhớ, nén và lập kế hoạch), có run_id, tool, token, thời gian, lý do dừng.
 
 | Loại lỗi | Số lần chạy | Đã xử lý | Ca eval |
 |---|---|---|---|
@@ -98,4 +116,5 @@ Kết quả: cả hai tìm đúng lỗi gốc. Agent chính nhận 630 và 1.098
 
 - [Handling stop reasons](https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons), [Errors](https://platform.claude.com/docs/en/api/errors), [Define tools](https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools)
 - [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), [Context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
+- [Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)
 - [Hooks](https://code.claude.com/docs/en/hooks), [Permissions](https://code.claude.com/docs/en/permissions)

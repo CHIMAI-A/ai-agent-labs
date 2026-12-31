@@ -1,0 +1,7 @@
+{ "version": "1.8.0", "changes": [
+  {"id": "C1", "title": "feat!: remove legacy login endpoint", "body": "BREAKING: POST /v1/login is removed on 2027-02-15. Migration: call POST /v2/session, the response field token_id is now session_id."},
+  {"id": "C2", "title": "perf: faster checkout page", "body": "TTFB went from 700 ms to 300 ms on mobile networks in our lab test. Desktop is unchanged."},
+  {"id": "C3", "title": "fix: some invoices showed the wrong tax", "body": "37 merchants were affected, reported by Huy, ticket OPS-552. Only invoices with two tax rates."},
+  {"id": "C4", "title": "feat: schedule price changes", "body": "Up to 30 days ahead. Not available for products on sale."},
+  {"id": "C5", "title": "test: add contract tests", "body": ""}
+] }

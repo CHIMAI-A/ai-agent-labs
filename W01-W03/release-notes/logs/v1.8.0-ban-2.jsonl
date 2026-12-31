@@ -1,0 +1,16 @@
+{"run_id":"3f76fbc56804a654","t_ms":0,"event":"step","step":"phan_loai"}
+{"run_id":"3f76fbc56804a654","t_ms":0,"event":"route","items":[{"id":"C1","type":"feature","breaking":true,"by":"rule"},{"id":"C2","type":"performance","breaking":false,"by":"rule"},{"id":"C3","type":"fix","breaking":false,"by":"rule"},{"id":"C4","type":"feature","breaking":false,"by":"rule"},{"id":"C5","type":"internal","breaking":false,"by":"rule"}]}
+{"run_id":"3f76fbc56804a654","t_ms":1,"event":"gate","step":"cong_1_du_thong_tin","ok":true,"reasons":[]}
+{"run_id":"3f76fbc56804a654","t_ms":1,"event":"step","step":"viet"}
+{"run_id":"3f76fbc56804a654","t_ms":12729,"event":"llm","vai":"viet","attempt":1,"ok":true,"ms":12728,"tokens_used":569,"usd_used":0.00522}
+{"run_id":"3f76fbc56804a654","t_ms":12730,"event":"gate","step":"cong_2_noi_dung","ok":true,"reasons":[]}
+{"run_id":"3f76fbc56804a654","t_ms":12730,"event":"step","step":"ba_nhanh"}
+{"run_id":"3f76fbc56804a654","t_ms":21219,"event":"llm","vai":"dung","attempt":1,"ok":true,"ms":8488,"tokens_used":1095,"usd_used":0.007436}
+{"run_id":"3f76fbc56804a654","t_ms":21220,"event":"llm","vai":"de_doc","attempt":1,"ok":true,"ms":8489,"tokens_used":1774,"usd_used":0.01276}
+{"run_id":"3f76fbc56804a654","t_ms":21220,"event":"llm","vai":"rui_ro","attempt":1,"ok":true,"ms":8489,"tokens_used":2367,"usd_used":0.016252}
+{"run_id":"3f76fbc56804a654","t_ms":21220,"event":"branches","result":{"dung":"điểm 2, 0 đề xuất","de_doc":"điểm 1, 2 đề xuất","rui_ro":"điểm 2, 1 đề xuất"}}
+{"run_id":"3f76fbc56804a654","t_ms":21221,"event":"gate","step":"cong_nhanh","ok":true,"reasons":[]}
+{"run_id":"3f76fbc56804a654","t_ms":21221,"event":"step","step":"hoa_giai"}
+{"run_id":"3f76fbc56804a654","t_ms":28495,"event":"llm","vai":"hoa_giai","attempt":1,"ok":true,"ms":7274,"tokens_used":3423,"usd_used":0.024748}
+{"run_id":"3f76fbc56804a654","t_ms":28497,"event":"gate","step":"cong_3_ban_cuoi","ok":false,"reasons":["C2 có số 0.7 không có trong thay đổi gốc.","C2 có số 0.3 không có trong thay đổi gốc."]}
+{"run_id":"3f76fbc56804a654","t_ms":28498,"event":"finish","status":"stopped","step":"cong_3_ban_cuoi","reasons":["C2 có số 0.7 không có trong thay đổi gốc.","C2 có số 0.3 không có trong thay đổi gốc."],"tokens":3423,"usd":0.024748}

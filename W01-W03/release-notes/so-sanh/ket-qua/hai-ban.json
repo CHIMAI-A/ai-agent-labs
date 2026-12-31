@@ -1,0 +1,286 @@
+[
+ {
+  "ver": "1.8.0",
+  "luot": 1,
+  "ban": {
+   "viet-v1": {
+    "notes": [
+     {
+      "id": "C1",
+      "section": "breaking",
+      "text": "Endpoint POST /v1/login sẽ bị gỡ bỏ vào ngày 15/02/2027; để chuyển đổi, hãy gọi POST /v2/session và đọc trường session_id thay cho token_id trong phản hồi."
+     },
+     {
+      "id": "C4",
+      "section": "feature",
+      "text": "Bạn có thể đặt lịch thay đổi giá trước tối đa 30 ngày, không áp dụng cho sản phẩm đang giảm giá."
+     },
+     {
+      "id": "C3",
+      "section": "fix",
+      "text": "Đã sửa lỗi một số hóa đơn hiển thị sai thuế, chỉ xảy ra với hóa đơn có hai mức thuế suất."
+     },
+     {
+      "id": "C2",
+      "section": "performance",
+      "text": "Trang thanh toán phản hồi nhanh hơn trên mạng di động: thời gian nhận byte đầu tiên (TTFB) giảm từ 700 ms xuống 300 ms trong thử nghiệm nội bộ của chúng tôi, còn trên máy tính không thay đổi."
+     }
+    ],
+    "tokens": 510,
+    "loi_cong": [],
+    "cham": {
+     "dung": 2,
+     "de_doc": 1,
+     "rui_ro": 2,
+     "why": "Khớp thay đổi gốc và có đủ ngày gỡ cùng cách chuyển đổi, nhưng còn thuật ngữ khó như Endpoint, TTFB, 'byte đầu tiên' và câu dài."
+    }
+   },
+   "viet-v2": {
+    "notes": [
+     {
+      "id": "C1",
+      "section": "breaking",
+      "text": "Từ ngày 15/02/2027, địa chỉ đăng nhập cũ POST /v1/login bị gỡ bỏ và mọi ứng dụng còn gọi địa chỉ này sẽ không đăng nhập được qua đó nữa; để chuyển đổi, hãy gọi POST /v2/session và đọc trường session_id thay cho token_id trong kết quả trả về."
+     },
+     {
+      "id": "C4",
+      "section": "feature",
+      "text": "Bạn có thể đặt lịch thay đổi giá trước tối đa 30 ngày, chưa áp dụng cho sản phẩm đang giảm giá."
+     },
+     {
+      "id": "C3",
+      "section": "fix",
+      "text": "Đã sửa lỗi một số hóa đơn hiển thị sai tiền thuế, chỉ xảy ra với hóa đơn có hai mức thuế suất."
+     },
+     {
+      "id": "C2",
+      "section": "performance",
+      "text": "Trang thanh toán bắt đầu phản hồi nhanh hơn trên mạng di động, từ 700 ms xuống 300 ms trong thử nghiệm nội bộ của chúng tôi; trên máy tính không thay đổi."
+     }
+    ],
+    "tokens": 576,
+    "loi_cong": [],
+    "cham": {
+     "dung": 2,
+     "de_doc": 1,
+     "rui_ro": 2,
+     "why": "Khớp thay đổi gốc, nêu rõ hệ quả khi còn gọi địa chỉ cũ và cách chuyển đổi, bỏ thuật ngữ TTFB nhưng câu C1 rất dài và vẫn đậm tính kỹ thuật."
+    }
+   }
+  }
+ },
+ {
+  "ver": "1.8.0",
+  "luot": 2,
+  "ban": {
+   "viet-v1": {
+    "notes": [
+     {
+      "id": "C1",
+      "section": "breaking",
+      "text": "POST /v1/login ngừng hoạt động từ ngày 15/02/2027: hãy chuyển sang gọi POST /v2/session và đổi tên trường token_id thành session_id khi đọc phản hồi."
+     },
+     {
+      "id": "C4",
+      "section": "feature",
+      "text": "Có thể lên lịch thay đổi giá sản phẩm trước tối đa 30 ngày, trừ sản phẩm đang giảm giá."
+     },
+     {
+      "id": "C3",
+      "section": "fix",
+      "text": "Sửa lỗi hiển thị sai thuế trên một số hóa đơn có hai mức thuế suất."
+     },
+     {
+      "id": "C2",
+      "section": "performance",
+      "text": "Trang thanh toán tải nhanh hơn trên mạng di động, với thời gian chờ phản hồi đầu tiên (TTFB) giảm từ 700 ms xuống 300 ms trong thử nghiệm tại phòng lab; bản trên máy tính không đổi."
+     }
+    ],
+    "tokens": 498,
+    "loi_cong": [],
+    "cham": {
+     "dung": 1,
+     "de_doc": 1,
+     "rui_ro": 2,
+     "why": "'Tải nhanh hơn' nói quá so với số đo TTFB và câu 'đổi tên trường' hơi lệch gốc; có ngày và cách chuyển đổi, nhưng vẫn còn thuật ngữ POST, TTFB."
+    }
+   },
+   "viet-v2": {
+    "notes": [
+     {
+      "id": "C1",
+      "section": "breaking",
+      "text": "Đường dẫn đăng nhập cũ POST /v1/login sẽ bị gỡ bỏ vào ngày 15/02/2027: nếu chưa chuyển đổi, phần đăng nhập đang dùng đường dẫn này sẽ ngừng hoạt động, vì vậy hãy chuyển sang gọi POST /v2/session và đổi tên trường token_id trong phản hồi thành session_id."
+     },
+     {
+      "id": "C4",
+      "section": "feature",
+      "text": "Bạn có thể lên lịch thay đổi giá trước tối đa 30 ngày; tính năng này không dùng được cho sản phẩm đang giảm giá."
+     },
+     {
+      "id": "C3",
+      "section": "fix",
+      "text": "Đã sửa lỗi hiển thị sai thuế trên một số hóa đơn có hai mức thuế suất."
+     },
+     {
+      "id": "C2",
+      "section": "performance",
+      "text": "Trang thanh toán phản hồi nhanh hơn trên mạng di động, thời gian chờ phản hồi đầu tiên giảm từ 700 ms xuống 300 ms trong thử nghiệm tại phòng lab của chúng tôi; trên máy tính không có thay đổi."
+     }
+    ],
+    "tokens": 588,
+    "loi_cong": [],
+    "cham": {
+     "dung": 1,
+     "de_doc": 1,
+     "rui_ro": 2,
+     "why": "Cảnh báo và cách chuyển đổi rõ, nhưng 'đổi tên trường token_id trong phản hồi' dễ hiểu sai là người dùng phải tự đổi phản hồi (thực ra phản hồi đã đổi sang session_id), và câu C1 dài, kỹ thuật."
+    }
+   }
+  }
+ },
+ {
+  "ver": "1.9.0",
+  "luot": 1,
+  "ban": {
+   "viet-v1": {
+    "notes": [
+     {
+      "id": "C1",
+      "section": "breaking",
+      "text": "Tệp CSV nhập vào giờ bắt buộc phải có dòng tiêu đề, tệp thiếu dòng này sẽ bị từ chối; để chuyển đổi, hãy thêm dòng sku,name,price vào đầu tệp."
+     },
+     {
+      "id": "C4",
+      "section": "feature",
+      "text": "Bạn có thể bật đăng nhập hai bước (không bắt buộc) bằng ứng dụng xác thực; chưa hỗ trợ nhận mã qua SMS."
+     },
+     {
+      "id": "C2",
+      "section": "fix",
+      "text": "Đã sửa lỗi email đặt lại mật khẩu có thể được gửi hai lần, từng xảy ra với khoảng 4% yêu cầu trong tháng 11."
+     },
+     {
+      "id": "C3",
+      "section": "performance",
+      "text": "Việc xử lý ảnh tải lên trên máy chủ dùng ít hơn 45% bộ nhớ với ảnh trên 10 MB; tốc độ tải lên không thay đổi."
+     }
+    ],
+    "tokens": 488,
+    "loi_cong": [
+     "C2 có số 11 không có trong thay đổi gốc."
+    ],
+    "cham": {
+     "dung": 2,
+     "de_doc": 1,
+     "rui_ro": 1,
+     "why": "Khớp gốc và có cách chuyển đổi, nhưng công bố tỷ lệ lỗi 4% nội bộ, 'chưa hỗ trợ SMS' ngầm gợi ý sẽ có, và C3 còn nặng kỹ thuật."
+    }
+   },
+   "viet-v2": {
+    "notes": [
+     {
+      "id": "C1",
+      "section": "breaking",
+      "text": "Tệp CSV nhập vào bắt buộc phải có dòng tiêu đề: tệp không có dòng này sẽ bị từ chối và không nhập được, vì vậy hãy thêm dòng sku,name,price vào đầu tệp trước khi nhập."
+     },
+     {
+      "id": "C4",
+      "section": "feature",
+      "text": "Bạn có thể bật đăng nhập hai bước nếu muốn; tính năng này chỉ dùng được với ứng dụng xác thực, không hỗ trợ SMS."
+     },
+     {
+      "id": "C2",
+      "section": "fix",
+      "text": "Đã sửa lỗi email đặt lại mật khẩu có thể được gửi đến hai lần."
+     },
+     {
+      "id": "C3",
+      "section": "performance",
+      "text": "Hệ thống dùng ít bộ nhớ hơn 45% khi xử lý ảnh tải lên có dung lượng trên 10 MB; tốc độ tải lên không thay đổi."
+     }
+    ],
+    "tokens": 538,
+    "loi_cong": [],
+    "cham": {
+     "dung": 2,
+     "de_doc": 1,
+     "rui_ro": 2,
+     "why": "Các câu khớp gốc, cảnh báo và cách chuyển đổi CSV rõ, không lộ số liệu nội bộ, nhưng câu C1 dài và C3 về bộ nhớ không nói người dùng được gì."
+    }
+   }
+  }
+ },
+ {
+  "ver": "1.9.0",
+  "luot": 2,
+  "ban": {
+   "viet-v1": {
+    "notes": [
+     {
+      "id": "C1",
+      "section": "breaking",
+      "text": "Nhập CSV yêu cầu có dòng tiêu đề và sẽ từ chối tệp không có dòng này: hãy thêm dòng sku,name,price vào đầu tệp trước khi nhập."
+     },
+     {
+      "id": "C4",
+      "section": "feature",
+      "text": "Thêm đăng nhập hai lớp, là tùy chọn và chỉ dùng được với ứng dụng xác thực, không hỗ trợ SMS."
+     },
+     {
+      "id": "C2",
+      "section": "fix",
+      "text": "Sửa lỗi email đặt lại mật khẩu đôi khi được gửi hai lần (khoảng 4% số yêu cầu trong tháng 11)."
+     },
+     {
+      "id": "C3",
+      "section": "performance",
+      "text": "Hệ thống dùng ít hơn 45% bộ nhớ khi xử lý ảnh tải lên có dung lượng trên 10 MB, còn tốc độ tải lên giữ nguyên."
+     }
+    ],
+    "tokens": 478,
+    "loi_cong": [
+     "C2 có số 11 không có trong thay đổi gốc."
+    ],
+    "cham": {
+     "dung": 2,
+     "de_doc": 1,
+     "rui_ro": 1,
+     "why": "Khớp gốc và có cách chuyển đổi CSV, nhưng công bố tỷ lệ lỗi 4% nội bộ, câu văn hơi cụt và C3 nói về bộ nhớ hơn là lợi ích người dùng."
+    }
+   },
+   "viet-v2": {
+    "notes": [
+     {
+      "id": "C1",
+      "section": "breaking",
+      "text": "Khi nhập dữ liệu bằng CSV, tệp thiếu dòng tiêu đề sẽ không còn được chấp nhận; để tiếp tục nhập được, hãy thêm dòng sku,name,price lên trên cùng của tệp."
+     },
+     {
+      "id": "C4",
+      "section": "feature",
+      "text": "Có thêm đăng nhập hai lớp, không bắt buộc, chỉ hoạt động với ứng dụng xác thực và không hỗ trợ SMS."
+     },
+     {
+      "id": "C2",
+      "section": "fix",
+      "text": "Đã khắc phục lỗi khiến email đặt lại mật khẩu có thể đến hai lần."
+     },
+     {
+      "id": "C3",
+      "section": "performance",
+      "text": "Việc xử lý ảnh tải lên trên 10 MB nay tốn ít bộ nhớ máy chủ hơn 45%, còn tốc độ tải lên vẫn như cũ."
+     }
+    ],
+    "tokens": 529,
+    "loi_cong": [],
+    "cham": {
+     "dung": 2,
+     "de_doc": 1,
+     "rui_ro": 2,
+     "why": "Khớp gốc, diễn đạt tự nhiên, có cảnh báo và cách chuyển đổi, không lộ số liệu nội bộ, nhưng C3 về bộ nhớ máy chủ khó thấy người dùng được gì."
+    }
+   }
+  }
+ }
+]

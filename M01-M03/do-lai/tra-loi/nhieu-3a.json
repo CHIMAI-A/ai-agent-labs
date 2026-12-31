@@ -1,0 +1,47 @@
+{
+ "tokens": 61873,
+ "ms": 14118,
+ "tools": 3,
+ "findings": [
+  {
+   "file": "gio-hang.js",
+   "ham": "themMon",
+   "loi": "Hai món chỉ so mã mà bỏ qua màu (cungMon chỉ so a.ma === b.ma), nên cùng mã khác màu bị gộp thành một món, trái yêu cầu 'cùng mã và cùng màu'."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "datSoLuong",
+   "loi": "Đặt số lượng 0 không bỏ món: biểu thức 'soLuong || x.soLuong' coi 0 là falsy nên giữ nguyên số cũ, trái yêu cầu 'số lượng 0 là bỏ món'."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "tongTien",
+   "loi": "Làm tròn từng dòng trong reduce (Math.round cho mỗi món) rồi mới cộng, trái yêu cầu 'tổng tiền chỉ làm tròn một lần, ở cuối'."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "gopGio",
+   "loi": "Khi gộp món trùng cùng mã và màu dùng Math.max thay vì cộng số lượng, trái yêu cầu 'gộp giỏ thì cộng số lượng'."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "boGiu",
+   "loi": "Bỏ giữ trừ thẳng mà không chặn dưới 0, nên phần đang giữ có thể xuống âm, trái yêu cầu 'bỏ giữ không làm phần giữ xuống dưới 0'."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "canCanhBao",
+   "loi": "Dùng 'banDuoc(ma) < nguong' nên không cảnh báo khi số bán được bằng ngưỡng, trái yêu cầu 'cảnh báo khi bằng hoặc dưới ngưỡng'."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "giuNhieu",
+   "loi": "Giữ tuần tự và trả false giữa chừng sau khi các món trước đã được giữ, nên có thể giữ một phần, trái yêu cầu 'được hết hoặc không giữ món nào'."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "giuHang",
+   "loi": "Kiểm tra tồn (this.ton) thay vì số bán được (banDuoc), nên có thể giữ vượt phần đã giữ, trái yêu cầu 'số bán được là tồn trừ phần đang giữ'."
+  }
+ ]
+}

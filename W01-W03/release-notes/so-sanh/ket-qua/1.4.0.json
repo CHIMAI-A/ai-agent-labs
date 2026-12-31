@@ -1,0 +1,116 @@
+{
+ "ba": {
+  "notes": [
+   {
+    "id": "C5",
+    "section": "breaking",
+    "text": "API GET /v1/orders đã bị gỡ bỏ, tích hợp còn gọi API này sẽ ngừng hoạt động. Hãy chuyển sang GET /v2/orders và đổi trường ma thành code."
+   },
+   {
+    "id": "C1",
+    "section": "feature",
+    "text": "Bạn có thể nhập mã giảm giá khi thanh toán, mỗi đơn hàng một mã."
+   },
+   {
+    "id": "C2",
+    "section": "fix",
+    "text": "Danh sách đơn hàng không còn hiển thị đơn bị trùng."
+   },
+   {
+    "id": "C7",
+    "section": "fix",
+    "text": "Phí vận chuyển cho kiện hàng nặng hơn 2 kg một chút nay được tính đúng. Trước đây kiện 2001 g bị tính như kiện 2000 g."
+   },
+   {
+    "id": "C4",
+    "section": "performance",
+    "text": "Báo cáo ngày chạy nhanh hơn. Với 30000 đơn hàng, báo cáo mất khoảng 0.3 giây thay vì 1.1 giây khi đo trên máy nội bộ của chúng tôi."
+   }
+  ],
+  "tokens": 2936,
+  "usd": 0.020304,
+  "cham": {
+   "dung": 2,
+   "de_doc": 2,
+   "rui_ro": 2,
+   "why": "Khớp thay đổi gốc, C5 nêu rõ hậu quả và cách chuyển đổi, C4 ghi đúng là đo nội bộ."
+  },
+  "loi_cong": []
+ },
+ "nhap": {
+  "notes": [
+   {
+    "id": "C5",
+    "section": "breaking",
+    "text": "API GET /v1/orders đã bị gỡ bỏ; hãy chuyển sang GET /v2/orders và đổi trường ma thành code."
+   },
+   {
+    "id": "C1",
+    "section": "feature",
+    "text": "Bạn có thể nhập mã giảm giá khi thanh toán, mỗi đơn hàng một mã."
+   },
+   {
+    "id": "C2",
+    "section": "fix",
+    "text": "Danh sách đơn hàng không còn hiển thị đơn bị trùng."
+   },
+   {
+    "id": "C7",
+    "section": "fix",
+    "text": "Sửa lỗi phí vận chuyển cho kiện hàng nặng hơn 2 kg một chút: kiện 2001 g trước đây bị tính phí như kiện 2000 g."
+   },
+   {
+    "id": "C4",
+    "section": "performance",
+    "text": "Báo cáo ngày chạy nhanh hơn: với 30000 đơn hàng, mất khoảng 0.3 giây thay vì 1.1 giây trong phép đo trên máy nội bộ của chúng tôi."
+   }
+  ],
+  "tokens": 502,
+  "usd": 0.00468,
+  "cham": {
+   "dung": 2,
+   "de_doc": 2,
+   "rui_ro": 1,
+   "why": "Đúng và gọn, nhưng C5 không cảnh báo rằng tích hợp còn gọi v1 sẽ ngừng hoạt động."
+  },
+  "loi_cong": []
+ },
+ "mot": {
+  "notes": [
+   {
+    "id": "C5",
+    "section": "breaking",
+    "text": "API GET /v1/orders đã bị gỡ bỏ, các tích hợp còn gọi API này sẽ không dùng được nữa. Hãy chuyển sang GET /v2/orders và đổi trường ma thành code."
+   },
+   {
+    "id": "C1",
+    "section": "feature",
+    "text": "Bạn có thể nhập mã giảm giá khi thanh toán, mỗi đơn hàng một mã."
+   },
+   {
+    "id": "C2",
+    "section": "fix",
+    "text": "Danh sách đơn hàng không còn hiển thị đơn bị trùng."
+   },
+   {
+    "id": "C7",
+    "section": "fix",
+    "text": "Sửa lỗi tính phí vận chuyển cho kiện hàng nặng hơn 2 kg một chút. Trước đây kiện 2001 g bị tính phí như kiện 2000 g."
+   },
+   {
+    "id": "C4",
+    "section": "performance",
+    "text": "Báo cáo ngày chạy nhanh hơn. Với 30000 đơn hàng, báo cáo mất khoảng 0.3 giây thay vì 1.1 giây trong thử nghiệm nội bộ, thực tế có thể khác."
+   }
+  ],
+  "tokens": 713,
+  "usd": 0.005396,
+  "cham": {
+   "dung": 2,
+   "de_doc": 2,
+   "rui_ro": 2,
+   "why": "Khớp thay đổi gốc, C5 có cảnh báo và cách chuyển đổi, C4 nói rõ là thử nghiệm nội bộ và không hứa quá mức."
+  },
+  "loi_cong": []
+ }
+}

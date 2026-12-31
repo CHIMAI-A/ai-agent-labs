@@ -45,6 +45,12 @@ test('Hết ngân sách: dừng, trả phần đã có kèm trạng thái', asyn
   assert.ok(r.findings.length >= 1 && r.tokens <= 3000);
 });
 
+test('Hết ngân sách tiền: không gọi thêm, trả phần đã có, tổng tiền không vượt trần', async () => {
+  const r = await review(lon, { han: { ...nhanh, nganSachUsd: 0.04, songSong: 1 }, llm: async ({ vai }) => (vai === 'chia_viec' ? chia('bao_mat', 'dung_sai', 'kiem_thu') : { findings: [F('cong.tru(don.the, don.tong)')] }) });
+  assert.deepEqual([r.status, r.stop_reason], ['partial', 'COST_EXHAUSTED']);
+  assert.ok(r.findings.length >= 1 && r.failed.length >= 1 && r.usd <= 0.04);
+});
+
 test('Đăng nhận xét: ghi xong mới timeout, thử lại không tạo bản thứ hai', async () => {
   const dv = dichVuComment({ timeoutSauKhiGhi: 1 });
   const r = await dang(dv, { run_id: 'r1', pr: 1, body: 'x' }, { ghi() {}, backoffMs: 1 });

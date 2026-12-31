@@ -1,0 +1,7 @@
+{
+  "feature/coupon src/cart.js": {
+    "fact": "Hàm tinhTong (src/cart.js:18) đọc percent từ giá trị null khi giỏ hàng không có mã giảm giá, làm lỗi unit-test; hướng sửa là kiểm tra null trước khi đọc percent.",
+    "source": "job-101, get_test_results và get_ci_logs",
+    "date": "2026-12-31"
+  }
+}

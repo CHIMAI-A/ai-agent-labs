@@ -83,8 +83,24 @@ export const REPORT_TOOL = {
   }),
 };
 
+/** Bộ nhớ dài hạn dưới dạng tool. `kho` đã gắn sẵn với một người dùng, nên model không chọn được vùng của người khác. */
+export const memoryTools = (kho) => [
+  {
+    name: 'recall_memory',
+    description: 'Tìm điều đã ghi nhớ từ các lần điều tra trước của người dùng này. Dùng ở đầu cuộc điều tra. Ghi nhớ có thể đã cũ, chỉ để định hướng, không dùng làm bằng chứng.',
+    schema: object({ query: { type: 'string', description: 'Một từ khoá ngắn, ví dụ tên branch hoặc tên bước.' } }),
+    run: ({ query }) => ({ items: kho.tim(query) }),
+  },
+  {
+    name: 'save_memory',
+    description: 'Ghi một điều còn đúng cho các lần sau, ví dụ lỗi hay lặp lại và cách sửa. Khi đã tìm ra nguyên nhân, gọi tool này một lần rồi mới nộp kết luận. Cùng topic thì bản mới thay bản cũ. Không ghi mật khẩu, token hoặc dữ liệu cá nhân.',
+    schema: object({ topic: { type: 'string', description: 'Chủ đề ngắn, gồm tên branch hoặc tên file. Dùng lại đúng tên cũ nếu đã có.' }, fact: { type: 'string', description: 'Một câu.' }, source: { type: 'string', description: 'Lấy từ đâu, ví dụ: job-101, get_ci_logs.' } }),
+    run: (x) => { const r = kho.nho(x); if (r.is_error) throw new ToolError('MEMORY_REJECTED', r.message, 'Bỏ phần không được lưu, hoặc không ghi nữa.'); return r; },
+  },
+];
+
 const ajv = new Ajv({ allErrors: true });
-const kiem = new Map([...TOOLS, REPORT_TOOL].map((t) => [t.name, ajv.compile(t.schema)]));
+const kiem = new Map([...TOOLS, REPORT_TOOL, ...memoryTools()].map((t) => [t.name, ajv.compile(t.schema)]));
 
 /** Trả về null nếu hợp lệ, hoặc một câu nói rõ sai ở đâu. */
 export function inputError(name, input) {

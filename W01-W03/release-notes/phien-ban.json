@@ -1,10 +1,15 @@
 {
-  "hien_tai": "2026-12-31.1",
+  "hien_tai": "2026-12-31.2",
   "ban": {
     "2026-12-31.1": {
       "model": "claude-opus-5-6",
       "prompt": "viet-v1",
       "ghi_chu": "Bản đầu"
+    },
+    "2026-12-31.2": {
+      "model": "claude-opus-5-6",
+      "prompt": "viet-v2",
+      "ghi_chu": "Nói rõ điều gì ngừng hoạt động, bỏ thuật ngữ và con số nội bộ"
     }
   }
 }

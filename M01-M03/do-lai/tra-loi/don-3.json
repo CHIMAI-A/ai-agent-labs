@@ -1,0 +1,127 @@
+{
+ "tokens": 68327,
+ "ms": 28078,
+ "tools": 7,
+ "findings": [
+  {
+   "file": "gio-hang.js",
+   "ham": "themMon",
+   "loi": "Hai món chỉ so sánh theo mã (cungMon chỉ xét a.ma === b.ma), nên cùng mã khác màu vẫn bị gộp thành một món, trái yêu cầu 'cùng mã và cùng màu'."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "datSoLuong",
+   "loi": "Đặt số lượng 0 không bỏ món vì 'soLuong || x.soLuong' giữ lại số lượng cũ, trái yêu cầu 'đặt số lượng 0 là bỏ món'."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "tongTien",
+   "loi": "Làm tròn từng dòng trong reduce thay vì chỉ làm tròn một lần ở cuối, trái yêu cầu 'tổng tiền chỉ làm tròn một lần'."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "gopGio",
+   "loi": "Khi gộp món trùng dùng Math.max thay vì cộng số lượng, trái yêu cầu 'gộp giỏ thì cộng số lượng'."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "boGiu",
+   "loi": "Không chặn phần giữ xuống dưới 0, nên bỏ giữ nhiều hơn số đang giữ sẽ làm giu[ma] âm, trái yêu cầu 'bỏ giữ không làm phần giữ xuống dưới 0'."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "canCanhBao",
+   "loi": "Dùng điều kiện '<' ngưỡng nên không cảnh báo khi bán được bằng ngưỡng, trái yêu cầu 'cảnh báo khi bằng hoặc dưới ngưỡng'."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "giuHang",
+   "loi": "Kiểm tra tồn (ton) thay vì số bán được (banDuoc = tồn trừ phần đang giữ), nên có thể giữ vượt quá hàng còn lại."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "giuNhieu",
+   "loi": "Giữ từng món trong vòng lặp rồi mới kiểm tra tiếp, nên nếu món sau không đủ thì các món trước vẫn bị giữ, trái yêu cầu 'hoặc được hết, hoặc không giữ món nào'."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "ngayTinh",
+   "loi": "Dùng 'getHours() > GIO_CHOT' nên đơn lúc 16:00-16:59 vẫn tính ngày hôm nay, trái yêu cầu 'từ 16:00 trở đi tính sang ngày hôm sau'."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "ngayLamViecKe",
+   "loi": "Chỉ bỏ qua một lần Chủ nhật và một lần ngày lễ, không kiểm lại sau khi nhảy, nên Chủ nhật liền ngày lễ hoặc nhiều ngày lễ liền nhau vẫn bị tính là ngày giao, trái yêu cầu."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "lichTuan",
+   "loi": "Gọi batDau.setDate() nên làm đổi ngày truyền vào, trái yêu cầu 'không làm đổi ngày truyền vào'."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "phiGiao",
+   "loi": "Đơn từ 500000 trở lên return 0 trước khi xét congKenh, nên hàng cồng kềnh được miễn phí, trái yêu cầu 'trừ hàng cồng kềnh'."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "hang",
+   "loi": "Dùng '>' 5000000 nên đúng 5000000 không được hạng vàng, trái yêu cầu 'hạng vàng từ 5000000'."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "conHan",
+   "loi": "Chỉ so sánh chênh lệch tháng (getMonth), bỏ qua năm và ngày, nên không đúng 'hết hạn sau đúng 12 tháng' (ví dụ tháng 12 năm trước so với tháng 1 năm sau bị tính sai)."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "dungDiem",
+   "loi": "Sắp xếp giảm dần theo ngày (b.ngay - a.ngay) nên dùng điểm mới trước, trái yêu cầu 'dùng điểm cũ trước'."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "hoanDon",
+   "loi": "Trừ theo diemCuaDon(tien, hangHienTai) thay vì đúng diemDaCong của đơn, nên có thể trừ sai số điểm đã cộng khi hạng đã đổi, trái yêu cầu 'trừ lại đúng số điểm đơn đó đã cộng'."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "phanTrang",
+   "loi": "Tính điểm đầu là trang * co nên trang 1 bỏ qua 20 món đầu, trái yêu cầu 'trang bắt đầu từ 1'."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "soTrang",
+   "loi": "Dùng Math.floor nên trang cuối không đầy bị bỏ sót, trái yêu cầu 'trang cuối có thể không đầy' (cần Math.ceil)."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "sapTheoGia",
+   "loi": "Comparator trả 1 khi giá bằng nhau nên thứ tự cũ không được giữ, trái yêu cầu 'giá bằng nhau thì giữ thứ tự cũ'."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "boDau",
+   "loi": "NFD không tách được chữ đ/Đ nên tìm 'đường' không khớp 'duong' và ngược lại, trái yêu cầu 'không phân biệt dấu tiếng Việt'."
+  },
+  {
+   "file": "phien.js",
+   "ham": "conPhien",
+   "loi": "Tính hạn từ taoLuc (lúc tạo) thay vì hoatDongLuc (lúc hoạt động cuối), nên phiên đang dùng vẫn bị hết hạn sau 30 phút kể từ khi tạo, trái yêu cầu 'hết hạn sau 30 phút không hoạt động'."
+  },
+  {
+   "file": "phien.js",
+   "ham": "duocVaoQuanTri",
+   "loi": "Biểu thức 'vaiTro === admin || quanly' luôn đúng nên mọi người dùng đều vào được trang quản trị, trái yêu cầu 'chỉ admin và quanly'."
+  },
+  {
+   "file": "phien.js",
+   "ham": "dangXuatMoiNoi",
+   "loi": "Chỉ xoá phiên đầu tiên tìm thấy (findIndex) thay vì mọi phiên của người đó, trái yêu cầu 'đăng xuất mọi nơi xoá hết phiên'."
+  },
+  {
+   "file": "phien.js",
+   "ham": "thuDangNhap",
+   "loi": "Khi đăng nhập đúng không đặt lại số lần sai về 0, nên các lần sai rải rác vẫn cộng dồn đến khoá, trái yêu cầu 'đăng nhập đúng thì đếm lại từ đầu'."
+  }
+ ]
+}

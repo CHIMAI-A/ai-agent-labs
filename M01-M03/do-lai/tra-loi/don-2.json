@@ -1,0 +1,127 @@
+{
+ "tokens": 68916,
+ "ms": 29773,
+ "tools": 7,
+ "findings": [
+  {
+   "file": "gio-hang.js",
+   "ham": "themMon",
+   "loi": "Gộp hai món chỉ theo mã (cungMon chỉ so ma), bỏ qua màu, trái yêu cầu 'cùng mã và cùng màu'."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "datSoLuong",
+   "loi": "Đặt số lượng 0 không bỏ món vì `soLuong || x.soLuong` giữ số cũ, trái yêu cầu 'đặt 0 là bỏ món'."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "tongTien",
+   "loi": "Làm tròn từng món trong reduce thay vì chỉ làm tròn một lần ở cuối, trái yêu cầu."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "gopGio",
+   "loi": "Lấy Math.max thay vì cộng số lượng khi gộp giỏ khách vào giỏ tài khoản, trái yêu cầu 'cộng số lượng'."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "giuHang",
+   "loi": "Kiểm tra theo tồn (this.ton) thay vì số bán được (banDuoc), nên có thể giữ vượt phần còn lại, trái yêu cầu 'số bán được là tồn trừ phần đang giữ'."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "boGiu",
+   "loi": "Không chặn ở 0, phần đang giữ có thể xuống âm, trái yêu cầu 'bỏ giữ không làm phần giữ xuống dưới 0'."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "giuNhieu",
+   "loi": "Giữ từng món tuần tự rồi mới trả false, nên có thể giữ một phần, trái yêu cầu 'được hết hoặc không giữ món nào'."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "canCanhBao",
+   "loi": "Dùng `<` thay vì `<=`, không cảnh báo khi số bán được bằng ngưỡng, trái yêu cầu."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "ngayTinh",
+   "loi": "Dùng `getHours() > 16` nên đơn đúng 16:00 bị tính là hôm nay, trái yêu cầu 'từ 16:00 trở đi'."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "ngayLamViecKe",
+   "loi": "Chỉ bỏ Chủ nhật hoặc ngày lễ một lần, không xử lý nhiều ngày nghỉ liền nhau, trái yêu cầu."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "lichTuan",
+   "loi": "Gọi setDate trên batDau nên làm đổi ngày truyền vào, trái yêu cầu 'không làm đổi ngày truyền vào'."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "phiGiao",
+   "loi": "Miễn phí khi tong >= 500000 kể cả hàng cồng kềnh, trái yêu cầu 'trừ hàng cồng kềnh'."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "hang",
+   "loi": "Dùng `> 5000000` nên đúng 5000000 không lên hạng vàng, trái yêu cầu 'từ 5000000'."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "conHan",
+   "loi": "Chỉ so chênh lệch tháng, bỏ qua năm và dùng `< 12`, không đúng 'hết hạn sau đúng 12 tháng'."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "dungDiem",
+   "loi": "Sắp xếp điểm mới trước (b.ngay - a.ngay), trái yêu cầu 'dùng điểm cũ trước'."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "hoanDon",
+   "loi": "Tính lại điểm từ tiền và hạng hiện tại thay vì trừ đúng số điểm đơn đã cộng (diemDaCong), trái yêu cầu."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "phanTrang",
+   "loi": "Tính dau = trang * co nên trang 1 bỏ qua 20 món đầu, trái yêu cầu 'trang bắt đầu từ 1'."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "soTrang",
+   "loi": "Dùng Math.floor nên thiếu trang cuối khi trang không đầy, trái yêu cầu."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "sapTheoGia",
+   "loi": "Comparator trả 1 khi giá bằng nhau, không giữ thứ tự cũ, trái yêu cầu."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "boDau",
+   "loi": "NFD không tách được chữ đ/Đ nên tìm 'duong' không khớp 'đường', trái yêu cầu không phân biệt dấu tiếng Việt (ảnh hưởng hàm tim)."
+  },
+  {
+   "file": "phien.js",
+   "ham": "conPhien",
+   "loi": "Tính từ taoLuc thay vì hoatDongLuc nên phiên hết hạn 30 phút kể từ lúc tạo, không phải từ lúc không hoạt động."
+  },
+  {
+   "file": "phien.js",
+   "ham": "duocVaoQuanTri",
+   "loi": "`|| 'quanly'` luôn đúng nên mọi vai trò đều vào được trang quản trị, trái yêu cầu."
+  },
+  {
+   "file": "phien.js",
+   "ham": "dangXuatMoiNoi",
+   "loi": "findIndex chỉ xoá một phiên đầu tiên, không xoá hết phiên của người đó, trái yêu cầu."
+  },
+  {
+   "file": "phien.js",
+   "ham": "thuDangNhap",
+   "loi": "Đăng nhập đúng không reset số lần sai về 0, trái yêu cầu 'đếm lại từ đầu'."
+  }
+ ]
+}

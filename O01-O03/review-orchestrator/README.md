@@ -3,7 +3,7 @@
 Chia việc review một diff cho các worker chuyên môn, rồi gộp thành một nhận xét PR. Diff là giả lập, có 9 lỗi cài sẵn (`data/dap-an.json`).
 
 ```bash
-node --test          # 6 test, dùng model giả
+node --test          # 7 test, dùng model giả
 node cham-loi.js     # bảng kết quả các lần chạy thật
 ```
 
@@ -26,7 +26,17 @@ Phát hiện nào có trích dẫn không nằm trong diff thì bị code loại
 ## O02. Thử lại và ngân sách
 
 - Lỗi tạm thời (429, 5xx, timeout) được thử lại 2 lần, chờ tăng dần có độ lệch ngẫu nhiên. Lỗi vĩnh viễn (400) thì dừng ngay.
-- Token được giữ chỗ trước khi gọi, nên worker chạy song song không vượt ngân sách. Hết ngân sách thì trả phần đã có, kèm trạng thái `partial` và tên phần thiếu.
+- Năm trần do code giữ, `HAN` trong `src/dieu-phoi.js`:
+
+| Trần | Mức | Khi chạm |
+|---|---|---|
+| Thời gian | Timeout cho từng worker | Thử lại, rồi ghi là phần hỏng |
+| Số bước | 3 worker, mỗi worker một lượt, 2 vòng sửa | Bỏ phần thừa, giữ bản tốt nhất |
+| Token | 60.000 | `BUDGET_EXHAUSTED` |
+| Tiền | 0,5 USD, theo giá Opus 5.6 | `COST_EXHAUSTED` |
+| Chạy cùng lúc | 2 | Xếp hàng |
+
+- Token và tiền được giữ chỗ trước khi gọi, nên worker chạy song song không vượt ngân sách. Hết ngân sách thì trả phần đã có, kèm trạng thái `partial` và tên phần thiếu.
 - `logs/lon-mot-worker-hong.jsonl`: worker test lỗi 503 cả 3 lần, hai worker kia vẫn có kết quả, nhận xét cuối ghi rõ phần chưa kiểm. `logs/lon.jsonl`: worker bảo mật gặp 429 rồi thành công.
 - Đăng nhận xét ghi xong mới báo timeout. Lần thử lại dùng cùng khoá nên không tạo bản thứ hai.
 
@@ -49,4 +59,4 @@ Bản đầu tiên đã đạt nên vòng sửa chưa được dùng trong lần
 
 ## Nguồn (đọc ngày 31/12/2026)
 
-- [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), [Errors](https://platform.claude.com/docs/en/api/errors)
+- [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), [Errors](https://platform.claude.com/docs/en/api/errors), [Pricing](https://platform.claude.com/docs/en/about-claude/pricing)

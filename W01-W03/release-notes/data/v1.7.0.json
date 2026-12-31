@@ -1,0 +1,8 @@
+{ "version": "1.7.0", "changes": [
+  { "id": "C1", "title": "feat: pay later", "body": "Only for customers in Vietnam with at least 3 completed orders. Partner approval can take up to 24 hours." },
+  { "id": "C2", "title": "fix: refunds were sent twice when the bank timed out", "body": "Affected 12 shops between Dec 1 and Dec 9. Already corrected by hand." },
+  { "id": "C3", "title": "feat!: webhook payload field total is now a string", "body": "BREAKING: total was a number, now a string such as \"120000\". Migration: parse the field as a decimal before calculating." },
+  { "id": "C4", "title": "perf: reduce memory of the nightly report", "body": "Uses 35% less memory on our test server. Run time is unchanged." },
+  { "id": "C5", "title": "feat: remind customers about abandoned carts", "body": "Sends one email after 24 hours. Shops must turn it on. Not sent to customers who opted out." },
+  { "id": "C6", "title": "ci: cache dependencies", "body": "" }
+] }

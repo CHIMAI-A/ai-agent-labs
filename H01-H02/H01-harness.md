@@ -36,7 +36,7 @@ Ví dụ thật trong bài của mình: vòng lặp ở `src/agent.js` của ci-
 | Trace | JSONL có run_id (A08) | Cần tìm kiếm, cảnh báo trên nhiều dự án |
 | Sandbox | Chưa có, chỉ có tool chỉ đọc và hook | Agent phải chạy lệnh hoặc code lạ |
 
-Bài này chọn tự viết vì agent chỉ đọc, chạy trên một máy, và mục đích là hiểu từng bước. Nếu agent phải chạy lệnh thật thì mình chọn đồ có sẵn. Mình chưa dùng thử LangGraph hay Claude Agent SDK nên bảng này chưa so sánh bằng trải nghiệm.
+Bài này chọn tự viết vì agent chỉ đọc, chạy trên một máy, và mục đích là hiểu từng bước. Nếu agent phải chạy lệnh thật thì mình chọn đồ có sẵn. Mình đã làm lại một luồng nhỏ bằng LangGraph để so sánh bằng trải nghiệm, kết quả ở [thu-langgraph](thu-langgraph/README.md). Claude Agent SDK thì chưa thử.
 
 Nên bắt đầu từ vòng lặp đơn giản, và hiểu code bên dưới nếu dùng framework.
 

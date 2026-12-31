@@ -1,0 +1,7 @@
+{ "version": "1.9.0", "changes": [
+  {"id": "C1", "title": "feat!: CSV import requires a header row", "body": "BREAKING: files without a header row are rejected. Migration: add the row sku,name,price at the top of the file."},
+  {"id": "C2", "title": "fix: password reset emails could arrive twice", "body": "Race condition in the queue consumer. About 4 percent of requests in November."},
+  {"id": "C3", "title": "perf: image upload uses less memory", "body": "RSS of the worker is 45% lower for images over 10 MB. Upload speed is the same."},
+  {"id": "C4", "title": "feat: two-factor login", "body": "Optional. Works with authenticator apps only, SMS is not supported."},
+  {"id": "C5", "title": "docs: update runbook", "body": ""}
+] }

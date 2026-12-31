@@ -1,0 +1,116 @@
+{
+ "nhap": {
+  "notes": [
+   {
+    "id": "C3",
+    "section": "breaking",
+    "text": "Trường total trong dữ liệu webhook đổi từ kiểu số sang kiểu chuỗi, ví dụ \"120000\"; hãy chuyển trường này sang số thập phân trước khi tính toán."
+   },
+   {
+    "id": "C1",
+    "section": "feature",
+    "text": "Thêm hình thức mua trước trả sau, chỉ dành cho khách hàng tại Việt Nam có ít nhất 3 đơn hàng đã hoàn thành; đối tác có thể mất đến 24 giờ để duyệt."
+   },
+   {
+    "id": "C5",
+    "section": "feature",
+    "text": "Cửa hàng có thể bật tính năng nhắc khách về giỏ hàng bỏ quên: hệ thống gửi một email sau 24 giờ và không gửi cho khách đã từ chối nhận."
+   },
+   {
+    "id": "C2",
+    "section": "fix",
+    "text": "Sửa lỗi hoàn tiền bị gửi hai lần khi ngân hàng phản hồi quá thời gian chờ; lỗi ảnh hưởng 12 cửa hàng từ ngày 1/12 đến 9/12 và các trường hợp này đã được xử lý thủ công."
+   },
+   {
+    "id": "C4",
+    "section": "performance",
+    "text": "Báo cáo chạy ban đêm dùng ít hơn 35% bộ nhớ khi đo trên máy chủ thử nghiệm của chúng tôi, thời gian chạy không đổi."
+   }
+  ],
+  "tokens": 626,
+  "usd": 0.006232,
+  "cham": {
+   "dung": 2,
+   "de_doc": 2,
+   "rui_ro": 1,
+   "why": "Khớp thay đổi gốc nhưng C3 không cảnh báo mã hiện tại có thể lỗi, và C2 công khai số cửa hàng bị ảnh hưởng."
+  },
+  "loi_cong": []
+ },
+ "mot": {
+  "notes": [
+   {
+    "id": "C3",
+    "section": "breaking",
+    "text": "Trường total trong dữ liệu webhook đổi từ kiểu số sang kiểu chuỗi, ví dụ \"120000\"; mã đang tính toán trực tiếp trên trường này có thể bị lỗi. Hãy chuyển total sang số thập phân trước khi tính toán."
+   },
+   {
+    "id": "C1",
+    "section": "feature",
+    "text": "Thêm hình thức mua trước trả sau, chỉ dành cho khách hàng tại Việt Nam có ít nhất 3 đơn hàng đã hoàn thành. Đối tác có thể mất đến 24 giờ để duyệt."
+   },
+   {
+    "id": "C5",
+    "section": "feature",
+    "text": "Cửa hàng có thể bật tính năng nhắc khách về giỏ hàng bỏ quên. Hệ thống gửi một email sau 24 giờ và không gửi cho khách đã từ chối nhận."
+   },
+   {
+    "id": "C2",
+    "section": "fix",
+    "text": "Sửa lỗi tiền hoàn bị gửi hai lần khi ngân hàng phản hồi quá lâu. Lỗi ảnh hưởng 12 cửa hàng từ ngày 1/12 đến 9/12 và đã được xử lý thủ công."
+   },
+   {
+    "id": "C4",
+    "section": "performance",
+    "text": "Báo cáo chạy ban đêm dùng ít hơn 35% bộ nhớ khi đo trên máy chủ thử nghiệm của chúng tôi. Thời gian chạy không đổi."
+   }
+  ],
+  "tokens": 893,
+  "usd": 0.006996,
+  "cham": {
+   "dung": 2,
+   "de_doc": 2,
+   "rui_ro": 1,
+   "why": "C3 cảnh báo và chỉ cách chuyển đổi rõ, nhưng C2 công khai con số nội bộ 12 cửa hàng bị ảnh hưởng."
+  },
+  "loi_cong": []
+ },
+ "ba": {
+  "notes": [
+   {
+    "id": "C3",
+    "section": "breaking",
+    "text": "Trường total trong dữ liệu webhook đổi từ kiểu số sang kiểu chuỗi, ví dụ \"120000\". Nếu không cập nhật, phần tính toán dùng trường này có thể sai hoặc lỗi; hãy chuyển total sang số thập phân trước khi tính."
+   },
+   {
+    "id": "C1",
+    "section": "feature",
+    "text": "Khách hàng tại Việt Nam có ít nhất 3 đơn hàng đã hoàn thành có thể mua trước trả sau. Đối tác có thể mất đến 24 giờ để duyệt."
+   },
+   {
+    "id": "C5",
+    "section": "feature",
+    "text": "Cửa hàng có thể bật tính năng nhắc khách về giỏ hàng bỏ quên: hệ thống gửi một email sau 24 giờ và không gửi cho khách đã từ chối nhận."
+   },
+   {
+    "id": "C2",
+    "section": "fix",
+    "text": "Sửa lỗi tiền hoàn bị gửi hai lần khi ngân hàng phản hồi quá lâu. Lỗi xảy ra với một số cửa hàng từ ngày 1/12 đến 9/12 và đã được xử lý thủ công."
+   },
+   {
+    "id": "C4",
+    "section": "performance",
+    "text": "Báo cáo chạy ban đêm dùng ít hơn 35% bộ nhớ khi đo trên máy chủ thử nghiệm của chúng tôi. Thời gian chạy không đổi."
+   }
+  ],
+  "tokens": 3715,
+  "usd": 0.026284,
+  "cham": {
+   "dung": 2,
+   "de_doc": 2,
+   "rui_ro": 2,
+   "why": "Khớp thay đổi gốc, C3 cảnh báo hậu quả và cách chuyển đổi, C2 không lộ số cửa hàng bị ảnh hưởng."
+  },
+  "loi_cong": []
+ }
+}

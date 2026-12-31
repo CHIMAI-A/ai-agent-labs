@@ -1,0 +1,66 @@
+LangGraph 1.8.2, mỗi lệnh là một tiến trình riêng.
+
+$ node luong.js bat-dau a
+  [viết]
+  [kiểm]
+  [chờ duyệt]
+  bước tiếp theo: cho_duyet | đang chờ: {"can_duyet":"Khách nhập được mã giảm giá."} | số dòng phát hành của a: 0
+
+$ node luong.js duyet a có
+  [chờ duyệt]
+  [phát hành: đã ghi]
+  bước tiếp theo: hết | kết quả: đã phát hành | số dòng phát hành của a: 1
+
+$ node luong.js xem a
+  bước tiếp theo: hết | kết quả: đã phát hành | số dòng phát hành của a: 1
+  checkpoint 4: tiếp theo hết
+  checkpoint 3: tiếp theo phat_hanh
+  checkpoint 2: tiếp theo cho_duyet
+  checkpoint 1: tiếp theo kiem
+  checkpoint 0: tiếp theo viet
+  checkpoint -1: tiếp theo __start__
+
+$ node luong.js bat-dau b
+  [viết]
+  [kiểm]
+  [chờ duyệt]
+  bước tiếp theo: cho_duyet | đang chờ: {"can_duyet":"Khách nhập được mã giảm giá."} | số dòng phát hành của b: 0
+
+$ node luong.js duyet b không
+  [chờ duyệt]
+  bước tiếp theo: hết | kết quả: - | số dòng phát hành của b: 0
+
+--- Tắt đột ngột ngay sau khi ghi, KHÔNG có khoá chống lặp
+$ node luong.js bat-dau c
+  [viết]
+  [kiểm]
+  [chờ duyệt]
+  bước tiếp theo: cho_duyet | đang chờ: {"can_duyet":"Khách nhập được mã giảm giá."} | số dòng phát hành của c: 0
+
+$ node luong.js duyet c có --chet --khong-khoa
+  [chờ duyệt]
+  [phát hành: đã ghi]
+  [tắt đột ngột]
+  mã thoát 137
+
+$ node luong.js tiep c --khong-khoa
+  [phát hành: đã ghi]
+  bước tiếp theo: hết | kết quả: đã phát hành | số dòng phát hành của c: 2
+
+--- Cùng tình huống, có khoá chống lặp
+$ node luong.js bat-dau d
+  [viết]
+  [kiểm]
+  [chờ duyệt]
+  bước tiếp theo: cho_duyet | đang chờ: {"can_duyet":"Khách nhập được mã giảm giá."} | số dòng phát hành của d: 0
+
+$ node luong.js duyet d có --chet
+  [chờ duyệt]
+  [phát hành: đã ghi]
+  [tắt đột ngột]
+  mã thoát 137
+
+$ node luong.js tiep d
+  [phát hành: khoá đã có, không ghi lần hai]
+  bước tiếp theo: hết | kết quả: đã có từ trước | số dòng phát hành của d: 1
+

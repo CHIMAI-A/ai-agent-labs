@@ -18,6 +18,6 @@ Code và kết quả ở [rag-onboarding](rag-onboarding).
 | Độ trễ, chi phí | Tăng theo cỡ tài liệu | Thêm bước tìm, prompt ngắn |
 | Nguy cơ chèn lệnh | Mọi tài liệu đều lọt vào | Chỉ đoạn được chọn, vẫn phải coi là dữ liệu |
 
-**Luật dừng cho agentic RAG:** mỗi câu hỏi con có từ hai nguồn trở lên, hoặc đã hết ngân sách tìm kiếm. Bài này mới viết luật, chưa làm agentic RAG.
+**Luật dừng cho agentic RAG:** mỗi câu hỏi con có từ hai nguồn trở lên, hoặc đã hết ngân sách tìm kiếm. Đã làm và chạy thử ở [rag-onboarding](rag-onboarding#tìm-nhiều-vòng-có-luật-dừng): code giữ luật dừng, model không tự ý dừng sớm được.
 
 **Case study.** Ở R01, truy xuất chọn 3 đoạn và trích dẫn cho người đọc kiểm lại. Ở R02, trích dẫn được code so với đoạn gốc, và 3 câu không có đáp án kiểm việc từ chối.

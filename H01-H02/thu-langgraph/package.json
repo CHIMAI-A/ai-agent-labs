@@ -1,0 +1,1 @@
+{"name":"thu-langgraph","version":"1.0.0","private":true,"description":"Bài tập khoá học AI: cùng một luồng duyệt release notes, làm bằng LangGraph","type":"module","dependencies":{"@langchain/core":"1.5.7","@langchain/langgraph":"1.8.2","@langchain/langgraph-checkpoint-sqlite":"1.1.1"}}

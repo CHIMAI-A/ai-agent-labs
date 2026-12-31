@@ -1,0 +1,53 @@
+{
+ "ghi_chu": "12 lượt bị bỏ vì phiếu ghi đường dẫn mơ hồ, không agent nào đọc được file",
+ "luot": [
+  {
+   "tokens": 58940,
+   "tools": 7
+  },
+  {
+   "tokens": 59227,
+   "tools": 7
+  },
+  {
+   "tokens": 59044,
+   "tools": 7
+  },
+  {
+   "tokens": 58366,
+   "tools": 3
+  },
+  {
+   "tokens": 58456,
+   "tools": 3
+  },
+  {
+   "tokens": 58466,
+   "tools": 3
+  },
+  {
+   "tokens": 58644,
+   "tools": 3
+  },
+  {
+   "tokens": 58537,
+   "tools": 3
+  },
+  {
+   "tokens": 58443,
+   "tools": 3
+  },
+  {
+   "tokens": 58749,
+   "tools": 4
+  },
+  {
+   "tokens": 58984,
+   "tools": 4
+  },
+  {
+   "tokens": 58271,
+   "tools": 3
+  }
+ ]
+}

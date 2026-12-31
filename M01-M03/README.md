@@ -17,7 +17,9 @@ Tốn gấp 2,8 lần token để nhanh hơn 12 giây. Mới đo một lần, n�
 
 ## M02. Phiếu giao việc
 
-`M02/phieu-giao-viec.md`: mục tiêu, lý do, phạm vi, đầu vào, công cụ, đầu ra, điều kiện dừng. `M02/ket-qua.json` là báo cáo thật của ba agent. Người gộp kiểm lại: đúng file được phép, test chạy lại đạt. Phiếu có điều kiện dừng sau 3 lần sửa, nhưng thiếu ngân sách token và thời gian, lần sau cần thêm.
+`M02/phieu-giao-viec.md`: mục tiêu, lý do, phạm vi, đầu vào, công cụ, đầu ra, điều kiện dừng. `M02/ket-qua.json` là báo cáo thật của ba agent. Người gộp kiểm lại: đúng file được phép, test chạy lại đạt. Phiếu đầu có điều kiện dừng nhưng thiếu ngân sách.
+
+Phiếu bản mới ở `do-lai/phieu-giao-viec.md` có thêm ngân sách: số lần gọi tool, 90.000 token, 3 phút. Đã dùng thật cho 12 agent. Lần giao đầu bị hỏng cả 12 vì phiếu viết đường dẫn mơ hồ, cách sửa ghi trong chính file đó.
 
 ## M03. Hai kết quả khác nhau
 
@@ -32,7 +34,19 @@ Chi tiết ở `M03/quyet-dinh.md`.
 | Nhiều tầng | Quá nhiều việc cho một người điều phối | Thừa |
 | Chuyển tay | Từng giai đoạn cần quyền hoặc chuyên môn khác nhau | Không có giai đoạn như vậy |
 
-Mỗi worker mang theo phần ngữ cảnh chung của mình, nên 3 worker tốn khoảng 3 lần một agent. Đo được 2,8 lần. Mức ước tính này mình viết sau khi chạy, chưa phải dự báo trước. Lần sau cần viết trước. Bài của Anthropic nêu mức khoảng 15 lần so với chat cho hệ nhiều agent, và nói phần lớn việc viết code không hợp để chia nhỏ.
+## Dự báo trước, rồi đo lại
+
+Việc: tìm 24 lỗi cài sẵn trong 6 file. `do-lai/du-bao.md` viết xong trước khi chạy. Mỗi cách 3 lượt, cùng model Haiku, chấm bằng code (`node do-lai/cham.mjs`). Từng lỗi được chứng minh là có thật bằng cách chạy hàm (`node do-lai/dap-an.mjs`).
+
+| | Một agent | Ba agent | Dự báo |
+|---|---|---|---|
+| Lỗi tìm được, trung bình | 24/24 | 24/24 | Ba agent hơn 1 đến 3 lỗi: **sai** |
+| Token, trung bình | 68.750 | 185.950 | Gấp khoảng 2,8 lần. Đo được 2,7: **đúng** |
+| Thời gian, trung bình | 30 giây | 19 giây | Không dự báo |
+
+**Kết luận:** chất lượng không tăng, token gấp 2,7 lần, chỉ nhanh hơn 11 giây. Theo ngưỡng đặt trước (phải thêm ít nhất 2 lỗi), chọn **một agent**. Cả hai cách đều đạt tối đa nên bài đo này quá dễ để phân biệt chất lượng. Muốn thấy khác biệt cần việc lớn hơn một ngữ cảnh.
+
+Token gần như chỉ phụ thuộc vào số agent, vì mỗi agent mang theo một phần ngữ cảnh chung rất lớn. 12 agent không đọc được file nào vẫn tốn trung bình 58.677 token mỗi agent (`do-lai/luot-bi-bo.json`). Bài của Anthropic nêu mức khoảng 15 lần so với chat cho hệ nhiều agent, và nói phần lớn việc viết code không hợp để chia nhỏ.
 
 **MCP và A2A:** MCP nối một agent với tool và dữ liệu của nó. A2A nối các agent độc lập với nhau. Bài này không cần A2A. Tin nhắn từ agent khác là dữ liệu chưa tin được, nên mọi báo cáo đều được kiểm lại bằng git và test.
 

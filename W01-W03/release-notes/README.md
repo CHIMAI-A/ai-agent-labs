@@ -7,7 +7,7 @@ Workflow viết release notes từ danh sách thay đổi. Các bước cố đ�
 ```
 
 ```bash
-node --test                 # 5 test, dùng model giả
+node --test                 # 7 test, dùng model giả
 node cli.js theo-doi        # số đo từ log
 ```
 
@@ -31,6 +31,20 @@ Mỗi nhánh có timeout riêng. Một người biên tập chọn câu cuối c
 
 `logs/v1.4.0-nhanh-treo.jsonl`: nhánh dễ đọc được cho treo, sau 3 lần timeout workflow vẫn xong và báo thiếu `de_doc`. Lần chạy này tiếp tục từ trạng thái đã lưu của một lần bị thoát giữa chừng.
 
+### Chất lượng so với chi phí
+
+Ba cách, cùng một bản nháp, trên 3 phiên bản. Code kiểm 20 ý bắt buộc. Một model khác (Sonnet) chấm mà không biết bản nào của cách nào. Chạy lại bảng bằng `node so-sanh/bang.js`.
+
+| Cách | Ý bắt buộc | Điểm chấm mù | Tiền mỗi bản (ước lượng) | So với chỉ viết |
+|---|---|---|---|---|
+| Chỉ viết | 20/20 | 15/18 | 0,0057 USD | 1 lần |
+| Viết và một người xem | 20/20 | 17/18 | 0,0121 USD | 2,1 lần |
+| Viết, ba nhánh, hoà giải | 20/20 | 18/18 | 0,0289 USD | 5,1 lần |
+
+**Kết luận:** một người xem đáng tiền nhất, hơn 2 điểm với giá gấp đôi. Ba nhánh chỉ hơn thêm 1 điểm: nhánh rủi ro bỏ được con số nội bộ "12 cửa hàng" ở v1.7.0. Vì vậy ba nhánh chỉ nên dùng cho bản có rủi ro cao. Release notes gửi cho mọi người dùng và không thu lại được, nên workflow này giữ ba nhánh.
+
+Giới hạn: 3 mẫu, mỗi mẫu một lần, người chấm là model. Bản nháp và các bước sửa do cùng một phiên Claude trả lời nên chưa độc lập hoàn toàn. Chênh 1 điểm chưa đủ để chắc chắn.
+
 ## W03. Vận hành
 
 | Việc | Cách làm |
@@ -45,7 +59,22 @@ Mỗi nhánh có timeout riêng. Một người biên tập chọn câu cuối c
 
 Log thử tắt, duyệt sai và theo dõi ở `van-hanh-log.txt`.
 
-**Chưa có:** người dùng thật, phiên bản thứ hai để thử quay lại, và chưa bản nào được người duyệt phát hành. Vì vậy W03 mới sẵn sàng để dùng, chưa phải đã triển khai.
+### Phiên bản hai và lần quay lại
+
+Prompt `viet-v2` sửa ba điểm bản nháp v1 bị trừ: thiếu câu nói rõ điều gì ngừng hoạt động, còn thuật ngữ, lộ con số nội bộ. So trên hai bộ thay đổi chưa dùng khi viết v2 (v1.8.0, v1.9.0), mỗi bộ 2 lượt (`node so-sanh/hai-ban.js`):
+
+| Prompt | Ý bắt buộc | Điểm chấm mù | Qua cổng code |
+|---|---|---|---|
+| viet-v1 | 31/36 | 17/24 | 2/4 |
+| viet-v2 | 35/36 | 19/24 | 4/4 |
+
+`quay-lai-log.txt` là lần thử thật: chuyển sang bản 2 và chạy, quay về bản 1 bằng một lệnh và chạy lại, rồi dùng tiếp bản 2. Trạng thái của hai bản không lẫn vào nhau.
+
+Cả hai lần chạy đều bị cổng 3 dừng nhầm: nhánh dễ đọc đổi "700 ms" thành "0,7 giây", còn cổng coi 0,7 là số lạ. Khi viết test cho chỗ này, mình thấy thêm một lỗ hổng cũ: "nhanh gấp 7 lần" lọt qua cổng vì 7 nằm trong 700. Đã sửa cả hai, thêm test, rồi chạy tiếp từ trạng thái đã lưu mà không gọi lại model. Cổng vẫn báo nhầm khi "November" được viết thành "tháng 11", trường hợp đó để người xem.
+
+Giới hạn: hai phiên viết v1 và v2 dùng chung một thư mục tạm, nên có lúc một phiên đã nhìn thấy một yêu cầu của phiên kia.
+
+**Chưa có:** người dùng thật, và chưa bản nào được người duyệt phát hành. Vì vậy W03 mới sẵn sàng để dùng, chưa phải đã triển khai.
 
 ## Nguồn (đọc ngày 31/12/2026)
 

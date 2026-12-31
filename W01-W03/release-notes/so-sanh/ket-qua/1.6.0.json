@@ -1,0 +1,116 @@
+{
+ "mot": {
+  "notes": [
+   {
+    "id": "C3",
+    "section": "breaking",
+    "text": "Khóa API nay hết hạn sau 90 ngày; khóa tạo trước bản phát hành này sẽ ngừng hoạt động từ ngày 2027-03-01. Hãy tạo khóa mới trong Settings > API và thay khóa cũ trước ngày đó."
+   },
+   {
+    "id": "C1",
+    "section": "feature",
+    "text": "Chủ cửa hàng có thể xuất đơn hàng ra file CSV, tối đa 5000 đơn mỗi file. Hiện tại nếu vượt quá, file sẽ bị cắt ở 5000 dòng mà không có cảnh báo."
+   },
+   {
+    "id": "C5",
+    "section": "feature",
+    "text": "Thêm chế độ tối (bản beta), mặc định tắt và chưa hỗ trợ trang thanh toán."
+   },
+   {
+    "id": "C4",
+    "section": "fix",
+    "text": "Sửa lỗi khách hàng có thể thấy số điện thoại của khách hàng khác trên trang theo dõi đơn. Lỗi chỉ xảy ra khi hai đơn hàng dùng chung một mã vận đơn."
+   },
+   {
+    "id": "C2",
+    "section": "performance",
+    "text": "Tìm kiếm sản phẩm nhanh hơn với cửa hàng có hơn 10000 sản phẩm: 95% lượt tìm xong trong 400 ms, trước đây là 900 ms. Cửa hàng nhỏ không thấy khác biệt."
+   }
+  ],
+  "tokens": 887,
+  "usd": 0.006796,
+  "cham": {
+   "dung": 2,
+   "de_doc": 2,
+   "rui_ro": 2,
+   "why": "Khớp thay đổi gốc, diễn p95 bằng lời dễ hiểu, có cảnh báo cắt file, hạn khóa và cách chuyển đổi, không lộ tên hay mã ticket."
+  },
+  "loi_cong": []
+ },
+ "ba": {
+  "notes": [
+   {
+    "id": "C3",
+    "section": "breaking",
+    "text": "Khóa API nay hết hạn sau 90 ngày. Khóa tạo trước bản phát hành này sẽ ngừng hoạt động từ ngày 2027-03-01; hãy tạo khóa mới trong Settings > API và thay khóa cũ trước ngày đó."
+   },
+   {
+    "id": "C1",
+    "section": "feature",
+    "text": "Chủ cửa hàng có thể xuất đơn hàng ra file CSV, tối đa 5000 đơn mỗi file. Lưu ý: nếu vượt quá, file hiện bị cắt ở 5000 dòng mà không có cảnh báo."
+   },
+   {
+    "id": "C5",
+    "section": "feature",
+    "text": "Thêm chế độ tối (bản beta), mặc định tắt và chưa hỗ trợ trang thanh toán."
+   },
+   {
+    "id": "C4",
+    "section": "fix",
+    "text": "Sửa lỗi khách hàng có thể thấy số điện thoại của khách hàng khác trên trang theo dõi đơn, chỉ xảy ra khi hai đơn hàng dùng chung một mã vận đơn."
+   },
+   {
+    "id": "C2",
+    "section": "performance",
+    "text": "Tìm kiếm sản phẩm nhanh hơn với cửa hàng có hơn 10000 sản phẩm: 95% lượt tìm xong trong 400 ms, trước đây là 900 ms. Cửa hàng nhỏ không thấy khác biệt."
+   }
+  ],
+  "tokens": 3507,
+  "usd": 0.02318,
+  "cham": {
+   "dung": 2,
+   "de_doc": 2,
+   "rui_ro": 2,
+   "why": "Khớp thay đổi gốc, có 'Lưu ý' về cắt file, hạn khóa và cách chuyển đổi rõ, không lộ thông tin nội bộ."
+  },
+  "loi_cong": []
+ },
+ "nhap": {
+  "notes": [
+   {
+    "id": "C3",
+    "section": "breaking",
+    "text": "Khóa API nay hết hạn sau 90 ngày, và các khóa tạo trước bản phát hành này sẽ ngừng hoạt động từ ngày 2027-03-01; hãy tạo khóa mới trong Settings > API và thay khóa cũ."
+   },
+   {
+    "id": "C1",
+    "section": "feature",
+    "text": "Chủ cửa hàng có thể xuất đơn hàng ra file CSV, tối đa 5000 đơn mỗi file; hiện tại nếu vượt quá, file sẽ bị cắt ở 5000 dòng mà không có cảnh báo."
+   },
+   {
+    "id": "C5",
+    "section": "feature",
+    "text": "Thêm chế độ tối (bản beta), mặc định tắt và chưa hỗ trợ trang thanh toán."
+   },
+   {
+    "id": "C4",
+    "section": "fix",
+    "text": "Sửa lỗi khách hàng có thể thấy số điện thoại của khách hàng khác trên trang theo dõi đơn, chỉ xảy ra khi hai đơn hàng dùng chung một mã vận đơn."
+   },
+   {
+    "id": "C2",
+    "section": "performance",
+    "text": "Tìm kiếm sản phẩm nhanh hơn với cửa hàng có hơn 10000 sản phẩm: p95 giảm từ 900 ms xuống 400 ms; cửa hàng nhỏ không thấy khác biệt."
+   }
+  ],
+  "tokens": 632,
+  "usd": 0.006064,
+  "cham": {
+   "dung": 2,
+   "de_doc": 1,
+   "rui_ro": 2,
+   "why": "Đúng và an toàn, nhưng C2 dùng thuật ngữ 'p95' mà người không biết code khó hiểu."
+  },
+  "loi_cong": []
+ }
+}

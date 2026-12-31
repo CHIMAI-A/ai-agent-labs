@@ -1,0 +1,127 @@
+{
+ "tokens": 69007,
+ "ms": 31258,
+ "tools": 7,
+ "findings": [
+  {
+   "file": "gio-hang.js",
+   "ham": "themMon",
+   "loi": "So khớp chỉ theo mã (cungMon), bỏ qua màu, nên hai món cùng mã khác màu bị gộp nhầm, trái yêu cầu 'cùng mã và cùng màu'."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "datSoLuong",
+   "loi": "Số lượng 0 không bỏ món vì biểu thức `soLuong || x.soLuong` giữ lại số cũ, trái yêu cầu 'đặt số lượng 0 là bỏ món'."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "tongTien",
+   "loi": "Làm tròn từng dòng rồi mới cộng, trái yêu cầu 'tổng tiền chỉ làm tròn một lần, ở cuối'."
+  },
+  {
+   "file": "gio-hang.js",
+   "ham": "gopGio",
+   "loi": "Gộp hai giỏ lấy số lượng lớn hơn (Math.max) thay vì cộng số lượng, trái yêu cầu 'gộp thì cộng số lượng'."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "giuHang",
+   "loi": "Kiểm tra theo tồn kho (this.ton) thay vì số bán được (tồn trừ phần đang giữ), nên có thể giữ vượt số có thể bán."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "boGiu",
+   "loi": "Không chặn kết quả âm, nên bỏ giữ nhiều hơn số đang giữ làm phần giữ xuống dưới 0, trái yêu cầu."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "giuNhieu",
+   "loi": "Giữ từng món tuần tự và trả false giữa chừng mà không hoàn các món đã giữ, trái yêu cầu 'được hết hoặc không giữ món nào'."
+  },
+  {
+   "file": "ton-kho.js",
+   "ham": "canCanhBao",
+   "loi": "Dùng `<` nên món có số bán được bằng ngưỡng không được cảnh báo, trái yêu cầu 'bằng hoặc dưới ngưỡng'."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "ngayTinh",
+   "loi": "Dùng `getHours() > 16` nên đơn lúc 16:00–16:59 vẫn tính cùng ngày, trái yêu cầu 'từ 16:00 trở đi tính sang ngày hôm sau'."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "ngayLamViecKe",
+   "loi": "Chỉ bỏ Chủ nhật và ngày lễ một lượt, nên ngày lễ liền nhau hoặc lễ rơi ngay sau Chủ nhật vẫn bị chọn làm ngày giao, trái yêu cầu."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "lichTuan",
+   "loi": "Dùng setDate trên tham số batDau nên làm đổi ngày truyền vào, trái yêu cầu 'không làm đổi ngày truyền vào'."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "phiGiao",
+   "loi": "Miễn phí từ 500000 áp dụng cả với hàng cồng kềnh vì hàm không có điều kiện loại trừ hàng cồng kềnh, trái yêu cầu."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "hang",
+   "loi": "Dùng `>` nên đúng 5000000 bị xếp bạc thay vì vàng, trái yêu cầu 'hạng vàng từ 5000000'."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "conHan",
+   "loi": "Chỉ so chênh lệch số tháng và bỏ qua năm, nên điểm không hết hạn đúng sau 12 tháng."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "dungDiem",
+   "loi": "Sắp xếp `b.ngay - a.ngay` đưa lô mới nhất lên trước, trái yêu cầu 'dùng điểm cũ trước'."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "hoanDon",
+   "loi": "Trừ điểm tính lại theo hạng hiện tại thay vì trừ đúng số diemDaCong của đơn, trái yêu cầu."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "phanTrang",
+   "loi": "Tính vị trí đầu bằng trang * co nên trang 1 bắt đầu từ phần tử thứ 20 và bỏ qua trang đầu, trái yêu cầu 'trang bắt đầu từ 1'."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "soTrang",
+   "loi": "Dùng Math.floor nên tổng không chia hết bị thiếu một trang (ví dụ 21 món chỉ được 1 trang), trái yêu cầu 'trang cuối có thể không đầy'."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "sapTheoGia",
+   "loi": "Bộ so sánh trả 1 khi giá bằng nhau nên không giữ thứ tự cũ, trái yêu cầu."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "boDau",
+   "loi": "NFD không đổi đ/Đ thành d/D, nên tìm không khớp khi gõ không dấu với chữ đ, trái yêu cầu 'không phân biệt dấu tiếng Việt'."
+  },
+  {
+   "file": "phien.js",
+   "ham": "conPhien",
+   "loi": "Tính hạn từ lúc tạo (taoLuc) chứ không từ lần hoạt động cuối (hoatDongLuc), nên phiên đang dùng vẫn hết hạn sau 30 phút, trái yêu cầu."
+  },
+  {
+   "file": "phien.js",
+   "ham": "duocVaoQuanTri",
+   "loi": "Điều kiện `vaiTro === 'admin' || 'quanly'` luôn đúng, nên mọi vai trò đều được vào trang quản trị, trái yêu cầu."
+  },
+  {
+   "file": "phien.js",
+   "ham": "dangXuatMoiNoi",
+   "loi": "Chỉ xoá phiên đầu tiên tìm được của người dùng, không xoá hết phiên, trái yêu cầu 'đăng xuất mọi nơi xoá hết phiên'."
+  },
+  {
+   "file": "phien.js",
+   "ham": "thuDangNhap",
+   "loi": "Khi đăng nhập đúng không đặt lại số lần sai về 0, trái yêu cầu 'đăng nhập đúng thì đếm lại từ đầu'."
+  }
+ ]
+}

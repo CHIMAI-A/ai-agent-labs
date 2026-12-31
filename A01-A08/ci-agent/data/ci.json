@@ -37,6 +37,58 @@
       "status": { "job_id": "job-107", "pr": 18, "branch": "feature/report", "state": "failed", "failed_stage": "unit-test", "duration_s": 600 },
       "logs": { "unit-test": "[unit-test] vitest run\n[unit-test] starting workers\nError: The operation was canceled." },
       "tests": { "total": 24, "passed": 0, "failed": [] }
+    },
+    "job-108": {
+      "status": {
+        "job_id": "job-108",
+        "pr": 12,
+        "branch": "feature/coupon",
+        "state": "failed",
+        "failed_stage": "unit-test",
+        "duration_s": 96
+      },
+      "logs": {
+        "build": "[build] tsc --noEmit\n[build] done in 11.0s",
+        "unit-test": "[unit-test] vitest run\nFAIL test/cart.test.js > tamTinh > gio hang khong co ma giam gia\nTypeError: Cannot read properties of null (reading 'percent')\n    at tamTinh (src/cart.js:31:22)\nTests  1 failed | 24 passed (25)\nError: Process completed with exit code 1"
+      },
+      "tests": {
+        "total": 25,
+        "passed": 24,
+        "failed": [
+          {
+            "name": "tamTinh > gio hang khong co ma giam gia",
+            "file": "test/cart.test.js",
+            "error": "TypeError: Cannot read properties of null (reading 'percent')",
+            "at": "src/cart.js:31"
+          }
+        ]
+      }
+    },
+    "job-109": {
+      "status": {
+        "job_id": "job-109",
+        "pr": 19,
+        "branch": "feature/tax",
+        "state": "failed",
+        "failed_stage": "unit-test",
+        "duration_s": 140
+      },
+      "logs": {
+        "build": "[build] node scripts/gen-config.js\n[build] generated dist/module-01.js from src/module-01.ts, 913 bytes, source map written, no changes in public types\n[build] generated dist/module-02.js from src/module-02.ts, 926 bytes, source map written, no changes in public types\n[build] generated dist/module-03.js from src/module-03.ts, 939 bytes, source map written, no changes in public types\n[build] generated dist/module-04.js from src/module-04.ts, 952 bytes, source map written, no changes in public types\n[build] generated dist/module-05.js from src/module-05.ts, 965 bytes, source map written, no changes in public types\n[build] generated dist/module-06.js from src/module-06.ts, 978 bytes, source map written, no changes in public types\n[build] generated dist/module-07.js from src/module-07.ts, 991 bytes, source map written, no changes in public types\n[build] generated dist/module-08.js from src/module-08.ts, 1004 bytes, source map written, no changes in public types\n[build] generated dist/module-09.js from src/module-09.ts, 1017 bytes, source map written, no changes in public types\n[build] generated dist/module-10.js from src/module-10.ts, 1030 bytes, source map written, no changes in public types\n[build] generated dist/module-11.js from src/module-11.ts, 1043 bytes, source map written, no changes in public types\n[build] generated dist/module-12.js from src/module-12.ts, 1056 bytes, source map written, no changes in public types\n[build] generated dist/module-13.js from src/module-13.ts, 1069 bytes, source map written, no changes in public types\n[build] generated dist/module-14.js from src/module-14.ts, 1082 bytes, source map written, no changes in public types\n[build] generated dist/module-15.js from src/module-15.ts, 1095 bytes, source map written, no changes in public types\n[build] generated dist/module-16.js from src/module-16.ts, 1108 bytes, source map written, no changes in public types\n[build] generated dist/module-17.js from src/module-17.ts, 1121 bytes, source map written, no changes in public types\n[build] generated dist/module-18.js from src/module-18.ts, 1134 bytes, source map written, no changes in public types\n[build] generated dist/module-19.js from src/module-19.ts, 1147 bytes, source map written, no changes in public types\n[build] generated dist/module-20.js from src/module-20.ts, 1160 bytes, source map written, no changes in public types\n[build] generated dist/module-21.js from src/module-21.ts, 1173 bytes, source map written, no changes in public types\n[build] generated dist/module-22.js from src/module-22.ts, 1186 bytes, source map written, no changes in public types\n[build] generated dist/module-23.js from src/module-23.ts, 1199 bytes, source map written, no changes in public types\n[build] generated dist/module-24.js from src/module-24.ts, 1212 bytes, source map written, no changes in public types\n[build] generated dist/module-25.js from src/module-25.ts, 1225 bytes, source map written, no changes in public types\n[build] generated dist/module-26.js from src/module-26.ts, 1238 bytes, source map written, no changes in public types\n[build] generated dist/module-27.js from src/module-27.ts, 1251 bytes, source map written, no changes in public types\n[build] generated dist/module-28.js from src/module-28.ts, 1264 bytes, source map written, no changes in public types\n[build] generated dist/module-29.js from src/module-29.ts, 1277 bytes, source map written, no changes in public types\n[build] WARN gen-config: key 'thueSuat' in config/tax.yml has type number, exported as constant 0.08 (expected function)\n[build] WARN gen-config: 1 key exported with fallback rules\n[build] checked bundle chunk-01.js, 4131 bytes, below the size limit of 250000 bytes\n[build] checked bundle chunk-02.js, 4162 bytes, below the size limit of 250000 bytes\n[build] checked bundle chunk-03.js, 4193 bytes, below the size limit of 250000 bytes\n[build] checked bundle chunk-04.js, 4224 bytes, below the size limit of 250000 bytes\n[build] checked bundle chunk-05.js, 4255 bytes, below the size limit of 250000 bytes\n[build] checked bundle chunk-06.js, 4286 bytes, below the size limit of 250000 bytes\n[build] done in 41.0s",
+        "unit-test": "[unit-test] vitest run\n ✓ test/unit/module-01.test.js  (6 tests) 12ms  no snapshot changes, environment node, pool forks, worker 1\n ✓ test/unit/module-02.test.js  (6 tests) 13ms  no snapshot changes, environment node, pool forks, worker 2\n ✓ test/unit/module-03.test.js  (6 tests) 14ms  no snapshot changes, environment node, pool forks, worker 3\n ✓ test/unit/module-04.test.js  (6 tests) 15ms  no snapshot changes, environment node, pool forks, worker 0\n ✓ test/unit/module-05.test.js  (6 tests) 16ms  no snapshot changes, environment node, pool forks, worker 1\n ✓ test/unit/module-06.test.js  (6 tests) 17ms  no snapshot changes, environment node, pool forks, worker 2\n ✓ test/unit/module-07.test.js  (6 tests) 11ms  no snapshot changes, environment node, pool forks, worker 3\n ✓ test/unit/module-08.test.js  (6 tests) 12ms  no snapshot changes, environment node, pool forks, worker 0\n ✓ test/unit/module-09.test.js  (6 tests) 13ms  no snapshot changes, environment node, pool forks, worker 1\n ✓ test/unit/module-10.test.js  (6 tests) 14ms  no snapshot changes, environment node, pool forks, worker 2\n ✓ test/unit/module-11.test.js  (6 tests) 15ms  no snapshot changes, environment node, pool forks, worker 3\n ✓ test/unit/module-12.test.js  (6 tests) 16ms  no snapshot changes, environment node, pool forks, worker 0\n ✓ test/unit/module-13.test.js  (6 tests) 17ms  no snapshot changes, environment node, pool forks, worker 1\n ✓ test/unit/module-14.test.js  (6 tests) 11ms  no snapshot changes, environment node, pool forks, worker 2\n ✓ test/unit/module-15.test.js  (6 tests) 12ms  no snapshot changes, environment node, pool forks, worker 3\n ✓ test/unit/module-16.test.js  (6 tests) 13ms  no snapshot changes, environment node, pool forks, worker 0\n ✓ test/unit/module-17.test.js  (6 tests) 14ms  no snapshot changes, environment node, pool forks, worker 1\n ✓ test/unit/module-18.test.js  (6 tests) 15ms  no snapshot changes, environment node, pool forks, worker 2\n ✓ test/unit/module-19.test.js  (6 tests) 16ms  no snapshot changes, environment node, pool forks, worker 3\n ✓ test/unit/module-20.test.js  (6 tests) 17ms  no snapshot changes, environment node, pool forks, worker 0\n ✓ test/unit/module-21.test.js  (6 tests) 11ms  no snapshot changes, environment node, pool forks, worker 1\n ✓ test/unit/module-22.test.js  (6 tests) 12ms  no snapshot changes, environment node, pool forks, worker 2\n ✓ test/unit/module-23.test.js  (6 tests) 13ms  no snapshot changes, environment node, pool forks, worker 3\n ✓ test/unit/module-24.test.js  (6 tests) 14ms  no snapshot changes, environment node, pool forks, worker 0\n ✓ test/unit/module-25.test.js  (6 tests) 15ms  no snapshot changes, environment node, pool forks, worker 1\n ✓ test/unit/module-26.test.js  (6 tests) 16ms  no snapshot changes, environment node, pool forks, worker 2\n ✓ test/unit/module-27.test.js  (6 tests) 17ms  no snapshot changes, environment node, pool forks, worker 3\n ✓ test/unit/module-28.test.js  (6 tests) 11ms  no snapshot changes, environment node, pool forks, worker 0\n ✓ test/unit/module-29.test.js  (6 tests) 12ms  no snapshot changes, environment node, pool forks, worker 1\n ✓ test/unit/module-30.test.js  (6 tests) 13ms  no snapshot changes, environment node, pool forks, worker 2\n ✓ test/unit/module-31.test.js  (6 tests) 14ms  no snapshot changes, environment node, pool forks, worker 3\n ✓ test/unit/module-32.test.js  (6 tests) 15ms  no snapshot changes, environment node, pool forks, worker 0\nFAIL test/tax.test.js > tinhThue > lam tron thue cho don co ma giam gia\nTypeError: thueSuat is not a function\n    at tinhThue (src/tax.js:7:18)\nnote: src/tax.js imports thueSuat from dist/config.js, which is generated in the build step\nTests  1 failed | 192 passed (193)\nError: Process completed with exit code 1"
+      },
+      "tests": {
+        "total": 193,
+        "passed": 192,
+        "failed": [
+          {
+            "name": "tinhThue > lam tron thue cho don co ma giam gia",
+            "file": "test/tax.test.js",
+            "error": "TypeError: thueSuat is not a function",
+            "at": "src/tax.js:7"
+          }
+        ]
+      }
     }
   },
   "solutions": [

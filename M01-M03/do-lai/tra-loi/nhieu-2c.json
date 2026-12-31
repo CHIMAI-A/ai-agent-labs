@@ -1,0 +1,47 @@
+{
+ "tokens": 61457,
+ "ms": 14459,
+ "tools": 3,
+ "findings": [
+  {
+   "file": "tim-kiem.js",
+   "ham": "phanTrang",
+   "loi": "Trang bắt đầu từ 1 nhưng công thức dau = trang * co bỏ qua trang 1 (trang 1 bắt đầu ở vị trí 20), phải là (trang - 1) * co."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "soTrang",
+   "loi": "Dùng Math.floor nên trang cuối không đầy bị bỏ đi (ví dụ 45 món với co 20 ra 2 trang thay vì 3), phải dùng Math.ceil."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "sapTheoGia",
+   "loi": "Hàm so sánh trả về 1 khi hai giá bằng nhau nên thứ tự không ổn định, vi phạm yêu cầu giữ thứ tự cũ khi giá bằng nhau; cần trả về 0 khi bằng nhau."
+  },
+  {
+   "file": "tim-kiem.js",
+   "ham": "boDau",
+   "loi": "Chuẩn hoá NFD không tách được chữ đ/Đ (U+0111), nên tìm 'dong' không khớp 'đồng', vi phạm yêu cầu tìm không phân biệt dấu tiếng Việt."
+  },
+  {
+   "file": "phien.js",
+   "ham": "conPhien",
+   "loi": "Tính hạn từ taoLuc (lúc tạo) thay vì hoatDongLuc (lần hoạt động cuối), nên phiên đang dùng vẫn bị hết hạn sau 30 phút kể từ lúc tạo, vi phạm yêu cầu hết hạn sau 30 phút không hoạt động."
+  },
+  {
+   "file": "phien.js",
+   "ham": "duocVaoQuanTri",
+   "loi": "Biểu thức nguoi.vaiTro === 'admin' || 'quanly' luôn truthy nên mọi người dùng đều được vào trang quản trị, vi phạm yêu cầu chỉ admin và quanly."
+  },
+  {
+   "file": "phien.js",
+   "ham": "dangXuatMoiNoi",
+   "loi": "Chỉ xoá phiên đầu tiên của người đó (findIndex rồi xoá một phần tử), không xoá hết phiên, vi phạm yêu cầu đăng xuất mọi nơi xoá hết phiên."
+  },
+  {
+   "file": "phien.js",
+   "ham": "thuDangNhap",
+   "loi": "Khi đăng nhập đúng không đặt lại bộ đếm sai về 0, nên các lần sai cũ vẫn được cộng dồn, vi phạm yêu cầu đăng nhập đúng thì đếm lại từ đầu."
+  }
+ ]
+}

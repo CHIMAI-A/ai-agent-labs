@@ -1,0 +1,52 @@
+{
+ "tokens": 62713,
+ "ms": 19518,
+ "tools": 3,
+ "findings": [
+  {
+   "file": "giao-hang.js",
+   "ham": "ngayTinh",
+   "loi": "Đơn đặt đúng 16:00 không được tính sang ngày hôm sau vì code dùng getHours() > 16 thay vì >= 16, trái với \"từ 16:00 trở đi\"."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "ngayLamViecKe",
+   "loi": "Không giao Chủ nhật và ngày lễ liền nhau: code chỉ bỏ qua một ngày lễ và không kiểm tra lại, nên nhiều ngày lễ liền nhau sẽ lọt vào giao hàng."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "ngayLamViecKe",
+   "loi": "Ngày lễ rơi vào thứ Bảy làm ngày giao nhảy sang Chủ nhật và không được kiểm tra lại, nên vẫn giao vào Chủ nhật, trái với yêu cầu không giao Chủ nhật."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "phiGiao",
+   "loi": "Đơn từ 500000 trở lên được miễn phí ngay cả khi là hàng cồng kềnh, trong khi yêu cầu chỉ miễn phí khi không phải hàng cồng kềnh (code bỏ qua tham số congKenh ở nhánh này)."
+  },
+  {
+   "file": "giao-hang.js",
+   "ham": "lichTuan",
+   "loi": "Hàm gọi batDau.setDate() nên làm đổi ngày truyền vào, trái với yêu cầu \"Không làm đổi ngày truyền vào\"."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "hang",
+   "loi": "Hạng vàng dùng điều kiện > 5000000 nên đúng 5000000 bị xếp hạng bạc, trong khi yêu cầu là từ 5000000 trở lên."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "conHan",
+   "loi": "Hạn 12 tháng chỉ so sánh chênh lệch tháng (bỏ qua năm) và dùng < 12 nên điểm đã quá 12 tháng vẫn được tính còn hạn, ví dụ cùng tháng nhưng khác năm."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "dungDiem",
+   "loi": "Sắp xếp b.ngay - a.ngay đưa điểm mới nhất lên trước, trái với yêu cầu \"dùng điểm cũ trước\"."
+  },
+  {
+   "file": "diem-thuong.js",
+   "ham": "hoanDon",
+   "loi": "Khi hoàn đơn, code tính lại điểm theo hạng hiện tại thay vì dùng đúng số điểm đã cộng (don.diemDaCong) và hạng lúc mua (hangLucMua), nên có thể trừ sai số điểm."
+  }
+ ]
+}

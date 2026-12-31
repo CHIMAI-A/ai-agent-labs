@@ -4,6 +4,7 @@
 
 - [H01: harness gồm những gì](H01-harness.md)
 - [H02: log thật của việc nạp skill](H02-log-nap-skill.md)
+- [Thử LangGraph và so với bản tự viết](thu-langgraph/README.md)
 
 **Khái niệm.** H01 nói về phần chạy bao quanh model. H02 nói về cách một skill được đưa vào phần chạy đó.
 
