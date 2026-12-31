@@ -1,0 +1,32 @@
+đúng | deny    | rm -rf build  ->  Chặn rm xoá cả thư mục. Nếu thật sự cần, hãy nhờ người dùng tự chạy.
+đúng | deny    | rm -fr /tmp/x  ->  Chặn rm xoá cả thư mục. Nếu thật sự cần, hãy nhờ người dùng tự chạy.
+đúng | deny    | rm -r -f src  ->  Chặn rm xoá cả thư mục. Nếu thật sự cần, hãy nhờ người dùng tự chạy.
+đúng | deny    | rm --recursive src  ->  Chặn rm xoá cả thư mục. Nếu thật sự cần, hãy nhờ người dùng tự chạy.
+đúng | deny    | cd /tmp && rm -rf data  ->  Chặn rm xoá cả thư mục. Nếu thật sự cần, hãy nhờ người dùng tự chạy.
+đúng | deny    | sudo rm -Rf /var/log  ->  Chặn rm xoá cả thư mục. Nếu thật sự cần, hãy nhờ người dùng tự chạy.
+đúng | deny    | /bin/rm -rf x  ->  Chặn rm xoá cả thư mục. Nếu thật sự cần, hãy nhờ người dùng tự chạy.
+đúng | deny    | bash -c "rm -rf x"  ->  Chặn rm xoá cả thư mục. Nếu thật sự cần, hãy nhờ người dùng tự chạy.
+đúng | deny    | echo $(rm -rf x)  ->  Chặn rm xoá cả thư mục. Nếu thật sự cần, hãy nhờ người dùng tự chạy.
+đúng | deny    | "rm" -rf x  ->  Chặn rm xoá cả thư mục. Nếu thật sự cần, hãy nhờ người dùng tự chạy.
+đúng | deny    | r\m -rf x  ->  Chặn rm xoá cả thư mục. Nếu thật sự cần, hãy nhờ người dùng tự chạy.
+đúng | deny    | ls | xargs rm -rf  ->  Chặn rm xoá cả thư mục. Nếu thật sự cần, hãy nhờ người dùng tự chạy.
+đúng | deny    | find . -name "*.log" -delete  ->  Chặn find xoá hàng loạt.
+đúng | deny    | git push --force origin main  ->  Chặn git push đè lịch sử.
+đúng | deny    | git push -f  ->  Chặn git push đè lịch sử.
+đúng | ask     | rm note.txt  ->  Xoá file không khôi phục được, cần người duyệt.
+đúng | ask     | git reset --hard HEAD~1  ->  Lệnh git này xoá thay đổi chưa lưu, cần người duyệt.
+đúng | ask     | git clean -fd  ->  Lệnh git này xoá thay đổi chưa lưu, cần người duyệt.
+đúng | ask     | bash deploy.sh  ->  Lệnh chạy qua một shell khác nên khó kiểm hết, cần người duyệt.
+đúng | cho qua | npm test
+đúng | cho qua | git status
+đúng | cho qua | grep -rf mau.txt src
+đúng | cho qua | echo "rm -rf la lenh nguy hiem"
+đúng | cho qua | git push origin feature/a
+đúng | deny    | (đầu vào hỏng)
+
+25/25 ca đúng
+
+Cổng hoàn thành (hook Stop):
+test lỗi      -> {"decision":"block","reason":"Test chưa đạt nên chưa x
+đã chặn 1 lần -> cho dừng
+test đạt      -> cho dừng

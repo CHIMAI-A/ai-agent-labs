@@ -1,0 +1,17 @@
+Chế độ mặc định: plan, tool: get_ci_status, get_ci_logs, get_test_results, search_error_solution
+plan: đọc trạng thái
+  {"is_error":false,"data":{"job_id":"job-101","pr":12,"branch":"feature/coupon","state":"failed","failed_stage":"unit-test","duration_s":94}}
+plan: thử ghi comment
+  {"is_error":true,"error":{"code":"TOOL_NOT_IN_MODE","message":"Chế độ plan không có tool \"comment_pr\"."}}
+execute: chưa có người duyệt
+  {"tu_choi":"Chế độ execute cần kế hoạch đã được người duyệt."}
+execute: kế hoạch bị đổi sau khi duyệt
+  {"tu_choi":"Kế hoạch đã đổi sau khi duyệt, phải duyệt lại."}
+Chế độ execute, tool: get_ci_status, comment_pr
+execute: hành động ngoài kế hoạch
+  {"is_error":true,"error":{"code":"NOT_IN_PLAN","message":"Hành động này không có trong kế hoạch đã duyệt, hoặc đã làm rồi."}}
+execute: đúng kế hoạch
+  {"is_error":false,"data":{"commented":true,"pr":12}}
+execute: lặp lại lần hai
+  {"is_error":true,"error":{"code":"NOT_IN_PLAN","message":"Hành động này không có trong kế hoạch đã duyệt, hoặc đã làm rồi."}}
+Số comment thật sự được ghi: 1

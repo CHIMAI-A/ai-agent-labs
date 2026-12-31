@@ -1,0 +1,13 @@
+{
+  "name": "ci-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bài tập khoá học AI: agent điều tra lỗi CI, dữ liệu giả lập",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test agent.test.js A05/bo-nho.test.js",
+    "a01": "node A01/run.js"
+  },
+  "dependencies": { "ajv": "8.21.0" }
+}

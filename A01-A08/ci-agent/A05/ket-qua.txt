@@ -1,0 +1,15 @@
+| Lượt | Để nguyên log | Chỉ đưa phần cần | Thêm dọn kết quả cũ |
+|---|---|---|---|
+| 1 | 4120 | 119 | 119 |
+| 2 | 8240 | 238 | 238 |
+| 3 | 12381 | 367 | 304 |
+| 4 | 16501 | 485 | 360 |
+| 5 | 20620 | 603 | 404 |
+| 6 | 24739 | 722 | 460 |
+| 7 | 28859 | 840 | 516 |
+| 8 | 32979 | 959 | 572 |
+
+Lượt cuối giảm từ 32979 xuống 572 token (ước lượng), còn 1.7%.
+Ngưỡng dọn 70% của 20000: để nguyên log thì chạm ngưỡng ở lượt 4.
+
+Hội thoại đã dọn không còn dòng lỗi. Đọc lại từ ghi chú: "gõ sai 'emial' ở src/login.ts dòng 9", bằng chứng log-3.txt dòng 401: src/login.ts(9,14): error TS2339: Property 'emial' does not exist on type 'User'.

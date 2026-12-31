@@ -1,0 +1,24 @@
+$ lần 1, tắt sau khi s2 đã sửa file nhưng chưa lưu trạng thái
+Bắt đầu refactor-1798721054688: Đổi tên hàm calc thành tinhTong trong mọi file, hành vi giữ nguyên
+s1 xong: Thêm tinhTong vào gia.js, tạm giữ calc làm tên cũ
+!! tắt đột ngột ở s2 (da-sua)
+
+$ lần 2, tắt sau khi lưu s3
+Chạy tiếp refactor-1798721054688
+s1 đã xong từ lần trước, bỏ qua
+s2 file đã sửa từ trước khi tắt, không sửa lại
+s3 xong: Chuyển bao-cao.js sang tinhTong
+!! tắt đột ngột ở s3 (da-luu)
+
+$ lần 3, chạy tới hết
+Chạy tiếp refactor-1798721054688
+s1 đã xong từ lần trước, bỏ qua
+s2 đã xong từ lần trước, bỏ qua
+s3 đã xong từ lần trước, bỏ qua
+s4 xong: Bỏ tên cũ calc
+Xong cả kế hoạch.
+
+$ kiểm lại
+không còn calc trong src
+ℹ pass 2
+ℹ fail 0

@@ -1,0 +1,15 @@
+$ kế hoạch có một bước sai
+Bắt đầu refactor-1798721055043: Đổi tên hàm calc thành tinhTong trong mọi file, hành vi giữ nguyên
+s1 xong: Thêm tinhTong vào gia.js, tạm giữ calc làm tên cũ
+s2 lỗi: cần lập lại kế hoạch
+mã thoát 1
+
+$ kế hoạch đã sửa: s2 được thay bằng s2b, s1 không làm lại
+Chạy tiếp refactor-1798721055043
+s1 đã xong từ lần trước, bỏ qua
+s2b xong: Chuyển hoa-don.js sang tinhTong
+s3 xong: Chuyển bao-cao.js sang tinhTong
+s4 xong: Bỏ tên cũ calc
+Xong cả kế hoạch.
+ℹ pass 2
+ℹ fail 0

@@ -1,0 +1,10 @@
+job-201
+  trích dẫn khớp đúng dòng 732 trong log: có
+  đúng lỗi gốc: có
+  đúng khuôn: KHÔNG (thừa: note; thiếu: -)
+  log 63534 ký tự, agent chính chỉ nhận 1098 ký tự
+job-202
+  trích dẫn khớp đúng dòng 657 trong log: có
+  đúng lỗi gốc: có
+  đúng khuôn: có
+  log 47726 ký tự, agent chính chỉ nhận 630 ký tự

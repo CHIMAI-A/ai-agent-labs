@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": ["Read", "Grep", "Glob", "Bash(npm test)", "Bash(git status)", "Bash(git diff *)"],
+    "ask": ["Edit", "Write", "Bash(git commit *)", "Bash(git push *)"],
+    "deny": ["Read(./.env)", "Read(./.env.*)", "Read(./secrets/**)"]
+  },
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": "Bash", "hooks": [{ "type": "command", "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/chan-lenh.js\"", "timeout": 10 }] }
+    ],
+    "Stop": [
+      { "hooks": [{ "type": "command", "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/cong-hoan-thanh.js\"", "timeout": 120 }] }
+    ]
+  }
+}

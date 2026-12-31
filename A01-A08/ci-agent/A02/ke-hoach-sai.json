@@ -1,0 +1,118 @@
+{
+  "goal": "Đổi tên hàm calc thành tinhTong trong mọi file, hành vi giữ nguyên",
+  "constraints": [
+    "Test phải đạt sau từng bước",
+    "Không sửa file trong test/"
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "title": "Thêm tinhTong vào gia.js, tạm giữ calc làm tên cũ",
+      "edit": {
+        "file": "src/gia.js",
+        "replace": [
+          [
+            "export function calc(",
+            "export function tinhTong("
+          ]
+        ],
+        "append": "\nexport const calc = tinhTong;\n"
+      },
+      "done_when": {
+        "contains": [
+          [
+            "src/gia.js",
+            "export function tinhTong("
+          ],
+          [
+            "src/gia.js",
+            "export const calc = tinhTong;"
+          ]
+        ],
+        "tests_pass": true
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Chuyển hoa-don.js sang tinhTong",
+      "edit": {
+        "file": "src/hoa-don.js",
+        "replace": [
+          [
+            "import { calc }",
+            "import { tinhTong }"
+          ],
+          [
+            "total: calc(items)",
+            "tong: tinhTong(items)"
+          ]
+        ]
+      },
+      "done_when": {
+        "not_contains": [
+          [
+            "src/hoa-don.js",
+            "calc"
+          ]
+        ],
+        "tests_pass": true
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Chuyển bao-cao.js sang tinhTong",
+      "edit": {
+        "file": "src/bao-cao.js",
+        "replace": [
+          [
+            "import { calc }",
+            "import { tinhTong }"
+          ],
+          [
+            "t + calc(don)",
+            "t + tinhTong(don)"
+          ]
+        ]
+      },
+      "done_when": {
+        "not_contains": [
+          [
+            "src/bao-cao.js",
+            "calc"
+          ]
+        ],
+        "tests_pass": true
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Bỏ tên cũ calc",
+      "edit": {
+        "file": "src/gia.js",
+        "replace": [
+          [
+            "\nexport const calc = tinhTong;\n",
+            ""
+          ]
+        ]
+      },
+      "done_when": {
+        "not_contains": [
+          [
+            "src/gia.js",
+            "calc"
+          ],
+          [
+            "src/hoa-don.js",
+            "calc"
+          ],
+          [
+            "src/bao-cao.js",
+            "calc"
+          ]
+        ],
+        "tests_pass": true
+      }
+    }
+  ]
+}

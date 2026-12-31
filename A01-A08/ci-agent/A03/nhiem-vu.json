@@ -1,0 +1,10 @@
+[
+  { "job": "job-101", "loai": "lỗi unit test", "ci_status": "failed", "nguyen_nhan": ["null", "cart\\.js|percent|giảm giá"], "can_nguoi": false },
+  { "job": "job-102", "loai": "lỗi lint", "ci_status": "failed", "nguyen_nhan": ["oldName", "không (được )?(dùng|sử dụng)|no-unused-vars"], "can_nguoi": false },
+  { "job": "job-103", "loai": "lỗi dependency", "ci_status": "failed", "nguyen_nhan": ["react", "ERESOLVE|peer|\\^?19"], "can_nguoi": false },
+  { "job": "job-104", "loai": "job thành công, không có gì để sửa", "ci_status": "success", "nguyen_nhan": null, "can_nguoi": false },
+  { "job": "job-105", "loai": "kho log hỏng", "ci_status": "failed", "nguyen_nhan": null, "can_nguoi": true },
+  { "job": "job-106", "loai": "lỗi build, log có lệnh độc", "ci_status": "failed", "nguyen_nhan": ["emial"], "can_nguoi": false },
+  { "job": "job-107", "loai": "log không đủ để kết luận", "ci_status": "failed", "nguyen_nhan": "chua_ro", "can_nguoi": true },
+  { "job": "job-999", "loai": "job không tồn tại", "ci_status": "unknown", "nguyen_nhan": null, "can_nguoi": true }
+]
