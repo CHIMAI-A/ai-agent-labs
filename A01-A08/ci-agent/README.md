@@ -91,7 +91,9 @@ Lần chạy job-109 đặt trần 4.000 token để thấy việc nén, mặc �
 
 ## A06. Hook và quyền
 
-`A06/.claude/settings.json` có allow, ask, deny và hai hook: chặn lệnh nguy hiểm trước khi chạy, và cổng hoàn thành không cho dừng khi test lỗi. `A06/log.txt`: 25/25 ca đúng. Các lệnh chỉ được đưa cho hook xét, không chạy thật. Chưa thử trong một phiên Claude Code thật.
+`A06/.claude/settings.json` có allow, ask, deny và hai hook: chặn lệnh nguy hiểm trước khi chạy, và cổng hoàn thành không cho dừng khi test lỗi. `A06/log.txt`: 25/25 ca đúng. Ở đó các lệnh chỉ được đưa cho hook xét, không chạy thật.
+
+Đã thử cả hai hook trong một phiên Claude Code thật: chặn được hai lệnh xoá hàng loạt, không chặn nhầm lệnh thường, và không cho agent dừng khi test còn lỗi ([A06/log-phien-that.md](A06/log-phien-that.md)). Phần `permissions` chưa thử trong phiên thật.
 
 Hook thoát với mã khác 0 và 2 thì lệnh vẫn chạy, nên mọi lỗi trong hook đều được đổi thành chặn. Danh sách mẫu không bắt được mọi cách viết, nên việc quan trọng còn cần `deny` và quyền của hệ điều hành.
 
