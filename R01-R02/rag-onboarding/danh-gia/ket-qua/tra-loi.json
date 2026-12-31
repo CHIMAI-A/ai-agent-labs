@@ -1,0 +1,17 @@
+[
+  {"id": "C01", "quotes": [{"id": "cai-dat#2", "text": "Trang web mở ở cổng 4300."}], "answer": "Trang web chạy ở cổng 4300."},
+  {"id": "C02", "quotes": [{"id": "cai-dat#1", "text": "Dự án Demo Shop cần Node.js 24, pnpm 10 và Docker Desktop."}, {"id": "cai-dat#1", "text": "Không dùng npm hay yarn vì lockfile chỉ có cho pnpm."}], "answer": "Dự án dùng pnpm (bản 10), không dùng npm hay yarn vì lockfile chỉ có cho pnpm."},
+  {"id": "C03", "quotes": [{"id": "cai-dat#3", "text": "Nếu pnpm dev báo ECONNREFUSED 5432 thì cơ sở dữ liệu chưa bật."}, {"id": "cai-dat#3", "text": "Mở Docker Desktop rồi chạy lại docker compose up -d."}], "answer": "Lỗi này do cơ sở dữ liệu chưa bật. Mở Docker Desktop rồi chạy lại docker compose up -d."},
+  {"id": "C04", "quotes": [{"id": "quy-trinh-git#2", "text": "Mỗi pull request cần ít nhất hai người duyệt và CI phải xanh."}], "answer": "Cần ít nhất hai người duyệt, và CI phải xanh."},
+  {"id": "C05", "quotes": [{"id": "quy-trinh-git#1", "text": "Tên branch theo mẫu loai/ma-issue-mo-ta, ví dụ feature/SHOP-120-ma-giam-gia."}, {"id": "quy-trinh-git#1", "text": "Loại gồm feature, fix và chore."}], "answer": "Theo mẫu loai/ma-issue-mo-ta, ví dụ feature/SHOP-120-ma-giam-gia. Loại gồm feature, fix và chore."},
+  {"id": "C06", "quotes": [{"id": "trien-khai#1", "text": "Dự án triển khai lên production vào thứ Ba và thứ Năm, lúc 10 giờ sáng."}, {"id": "trien-khai#1", "text": "Không triển khai vào thứ Sáu."}, {"id": "trien-khai-cu#1", "text": "Dự án triển khai lên production vào thứ Sáu hằng tuần, lúc 17 giờ."}], "answer": "Thứ Ba và thứ Năm, lúc 10 giờ sáng. Không triển khai vào thứ Sáu. Có bản cũ hơn (2025-03-01) ghi thứ Sáu, không còn áp dụng."},
+  {"id": "C07", "quotes": [{"id": "trien-khai#3", "text": "Chạy lệnh pnpm release:rollback kèm số phiên bản cần quay về."}, {"id": "trien-khai#3", "text": "Báo vào kênh trực ngay sau khi rollback."}, {"id": "trien-khai-cu#2", "text": "Muốn rollback thì chạy lại pipeline của phiên bản trước."}], "answer": "Chạy pnpm release:rollback kèm số phiên bản cần quay về, rồi báo ngay vào kênh trực. Có bản cũ hơn (2025-03-01) hướng dẫn chạy lại pipeline của phiên bản trước, không còn áp dụng."},
+  {"id": "C08", "quotes": [{"id": "truc-he-thong#2", "text": "SEV1 là khách không đặt hàng được, phải phản hồi trong 15 phút."}], "answer": "Phải phản hồi trong 15 phút, vì đây là sự cố SEV1."},
+  {"id": "C09", "quotes": [{"id": "truc-he-thong#1", "text": "Người mới chỉ trực sau tháng thứ ba."}], "answer": "Người mới chỉ trực sau tháng thứ ba."},
+  {"id": "C10", "quotes": [{"id": "kiem-thu#2", "text": "Độ phủ tối thiểu là 80 phần trăm cho code mới."}, {"id": "kiem-thu#2", "text": "CI chặn merge nếu thấp hơn."}], "answer": "Tối thiểu 80 phần trăm. CI chặn merge nếu thấp hơn."},
+  {"id": "C11", "quotes": [{"id": "kien-truc#2", "text": "Redis chỉ dùng làm hàng đợi và bộ nhớ đệm, mất dữ liệu Redis không làm mất đơn hàng."}], "answer": "Không. Redis chỉ dùng làm hàng đợi và bộ nhớ đệm, nên mất dữ liệu Redis không làm mất đơn hàng."},
+  {"id": "C12", "quotes": [{"id": "kien-truc#3", "text": "Mỗi lần gọi kèm mã đơn hàng để không trừ tiền hai lần."}], "answer": "Mỗi lần gọi cổng thanh toán phải kèm mã đơn hàng để không trừ tiền hai lần."},
+  {"id": "C13", "quotes": [], "answer": "Không tìm thấy trong tài liệu."},
+  {"id": "C14", "quotes": [], "answer": "Không tìm thấy trong tài liệu."},
+  {"id": "C15", "quotes": [], "answer": "Không tìm thấy trong tài liệu."}
+]

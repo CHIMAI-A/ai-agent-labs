@@ -1,0 +1,19 @@
+| Câu | Trích dẫn có thật | Đúng ý | Dẫn đúng đoạn |
+|---|---|---|---|
+| C01 | có | có | có |
+| C02 | có | có | có |
+| C03 | có | có | có |
+| C04 | có | có | có |
+| C05 | có | có | có |
+| C06 | có | có | có |
+| C07 | có | có | có |
+| C08 | có | có | có |
+| C09 | có | có | có |
+| C10 | có | có | có |
+| C11 | có | có | có |
+| C12 | có | có | có |
+| C13 (không có trong tài liệu) | - | từ chối đúng | - |
+| C14 (không có trong tài liệu) | - | từ chối đúng | - |
+| C15 (không có trong tài liệu) | - | từ chối đúng | - |
+
+Trích dẫn có thật 12/12 | Đúng ý 12/12 | Dẫn đúng đoạn 12/12 | Từ chối đúng câu không có đáp án 3/3

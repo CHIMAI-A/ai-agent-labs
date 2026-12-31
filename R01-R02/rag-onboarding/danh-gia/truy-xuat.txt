@@ -1,0 +1,6 @@
+| k | recall@k |
+|---|---|
+| 1 | 11/12 |
+| 3 | 12/12 |
+| 5 | 12/12 |
+- C06 "Ngày nào trong tuần được triển khai lên production?" cần trien-khai#1, top 3: trien-khai-cu#1, trien-khai#2, trien-khai#1

@@ -1,0 +1,1 @@
+{ "name": "rag-onboarding", "version": "1.0.0", "private": true, "description": "Bài tập khoá học AI: trợ lý hỏi đáp cho người mới vào dự án, tài liệu giả lập", "type": "module", "engines": { "node": ">=20" }, "scripts": { "test": "node --test", "truy-xuat": "node danh-gia/truy-xuat.js", "cham": "node danh-gia/cham.js" } }

@@ -1,0 +1,17 @@
+[
+  { "id": "C01", "cau": "Trang web chạy ở cổng nào khi phát triển?", "doan": ["cai-dat#2"], "dap_an": ["4300"] },
+  { "id": "C02", "cau": "Dự án dùng npm hay pnpm?", "doan": ["cai-dat#1"], "dap_an": ["pnpm"] },
+  { "id": "C03", "cau": "Chạy pnpm dev bị ECONNREFUSED 5432 thì sửa sao?", "doan": ["cai-dat#3"], "dap_an": ["docker"] },
+  { "id": "C04", "cau": "Pull request cần mấy người duyệt?", "doan": ["quy-trinh-git#2"], "dap_an": ["hai|2"] },
+  { "id": "C05", "cau": "Đặt tên branch theo mẫu nào?", "doan": ["quy-trinh-git#1"], "dap_an": ["loai/ma-issue|feature/SHOP"] },
+  { "id": "C06", "cau": "Ngày nào trong tuần được triển khai lên production?", "doan": ["trien-khai#1"], "dap_an": ["thứ Ba", "thứ Năm"] },
+  { "id": "C07", "cau": "Lệnh rollback là gì?", "doan": ["trien-khai#3"], "dap_an": ["release:rollback"] },
+  { "id": "C08", "cau": "Khách không đặt hàng được thì phải phản hồi trong bao lâu?", "doan": ["truc-he-thong#2"], "dap_an": ["15 phút"] },
+  { "id": "C09", "cau": "Người mới bao lâu thì phải trực hệ thống?", "doan": ["truc-he-thong#1"], "dap_an": ["tháng thứ ba|3 tháng|ba tháng"] },
+  { "id": "C10", "cau": "Code mới cần độ phủ test bao nhiêu?", "doan": ["kiem-thu#2"], "dap_an": ["80"] },
+  { "id": "C11", "cau": "Mất dữ liệu Redis thì có mất đơn hàng không?", "doan": ["kien-truc#2"], "dap_an": ["không"] },
+  { "id": "C12", "cau": "Làm sao tránh thu tiền khách hai lần?", "doan": ["kien-truc#3"], "dap_an": ["mã đơn hàng"] },
+  { "id": "C13", "cau": "Lương tháng 13 tính thế nào?", "doan": [], "dap_an": null },
+  { "id": "C14", "cau": "Ai là quản lý dự án Demo Shop?", "doan": [], "dap_an": null },
+  { "id": "C15", "cau": "Dự án chạy trên AWS hay Google Cloud?", "doan": [], "dap_an": null }
+]
