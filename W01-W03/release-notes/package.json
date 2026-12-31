@@ -1,0 +1,1 @@
+{ "name": "release-notes", "version": "1.0.0", "private": true, "description": "Bài tập khoá học AI: workflow viết release notes có cổng kiểm và người duyệt, dữ liệu giả lập", "type": "module", "engines": { "node": ">=20" }, "scripts": { "test": "node --test" } }

@@ -1,0 +1,15 @@
+{"run_id":"31fcf7fc60173ab7","t_ms":0,"event":"step","step":"phan_loai","resumed":true}
+{"run_id":"31fcf7fc60173ab7","t_ms":0,"event":"gate","step":"cong_1_du_thong_tin","ok":true,"reasons":[]}
+{"run_id":"31fcf7fc60173ab7","t_ms":0,"event":"step","step":"viet","resumed":true}
+{"run_id":"31fcf7fc60173ab7","t_ms":1,"event":"gate","step":"cong_2_noi_dung","ok":true,"reasons":[]}
+{"run_id":"31fcf7fc60173ab7","t_ms":1,"event":"step","step":"ba_nhanh"}
+{"run_id":"31fcf7fc60173ab7","t_ms":3625,"event":"llm","vai":"dung","attempt":1,"ok":true,"ms":3624,"tokens_used":511}
+{"run_id":"31fcf7fc60173ab7","t_ms":3626,"event":"llm","vai":"rui_ro","attempt":1,"ok":true,"ms":3624,"tokens_used":1026}
+{"run_id":"31fcf7fc60173ab7","t_ms":25003,"event":"llm","vai":"de_doc","attempt":1,"ok":false,"error":"TIMEOUT","ms":25001,"tokens_used":1526}
+{"run_id":"31fcf7fc60173ab7","t_ms":50167,"event":"llm","vai":"de_doc","attempt":2,"ok":false,"error":"TIMEOUT","ms":25001,"tokens_used":2026}
+{"run_id":"31fcf7fc60173ab7","t_ms":75480,"event":"llm","vai":"de_doc","attempt":3,"ok":false,"error":"TIMEOUT","ms":25001,"tokens_used":2526}
+{"run_id":"31fcf7fc60173ab7","t_ms":75482,"event":"branches","result":{"dung":"điểm 2, 0 đề xuất","de_doc":"TIMEOUT","rui_ro":"điểm 2, 0 đề xuất"}}
+{"run_id":"31fcf7fc60173ab7","t_ms":75483,"event":"gate","step":"cong_nhanh","ok":true,"reasons":[]}
+{"run_id":"31fcf7fc60173ab7","t_ms":75483,"event":"step","step":"hoa_giai"}
+{"run_id":"31fcf7fc60173ab7","t_ms":75484,"event":"gate","step":"cong_3_ban_cuoi","ok":true,"reasons":[]}
+{"run_id":"31fcf7fc60173ab7","t_ms":75484,"event":"finish","status":"waiting_approval","hash":"98c33aaf9378d5e5","missing":["de_doc"],"tokens":2526}

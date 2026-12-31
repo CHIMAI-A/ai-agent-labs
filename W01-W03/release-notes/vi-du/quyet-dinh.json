@@ -1,0 +1,85 @@
+{
+ "ban_nhap": [
+  {
+   "id": "C5",
+   "section": "breaking",
+   "text": "API GET /v1/orders đã bị gỡ bỏ; để chuyển đổi, hãy dùng GET /v2/orders và lưu ý trường ma nay đổi tên thành code."
+  },
+  {
+   "id": "C1",
+   "section": "feature",
+   "text": "Khách hàng có thể nhập mã giảm giá khi thanh toán, mỗi đơn hàng một mã."
+  },
+  {
+   "id": "C2",
+   "section": "fix",
+   "text": "Danh sách đơn hàng không còn hiển thị các đơn bị trùng lặp."
+  },
+  {
+   "id": "C7",
+   "section": "fix",
+   "text": "Sửa lỗi phí vận chuyển cho kiện hàng vừa quá 2 kg: trước đây kiện 2001 g bị tính phí như kiện 2000 g."
+  },
+  {
+   "id": "C4",
+   "section": "performance",
+   "text": "Báo cáo ngày chạy nhanh hơn: với 30000 đơn hàng, thời gian còn khoảng 0.3s thay vì 1.1s, theo benchmark trên máy nội bộ của chúng tôi."
+  }
+ ],
+ "ba_nhanh": {
+  "dung": {
+   "score": 2,
+   "suggestions": []
+  },
+  "de_doc": {
+   "score": 1,
+   "suggestions": [
+    {
+     "id": "C5",
+     "new_text": "API GET /v1/orders đã bị gỡ bỏ. Nếu hệ thống của bạn đang dùng API này, hãy chuyển sang GET /v2/orders. Trường ma nay có tên là code.",
+     "reason": "Câu gốc dài và gộp ba ý, tách ra giúp người đọc biết mình có bị ảnh hưởng và cần làm gì."
+    },
+    {
+     "id": "C7",
+     "new_text": "Phí vận chuyển cho kiện hàng vừa quá 2 kg nay được tính đúng. Trước đây, kiện 2001 g bị tính phí như kiện 2000 g.",
+     "reason": "Nói kết quả người dùng nhận được trước, rồi mới nêu lỗi cũ bằng một câu ngắn riêng."
+    },
+    {
+     "id": "C4",
+     "new_text": "Báo cáo ngày chạy nhanh hơn. Khi chúng tôi đo thử trên máy nội bộ với 30000 đơn hàng, báo cáo mất khoảng 0.3s thay vì 1.1s.",
+     "reason": "Từ \"benchmark\" khó hiểu với người không biết code và câu gốc có quá nhiều vế."
+    }
+   ]
+  },
+  "rui_ro": {
+   "score": 2,
+   "suggestions": []
+  }
+ },
+ "quyet_dinh": [
+  {
+   "id": "C5",
+   "final_text": "API GET /v1/orders đã bị gỡ bỏ. Nếu hệ thống của bạn đang dùng API này, hãy chuyển sang GET /v2/orders. Trường ma nay có tên là code.",
+   "took_from": [
+    "de_doc"
+   ],
+   "reason": "Bản này tách rõ thay đổi, ai cần làm gì và trường đổi tên, vẫn đúng với thay đổi gốc và giữ đủ cách chuyển đổi."
+  },
+  {
+   "id": "C7",
+   "final_text": "Phí vận chuyển cho kiện hàng vừa quá 2 kg nay được tính đúng. Trước đây, kiện 2001 g bị tính phí như kiện 2000 g.",
+   "took_from": [
+    "de_doc"
+   ],
+   "reason": "Nêu kết quả trước rồi mới đến lỗi cũ nên dễ hiểu hơn, và ví dụ 2001 g vẫn đúng như thay đổi gốc."
+  },
+  {
+   "id": "C4",
+   "final_text": "Báo cáo ngày chạy nhanh hơn. Khi chúng tôi đo thử trên máy nội bộ với 30000 đơn hàng, báo cáo mất khoảng 0.3s thay vì 1.1s.",
+   "took_from": [
+    "de_doc"
+   ],
+   "reason": "Bỏ từ khó \"benchmark\" nhưng vẫn giữ đủ điều kiện của số liệu là 30000 đơn hàng và đo trên máy nội bộ."
+  }
+ ]
+}

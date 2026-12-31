@@ -1,0 +1,5 @@
+{"run_id":"36a68dbe3ff79c72","t_ms":0,"event":"step","step":"phan_loai"}
+{"run_id":"36a68dbe3ff79c72","t_ms":6448,"event":"llm","vai":"phan_loai","attempt":1,"ok":true,"ms":6445,"tokens_used":217}
+{"run_id":"36a68dbe3ff79c72","t_ms":6449,"event":"route","items":[{"id":"D1","type":"feature","breaking":false,"by":"rule"},{"id":"D2","type":"feature","breaking":true,"by":"rule"},{"id":"D3","type":"unclear","breaking":false,"by":"model"},{"id":"D4","type":"unclear","breaking":false,"by":"model"}]}
+{"run_id":"36a68dbe3ff79c72","t_ms":6449,"event":"gate","step":"cong_1_du_thong_tin","ok":false,"reasons":["D3 \"wip\" không rõ ảnh hưởng gì tới người dùng, cần tác giả mô tả thêm.","D4 \"Update stuff\" không rõ ảnh hưởng gì tới người dùng, cần tác giả mô tả thêm.","D2 phá vỡ tương thích nhưng chưa có cách chuyển đổi."]}
+{"run_id":"36a68dbe3ff79c72","t_ms":6449,"event":"finish","status":"stopped","step":"cong_1_du_thong_tin","reasons":["D3 \"wip\" không rõ ảnh hưởng gì tới người dùng, cần tác giả mô tả thêm.","D4 \"Update stuff\" không rõ ảnh hưởng gì tới người dùng, cần tác giả mô tả thêm.","D2 phá vỡ tương thích nhưng chưa có cách chuyển đổi."],"tokens":217}

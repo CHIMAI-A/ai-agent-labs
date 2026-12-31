@@ -1,0 +1,9 @@
+{ "version": "1.4.0", "changes": [
+  { "id": "C1", "title": "feat: add coupon field to checkout", "body": "Customers can enter one coupon per order." },
+  { "id": "C2", "title": "fix: order list no longer shows duplicates", "body": "" },
+  { "id": "C3", "title": "chore: bump eslint to 10", "body": "" },
+  { "id": "C4", "title": "Speed up daily report", "body": "Daily report for 30000 orders takes about 0.3s instead of 1.1s in our local benchmark." },
+  { "id": "C5", "title": "feat!: remove v1 orders API", "body": "BREAKING: GET /v1/orders is removed. Migration: use GET /v2/orders, the field ma is now code." },
+  { "id": "C6", "title": "Clean up cart module", "body": "Move helpers to one file. No behavior change." },
+  { "id": "C7", "title": "fix: shipping fee for parcels just over 2 kg", "body": "Parcels of 2001 g were charged as 2000 g." }
+] }
