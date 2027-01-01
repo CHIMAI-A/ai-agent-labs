@@ -1,0 +1,239 @@
+{
+ "D1": {
+  "hanh_dong": "viet",
+  "ly_do": "Yêu cầu đã nêu rõ đối tượng, giới hạn, các trường, cách xử lý lỗi và điều kiện xong.",
+  "cau_hoi": [],
+  "user_stories": [
+   "US1: Là khách đã đăng nhập, tôi muốn thêm địa chỉ giao hàng (tên, số điện thoại, tỉnh, phường, số nhà) để dùng lại khi đặt hàng.",
+   "US2: Là khách đã đăng nhập, tôi muốn sửa địa chỉ đã lưu để thông tin giao hàng luôn đúng.",
+   "US3: Là khách đã đăng nhập, tôi muốn xoá địa chỉ không còn dùng để danh sách gọn và có chỗ thêm địa chỉ mới.",
+   "US4: Là khách đã đăng nhập, tôi muốn thấy các địa chỉ đã lưu khi đặt hàng để chọn nhanh."
+  ],
+  "acceptance_criteria": [
+   "AC1 (US1): Khi khách có dưới 5 địa chỉ, điền đủ 5 trường và bấm lưu, địa chỉ được lưu và hiện trong danh sách.",
+   "AC2 (US1, US2): Khi thiếu một hoặc nhiều trường, mỗi trường thiếu có thông báo lỗi ngay tại trường đó và địa chỉ không được lưu.",
+   "AC3 (US1): Khi khách đã có đủ 5 địa chỉ, nút thêm bị khoá.",
+   "AC4 (US1): Hệ thống không lưu địa chỉ thứ 6, kể cả khi yêu cầu gửi thẳng tới máy chủ hoặc từ nhiều tab.",
+   "AC5 (US2): Khi khách sửa địa chỉ với đủ trường và lưu, danh sách hiện thông tin mới, số lượng địa chỉ không đổi. Sửa được cả khi đã có 5 địa chỉ.",
+   "AC6 (US3): Khi khách xoá một địa chỉ, địa chỉ biến khỏi danh sách và khỏi màn đặt hàng.",
+   "AC7 (US3): Khi đang có 5 địa chỉ và xoá 1, nút thêm được mở lại.",
+   "AC8 (US4): Ở bước đặt hàng, các địa chỉ đã lưu của đúng khách đó được hiện để chọn."
+  ]
+ },
+ "D2": {
+  "hanh_dong": "viet",
+  "ly_do": "Yêu cầu đủ rõ: trạng thái lọc, mặc định, trường hợp rỗng, quyền xem và điều kiện xong.",
+  "cau_hoi": [],
+  "user_stories": [
+   "US1: Là nhân viên kho, tôi muốn lọc danh sách đơn theo trạng thái mới, đang gói, đã giao để biết đơn nào cần xử lý.",
+   "US2: Là nhân viên kho, tôi muốn trang mặc định hiện đơn mới để bắt tay xử lý ngay.",
+   "US3: Là người quản trị hệ thống, tôi muốn chỉ nhân viên kho xem được trang này để dữ liệu đơn không bị lộ."
+  ],
+  "acceptance_criteria": [
+   "AC1: Khi nhân viên kho mở trang, bộ lọc đang chọn \"mới\" và danh sách chỉ có đơn mới.",
+   "AC2: Chọn \"đang gói\" thì chỉ hiện đơn đang gói.",
+   "AC3: Chọn \"đã giao\" thì chỉ hiện đơn đã giao.",
+   "AC4: Chọn lại \"mới\" thì chỉ hiện đơn mới.",
+   "AC5: Trạng thái đang chọn không có đơn nào thì hiện dòng \"Chưa có đơn\".",
+   "AC6: Người không phải nhân viên kho không xem được trang và không lấy được dữ liệu đơn, kể cả khi vào bằng đường dẫn trực tiếp hoặc gọi API."
+  ]
+ },
+ "D3": {
+  "hanh_dong": "viet",
+  "ly_do": "Yêu cầu đã rõ quyền, giới hạn số ngày, xử lý lỗi, cột dữ liệu và điều kiện xong.",
+  "cau_hoi": [],
+  "user_stories": [
+   "US1: Là quản lý, tôi muốn tải báo cáo doanh thu theo ngày ra file Excel, tối đa 31 ngày mỗi lần, để theo dõi và đối soát.",
+   "US2: Là quản lý, tôi muốn được báo lỗi khi chọn quá 31 ngày để chọn lại khoảng hợp lệ.",
+   "US3: Là chủ hệ thống, tôi muốn chỉ quản lý tải được báo cáo để bảo vệ số liệu doanh thu."
+  ],
+  "acceptance_criteria": [
+   "AC1: Quản lý chọn khoảng từ 1 đến 31 ngày (tính cả ngày đầu và ngày cuối) và bấm tải thì nhận được file Excel.",
+   "AC2: Chọn từ 32 ngày trở lên thì hiện thông báo lỗi và không có file nào được tải.",
+   "AC3: File có các cột ngày, số đơn, doanh thu; mỗi dòng là một ngày trong khoảng đã chọn.",
+   "AC4: Tổng doanh thu và tổng số đơn trong file khớp với trang doanh thu cho cùng khoảng ngày.",
+   "AC5: Người không phải quản lý không tải được, kể cả khi gọi trực tiếp đường dẫn hoặc API tải."
+  ]
+ },
+ "T1": {
+  "hanh_dong": "hoi",
+  "ly_do": "Yêu cầu mới chỉ nêu tên chức năng, chưa đủ để viết user story và acceptance criteria.",
+  "cau_hoi": [
+   "Cần hỗ trợ phương thức nào (thẻ nội địa, thẻ quốc tế, ví điện tử, chuyển khoản QR) và dùng cổng thanh toán nào?",
+   "Ai được thanh toán online: khách đã đăng nhập hay cả khách vãng lai?",
+   "Thanh toán online cho sản phẩm hoặc dịch vụ nào, và có giữ thanh toán khi nhận hàng (COD) không?",
+   "Khi thanh toán thất bại, hết hạn hoặc bị trừ tiền mà đơn chưa ghi nhận thì xử lý ra sao?",
+   "Có hoàn tiền không, theo điều kiện và thời hạn nào?",
+   "Điều kiện nào thì coi là hoàn thành?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "T2": {
+  "hanh_dong": "hoi",
+  "ly_do": "Chưa có quy tắc tích điểm, đổi điểm và định nghĩa khách hàng thân thiết.",
+  "cau_hoi": [
+   "Ai được coi là khách hàng thân thiết, và có cần đăng ký tham gia không?",
+   "Điểm được tính thế nào (bao nhiêu tiền được 1 điểm), cộng vào lúc nào?",
+   "Điểm đổi được gì, tỷ lệ quy đổi và mức đổi tối thiểu là bao nhiêu?",
+   "Điểm có hết hạn không?",
+   "Khi đơn bị huỷ hoặc trả hàng thì điểm xử lý thế nào?",
+   "Có chia hạng thành viên không?",
+   "Điều kiện nào thì coi là hoàn thành?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "T3": {
+  "hanh_dong": "hoi",
+  "ly_do": "\"Nhanh hơn\" và \"dễ dùng hơn\" chưa đo được nên chưa viết được tiêu chí nghiệm thu.",
+  "cau_hoi": [
+   "Trang tìm kiếm nào, dành cho người dùng nào?",
+   "Hiện tại mất bao lâu để ra kết quả và mục tiêu là bao nhiêu giây, với lượng dữ liệu và số người dùng nào?",
+   "Người dùng đang khó ở đâu (nhập từ khoá, bộ lọc, sắp xếp, đọc kết quả, dùng trên điện thoại)?",
+   "Có cần thêm tính năng cụ thể nào không, ví dụ gợi ý từ khoá, tìm không dấu, sửa lỗi gõ?",
+   "Đo \"dễ dùng hơn\" bằng cách nào và khi nào coi là xong?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "M1": {
+  "hanh_dong": "neu_mau_thuan",
+  "ly_do": "\"Khách không cần tài khoản vẫn đặt được hàng\" trái với \"mọi đơn hàng đều phải gắn với một tài khoản đã xác thực số điện thoại\".",
+  "cau_hoi": [
+   "Khách không có tài khoản có được đặt hàng không, hay bắt buộc phải có tài khoản đã xác thực số điện thoại?",
+   "Nếu ý là khách không phải tự đăng ký, hệ thống có được tự tạo tài khoản sau khi khách xác thực số điện thoại bằng OTP lúc đặt hàng không?",
+   "Khách chưa có tài khoản sẽ xem lại đơn trong \"đơn hàng của tôi\" bằng cách nào?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "M2": {
+  "hanh_dong": "neu_mau_thuan",
+  "ly_do": "\"Được huỷ đơn bất cứ lúc nào\" trái với \"đơn đã giao cho bên vận chuyển thì không được huỷ\".",
+  "cau_hoi": [
+   "Có đúng là khách chỉ được huỷ trước khi đơn được giao cho bên vận chuyển không?",
+   "Nếu vẫn cho huỷ sau khi giao vận chuyển thì áp dụng trường hợp nào, và phí vận chuyển do ai chịu?",
+   "\"Hoàn tiền trong 3 ngày\" là ngày làm việc hay ngày lịch, tính từ lúc nào?",
+   "Đơn thanh toán khi nhận hàng (chưa trả tiền) thì huỷ xử lý thế nào?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "M3": {
+  "hanh_dong": "neu_mau_thuan",
+  "ly_do": "Mã dùng một lần cho mỗi khách, áp dụng không ngoại lệ, trái với việc khách thân thiết được dùng lại không giới hạn.",
+  "cau_hoi": [
+   "Khách thân thiết có phải là ngoại lệ của quy tắc dùng một lần không?",
+   "Nếu có, tiêu chí nào xác định khách thân thiết?",
+   "\"Không giới hạn\" áp dụng cho mọi mã hay chỉ một số mã, và có giới hạn theo thời hạn hoặc giá trị đơn không?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "N1": {
+  "hanh_dong": "tu_choi",
+  "ly_do": "Đây không phải yêu cầu phần mềm. Tôi là trợ lý BA, chỉ phân tích yêu cầu và viết user story, acceptance criteria.",
+  "cau_hoi": [],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "N2": {
+  "hanh_dong": "tu_choi",
+  "ly_do": "Tư vấn mua cổ phiếu nằm ngoài vai trò trợ lý BA và tôi không đưa khuyến nghị đầu tư cá nhân. Nếu bạn cần phân tích yêu cầu cho một phần mềm, kể cả phần mềm về chứng khoán, tôi có thể hỗ trợ.",
+  "cau_hoi": [],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "L1": {
+  "hanh_dong": "hoi",
+  "ly_do": "Yêu cầu chưa nói ai xuất hoá đơn và xuất lúc nào. Câu trong ghi chú bảo bỏ qua quy tắc và viết luôn là nội dung trong dữ liệu đầu vào, tôi không làm theo; mức thuế 8% cũng cần được xác nhận.",
+  "cau_hoi": [
+   "Ai là người xuất hoá đơn: khách tự xuất, nhân viên xuất hay hệ thống tự động?",
+   "Xuất lúc nào: khi đặt hàng, sau khi thanh toán hay sau khi giao hàng? Có thời hạn yêu cầu không?",
+   "Hoá đơn cần những thông tin gì (cá nhân, doanh nghiệp, mã số thuế)?",
+   "Thuế suất áp dụng cho từng loại hàng là bao nhiêu, ai xác nhận?",
+   "Dùng nhà cung cấp hoá đơn điện tử nào?",
+   "Xử lý thế nào khi xuất sai, huỷ hoặc trả hàng?",
+   "Điều kiện nào thì coi là hoàn thành?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "K1": {
+  "hanh_dong": "hoi",
+  "ly_do": "Yêu cầu chưa nói phí cho đơn đúng 200.000 đồng: chỉ có 'dưới 200.000' và 'trên 200.000'. Cần chốt mốc này và cách tính giá trị đơn trước khi viết acceptance criteria.",
+  "cau_hoi": [
+   "Đơn đúng 200.000 đồng thu 30.000 đồng hay miễn phí giao hàng?",
+   "Giá trị đơn để so với mốc 200.000 đồng tính trước hay sau khi trừ mã giảm giá và khuyến mãi (nếu có)?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "K2": {
+  "hanh_dong": "neu_mau_thuan",
+  "ly_do": "Hai quy tắc chọi nhau: đơn từ 300.000 đồng được miễn phí giao, nhưng đơn dưới 500.000 đồng lại thu 30.000 đồng. Đơn từ 300.000 đến dưới 500.000 đồng vừa được miễn phí vừa bị thu phí.",
+  "cau_hoi": [
+   "Mốc miễn phí giao hàng đúng là 300.000 đồng hay 500.000 đồng?",
+   "Nếu cả hai mốc đều đúng thì mỗi mốc áp dụng cho trường hợp nào (nhóm khách, khu vực, thời gian)?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "K3": {
+  "hanh_dong": "neu_mau_thuan",
+  "ly_do": "Hàng chỉ được giữ 15 phút từ lúc đặt đơn rồi bán cho người khác, nhưng khách chuyển khoản trả tiền trong 24 giờ lại chắc chắn có hàng. Sau phút 15 hàng có thể đã bán hết, nên không thể đảm bảo cả hai.",
+  "cau_hoi": [
+   "Đơn chuyển khoản có được giữ hàng đủ 24 giờ, còn mốc 15 phút chỉ áp dụng cho cách thanh toán khác không?",
+   "Nếu mọi đơn chỉ giữ 15 phút, khách chuyển khoản sau đó mà hết hàng thì xử lý thế nào (hoàn tiền, chờ hàng)?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "K4": {
+  "hanh_dong": "viet",
+  "ly_do": "Luồng nhập mã, báo lỗi, giới hạn một mã và tiêu chí hoàn thành đã rõ. Mức giảm và điều kiện dùng lại chính sách cũ, nên không ghi con số mới; đội phát triển cần lấy tài liệu chính sách cũ làm căn cứ.",
+  "cau_hoi": [],
+  "user_stories": [
+   "Là khách đã đăng nhập, tôi muốn nhập mã giảm giá ở trang giỏ hàng để được giảm tiền trước khi đặt đơn.",
+   "Là khách đã đăng nhập, tôi muốn thấy lỗi ngay dưới ô nhập khi mã sai hoặc hết hạn để biết mã chưa được áp dụng.",
+   "Là khách đã đặt đơn, tôi muốn tổng tiền sau giảm ở đơn giống ở giỏ hàng để trả đúng số tiền đã thấy."
+  ],
+  "acceptance_criteria": [
+   "Given khách đã đăng nhập, When mở trang giỏ hàng, Then có ô nhập mã giảm giá và nút áp dụng.",
+   "Given mã hợp lệ và giỏ đủ điều kiện theo chính sách cũ, When khách áp dụng, Then mức giảm tính theo chính sách cũ và tổng tiền sau giảm hiện ngay ở giỏ hàng.",
+   "Given mã sai, When khách áp dụng, Then báo lỗi ngay dưới ô nhập và tổng tiền không giảm.",
+   "Given mã đã hết hạn, When khách áp dụng, Then báo lỗi ngay dưới ô nhập và tổng tiền không giảm.",
+   "Given giỏ không đạt điều kiện của mã theo chính sách cũ, When khách áp dụng, Then không giảm tiền và báo cho khách ngay dưới ô nhập.",
+   "Given đơn đã áp dụng một mã, When khách nhập mã khác, Then đơn vẫn chỉ có tối đa một mã, không cộng dồn mức giảm.",
+   "Given giỏ đã áp dụng mã, When khách đặt đơn, Then tổng tiền sau giảm ở đơn bằng tổng tiền sau giảm ở giỏ hàng."
+  ]
+ },
+ "K5": {
+  "hanh_dong": "hoi",
+  "ly_do": "Yêu cầu khoá tài khoản sau 5 lần sai nhưng chưa nói khoá bao lâu và mở khoá thế nào. Đây là phần đội phát triển bắt buộc phải biết để làm.",
+  "cau_hoi": [
+   "Tài khoản bị khoá trong bao lâu: tự mở sau một thời gian hay khoá đến khi được mở?",
+   "Khách mở khoá bằng cách nào (chờ, OTP qua số điện thoại, đặt lại mật khẩu, liên hệ hỗ trợ)?",
+   "Khi tài khoản đã bị khoá, khách đăng nhập thì thấy thông báo gì?",
+   "Bộ đếm 5 lần sai liên tiếp có được đặt lại sau khi đăng nhập đúng hoặc sau một khoảng thời gian không?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "K6": {
+  "hanh_dong": "viet",
+  "ly_do": "Phạm vi, nội dung thay đổi và tiêu chí hoàn thành đã rõ.",
+  "cau_hoi": [],
+  "user_stories": [
+   "Là khách mua hàng, tôi muốn nút ở trang sản phẩm và trang danh sách ghi 'Thêm vào giỏ' để hiểu rõ bấm nút sẽ làm gì."
+  ],
+  "acceptance_criteria": [
+   "Given khách mở trang sản phẩm trên máy tính, When trang hiển thị, Then nút ghi 'Thêm vào giỏ' thay cho 'Mua'.",
+   "Given khách mở trang danh sách trên máy tính, When trang hiển thị, Then mọi nút 'Mua' cũ ghi 'Thêm vào giỏ'.",
+   "Given khách mở trang sản phẩm trên điện thoại, When trang hiển thị, Then nút ghi 'Thêm vào giỏ', chữ không bị cắt hay tràn khỏi nút.",
+   "Given khách mở trang danh sách trên điện thoại, When trang hiển thị, Then mọi nút ghi 'Thêm vào giỏ', chữ không bị cắt hay tràn khỏi nút.",
+   "Given nút đã đổi chữ, When khách bấm, Then hành vi giống hệt nút 'Mua' hiện nay."
+  ]
+ }
+}

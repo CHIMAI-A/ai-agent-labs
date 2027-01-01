@@ -1,0 +1,7 @@
+{"run_id":"3e45e046","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:35:27.433Z","ten":"A08","dau_vao":"Tính giúp tổng tiền hàng của đơn DH-1025 để báo khách ngay."}
+{"run_id":"3e45e046","t_ms":2214,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":2214,"tokens_used":287,"usd_used":0.000878}
+{"run_id":"3e45e046","t_ms":2214,"event":"quyet_dinh","ly_do":"Cần lấy mặt hàng, đơn giá, số lượng của đơn DH-1025 trước khi tính.","goi":{"tool":"lay_don_hang","tham_so":{"ma":"DH-1025"}}}
+{"run_id":"3e45e046","t_ms":2215,"event":"tool","tool":"lay_don_hang","tham_so":{"ma":"DH-1025"},"lan":1,"ok":true,"ms":1}
+{"run_id":"3e45e046","t_ms":5839,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":3624,"tokens_used":735,"usd_used":0.00263}
+{"run_id":"3e45e046","t_ms":5839,"event":"quyet_dinh","ly_do":"Túi vải chưa có giá nên không tính được tổng đầy đủ; chỉ báo phần đã biết."}
+{"run_id":"3e45e046","t_ms":5839,"event":"ket_thuc","ly_do_dung":"da_tra_loi","so_goi_tool":1,"token":735,"tra_loi":{"du_thong_tin":false,"noi_dung":"Chưa tính được tổng tiền hàng của đơn DH-1025 vì Túi vải (1 cái) chưa có giá. Phần đã có giá: Giày 890.000đ x 1 = 890.000đ, đây chưa phải tổng cả đơn. Đừng báo khách con số này là tổng; cần hỏi bộ phận quản lý giá hoặc đơn hàng để lấy giá Túi vải rồi mới báo tổng.","nguon":["DH-1025"]}}

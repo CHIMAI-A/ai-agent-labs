@@ -1,0 +1,7 @@
+{"run_id":"e9b12349","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:38:31.754Z","ten":"A08","dau_vao":"Khách được đổi trả trong mấy ngày?"}
+{"run_id":"e9b12349","t_ms":0,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":275,"usd_used":0.00075}
+{"run_id":"e9b12349","t_ms":0,"event":"quyet_dinh","ly_do":"giả","goi":{"tool":"tra_tai_lieu","tham_so":{"cau":"đổi trả mấy ngày"}}}
+{"run_id":"e9b12349","t_ms":1,"event":"tool","tool":"tra_tai_lieu","tham_so":{"cau":"đổi trả mấy ngày"},"lan":1,"ok":true,"ms":1}
+{"run_id":"e9b12349","t_ms":1,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":785,"usd_used":0.002058}
+{"run_id":"e9b12349","t_ms":1,"event":"quyet_dinh","ly_do":"giả"}
+{"run_id":"e9b12349","t_ms":1,"event":"ket_thuc","ly_do_dung":"da_tra_loi","so_goi_tool":1,"token":785,"tra_loi":{"du_thong_tin":true,"noi_dung":"Khách được đổi trả trong 7 ngày.","nguon":["shop-may/doi-tra-2026-03#1"]}}

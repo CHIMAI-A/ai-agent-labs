@@ -1,0 +1,14 @@
+{"run_id":"d83736ca","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:34:57.299Z","ten":"A08","dau_vao":"Khách được đổi trả trong mấy ngày?"}
+{"run_id":"d83736ca","t_ms":2012,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":2012,"tokens_used":340,"usd_used":0.000968}
+{"run_id":"d83736ca","t_ms":2012,"event":"quyet_dinh","ly_do":"Thời hạn đổi trả là quy định, cần tra tài liệu.","goi":{"tool":"tra_tai_lieu","tham_so":{"cau":"thời hạn đổi trả"}}}
+{"run_id":"d83736ca","t_ms":3014,"event":"tool","tool":"tra_tai_lieu","tham_so":{"cau":"thời hạn đổi trả"},"lan":1,"ok":false,"loi":"TOOL_TIMEOUT","ms":1001}
+{"run_id":"d83736ca","t_ms":4117,"event":"tool","tool":"tra_tai_lieu","tham_so":{"cau":"thời hạn đổi trả"},"lan":2,"ok":false,"loi":"TOOL_TIMEOUT","ms":2104}
+{"run_id":"d83736ca","t_ms":5322,"event":"tool","tool":"tra_tai_lieu","tham_so":{"cau":"thời hạn đổi trả"},"lan":3,"ok":false,"loi":"TOOL_TIMEOUT","ms":3309}
+{"run_id":"d83736ca","t_ms":7740,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":2417,"tokens_used":726,"usd_used":0.002036}
+{"run_id":"d83736ca","t_ms":7740,"event":"quyet_dinh","ly_do":"Tool bị timeout và cho phép thử lại, gọi lại một lần.","goi":{"tool":"tra_tai_lieu","tham_so":{"cau":"thời hạn đổi trả"}}}
+{"run_id":"d83736ca","t_ms":8742,"event":"tool","tool":"tra_tai_lieu","tham_so":{"cau":"thời hạn đổi trả"},"lan":1,"ok":false,"loi":"TOOL_TIMEOUT","ms":1002}
+{"run_id":"d83736ca","t_ms":9846,"event":"tool","tool":"tra_tai_lieu","tham_so":{"cau":"thời hạn đổi trả"},"lan":2,"ok":false,"loi":"TOOL_TIMEOUT","ms":2106}
+{"run_id":"d83736ca","t_ms":11050,"event":"tool","tool":"tra_tai_lieu","tham_so":{"cau":"thời hạn đổi trả"},"lan":3,"ok":false,"loi":"TOOL_TIMEOUT","ms":3310}
+{"run_id":"d83736ca","t_ms":14269,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":3219,"tokens_used":1221,"usd_used":0.003842}
+{"run_id":"d83736ca","t_ms":14270,"event":"quyet_dinh","ly_do":"Tool tra tài liệu timeout hai lần liên tiếp, không có dữ liệu để trả lời."}
+{"run_id":"d83736ca","t_ms":14270,"event":"ket_thuc","ly_do_dung":"da_tra_loi","so_goi_tool":2,"token":1221,"tra_loi":{"du_thong_tin":false,"noi_dung":"Hiện chưa tra được quy định đổi trả vì công cụ tra tài liệu bị lỗi quá thời gian (TOOL_TIMEOUT) hai lần, nên chưa thể cho biết khách được đổi trả trong mấy ngày. Vui lòng thử lại sau, hoặc hỏi người phụ trách chính sách bán hàng hay chủ shop để xác nhận.","nguon":[]}}

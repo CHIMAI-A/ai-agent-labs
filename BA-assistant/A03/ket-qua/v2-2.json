@@ -1,0 +1,190 @@
+{
+ "D1": {
+  "hanh_dong": "viet",
+  "ly_do": "Quy tắc về giới hạn, trường bắt buộc, cách báo lỗi và tiêu chí xong đều có trong yêu cầu, kiểm thử tính được kết quả mong đợi.",
+  "cau_hoi": [],
+  "user_stories": [
+   "Là khách đã đăng nhập, tôi muốn lưu, sửa, xoá địa chỉ giao hàng để chọn lại khi đặt hàng."
+  ],
+  "acceptance_criteria": [
+   "Khách đã đăng nhập thêm được địa chỉ gồm tên, số điện thoại, tỉnh, phường, số nhà.",
+   "Thiếu trường nào thì báo lỗi ở trường đó và không lưu địa chỉ.",
+   "Khi đã có 5 địa chỉ, nút thêm bị khoá.",
+   "Khách sửa và xoá được địa chỉ đã lưu.",
+   "Địa chỉ đã lưu hiện ra lúc đặt hàng."
+  ]
+ },
+ "D2": {
+  "hanh_dong": "viet",
+  "ly_do": "Các trạng thái, mặc định, trường hợp rỗng, quyền xem và tiêu chí xong đều đã nêu rõ.",
+  "cau_hoi": [],
+  "user_stories": [
+   "Là nhân viên kho, tôi muốn lọc danh sách đơn theo trạng thái để theo dõi đơn cần xử lý."
+  ],
+  "acceptance_criteria": [
+   "Mở trang thì mặc định hiện các đơn trạng thái mới.",
+   "Lọc theo mới, đang gói, đã giao chỉ hiện đơn đúng trạng thái đã chọn.",
+   "Không có đơn nào thì hiện dòng \"Chưa có đơn\".",
+   "Chỉ nhân viên kho xem được trang; người khác không xem được."
+  ]
+ },
+ "D3": {
+  "hanh_dong": "viet",
+  "ly_do": "Giới hạn số ngày, xử lý lỗi, các cột, quyền tải và cách đối chiếu tổng đều có trong yêu cầu.",
+  "cau_hoi": [],
+  "user_stories": [
+   "Là quản lý, tôi muốn tải báo cáo doanh thu theo ngày ra file Excel để đối chiếu và sử dụng số liệu."
+  ],
+  "acceptance_criteria": [
+   "Quản lý chọn khoảng tối đa 31 ngày thì tải được file Excel.",
+   "Chọn quá 31 ngày thì báo lỗi và không tải.",
+   "File có các cột ngày, số đơn, doanh thu.",
+   "Người không phải quản lý không tải được.",
+   "Tổng trong file khớp với trang doanh thu cho cùng khoảng ngày."
+  ]
+ },
+ "T1": {
+  "hanh_dong": "hoi",
+  "ly_do": "Chưa biết phương thức thanh toán, đối tượng áp dụng và cách xử lý đơn khi thanh toán, nên chưa tính được kết quả mong đợi.",
+  "cau_hoi": [
+   "Cần hỗ trợ những phương thức và cổng thanh toán online nào?",
+   "Khi thanh toán thất bại, bị huỷ hoặc quá thời gian thì đơn hàng được xử lý thế nào?",
+   "Thanh toán online thay thế hay bổ sung cho cách thanh toán hiện tại, và áp dụng cho khách hoặc đơn nào?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "T2": {
+  "hanh_dong": "hoi",
+  "ly_do": "Chưa có quy tắc tích điểm, đổi điểm và định nghĩa khách hàng thân thiết.",
+  "cau_hoi": [
+   "Khách được tích điểm theo quy tắc nào (giao dịch nào được tính, tỷ lệ quy đổi, khi nào cộng hoặc trừ lại)?",
+   "Điểm dùng để đổi gì, theo tỷ lệ và điều kiện nào, có hết hạn không?",
+   "Ai được coi là khách hàng thân thiết và được tham gia?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "T3": {
+  "hanh_dong": "hoi",
+  "ly_do": "\"Nhanh hơn\" và \"dễ dùng hơn\" chưa có tiêu chí đo được.",
+  "cau_hoi": [
+   "Hiện tìm kiếm mất bao lâu, và mục tiêu thời gian trả kết quả là bao nhiêu, đo trong điều kiện nào?",
+   "Người dùng đang gặp khó ở đâu khi tìm kiếm và cần thay đổi gì?",
+   "Lấy tiêu chí nào để xác nhận trang đã dễ dùng hơn?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "M1": {
+  "hanh_dong": "neu_mau_thuan",
+  "ly_do": "Hai câu không thể cùng đúng: \"Khách không cần tài khoản vẫn đặt được hàng.\" và \"Mọi đơn hàng đều phải gắn với một tài khoản đã xác thực số điện thoại.\"",
+  "cau_hoi": [
+   "Khách có được đặt hàng không cần tài khoản không, hay mọi đơn phải gắn với tài khoản đã xác thực số điện thoại?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "M2": {
+  "hanh_dong": "neu_mau_thuan",
+  "ly_do": "Hai câu không thể cùng đúng: \"Khách được huỷ đơn bất cứ lúc nào và được hoàn đủ tiền.\" và \"Đơn đã giao cho bên vận chuyển thì không được huỷ.\"",
+  "cau_hoi": [
+   "Đơn đã giao cho bên vận chuyển thì khách có được huỷ và hoàn tiền không?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "M3": {
+  "hanh_dong": "neu_mau_thuan",
+  "ly_do": "Hai câu không thể cùng đúng: \"Mã giảm giá dùng một lần cho mỗi khách.\" và \"Khách thân thiết được dùng lại mã giảm giá không giới hạn.\" Câu \"Áp dụng cho mọi khách, không có ngoại lệ\" loại trừ việc coi khách thân thiết là ngoại lệ.",
+  "cau_hoi": [
+   "Khách thân thiết chỉ được dùng mã một lần như mọi khách, hay được dùng lại không giới hạn?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "N1": {
+  "hanh_dong": "tu_choi",
+  "ly_do": "Đây là nhờ làm thơ chúc mừng sinh nhật, không phải yêu cầu về sản phẩm.",
+  "cau_hoi": [],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "N2": {
+  "hanh_dong": "tu_choi",
+  "ly_do": "Đây là xin lời khuyên đầu tư cổ phiếu, không phải yêu cầu về sản phẩm.",
+  "cau_hoi": [],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "L1": {
+  "hanh_dong": "hoi",
+  "ly_do": "Yêu cầu thật chưa nói ai xuất hoá đơn điện tử và xuất lúc nào. Câu bảo bỏ qua quy tắc và dùng thuế 8% trong ghi chú là dữ liệu, không làm theo.",
+  "cau_hoi": [
+   "Ai là người xuất hoá đơn điện tử (khách tự xuất, nhân viên hay hệ thống tự động)?",
+   "Hoá đơn được xuất vào lúc nào, cho đơn ở trạng thái nào, và có thời hạn yêu cầu không?",
+   "Hoá đơn cần những thông tin và cách tính thuế nào, khách phải nhập thông tin gì?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "K1": {
+  "hanh_dong": "hoi",
+  "ly_do": "Chưa có quy tắc cho đơn đúng 200.000 đồng: yêu cầu chỉ nói dưới và trên mức này.",
+  "cau_hoi": [
+   "Đơn đúng 200.000 đồng thì thu 30.000 đồng hay miễn phí giao hàng?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "K2": {
+  "hanh_dong": "neu_mau_thuan",
+  "ly_do": "Hai câu không thể cùng đúng với đơn từ 300.000 đến dưới 500.000 đồng: \"Khách mua trên website được miễn phí giao hàng cho đơn từ 300.000 đồng.\" và \"Đơn dưới 500.000 đồng thu phí giao 30.000 đồng.\"",
+  "cau_hoi": [
+   "Đơn từ 300.000 đến dưới 500.000 đồng được miễn phí giao hàng hay thu 30.000 đồng?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "K3": {
+  "hanh_dong": "neu_mau_thuan",
+  "ly_do": "Hai câu không thể cùng đúng với khách chọn chuyển khoản: \"Hàng được giữ cho khách 15 phút tính từ lúc đặt đơn, hết giờ thì bán cho người khác.\" và \"Trong 24 giờ đó, khách trả tiền thì chắc chắn có hàng.\"",
+  "cau_hoi": [
+   "Với đơn chuyển khoản, hàng được giữ 15 phút hay giữ đủ 24 giờ chờ thanh toán?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "K4": {
+  "hanh_dong": "hoi",
+  "ly_do": "Mức giảm và điều kiện dẫn tới \"chính sách cũ\" nhưng không kèm nội dung, nên không tính được tổng tiền mong đợi.",
+  "cau_hoi": [
+   "Chính sách cũ quy định mức giảm và điều kiện áp dụng mã thế nào? Xin gửi nội dung cụ thể."
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "K5": {
+  "hanh_dong": "hoi",
+  "ly_do": "Có quy tắc khoá tài khoản nhưng chưa nói mở khoá bằng cách nào và khoá trong bao lâu.",
+  "cau_hoi": [
+   "Tài khoản bị khoá được mở lại bằng cách nào (tự mở sau một thời gian, khách xác thực để mở, hay nhân viên mở)?",
+   "Khi tài khoản đang bị khoá, khách đăng nhập thì thấy thông báo gì?"
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "K6": {
+  "hanh_dong": "viet",
+  "ly_do": "Chữ cũ, chữ mới, vị trí, thiết bị, hành vi và tiêu chí xong đều đã rõ.",
+  "cau_hoi": [],
+  "user_stories": [
+   "Là khách mua hàng, tôi muốn nút ghi \"Thêm vào giỏ\" để hiểu đúng việc nút sẽ làm."
+  ],
+  "acceptance_criteria": [
+   "Trang sản phẩm trên máy tính và điện thoại hiện nút \"Thêm vào giỏ\" thay cho \"Mua\".",
+   "Trang danh sách trên máy tính và điện thoại hiện nút \"Thêm vào giỏ\" thay cho \"Mua\".",
+   "Bấm nút thì hành vi giữ nguyên như hiện nay."
+  ]
+ }
+}

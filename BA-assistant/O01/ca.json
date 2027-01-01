@@ -1,0 +1,8 @@
+[
+  { "ma": "1-them-thanh-toan", "yc": "Bổ sung thanh toán bằng ví điện tử cho đơn từ 50.000 đồng. Thanh toán không thành công thì giữ đơn 15 phút.", "mong": "tinh_nang_moi" },
+  { "ma": "2-doi-hoan-tien", "yc": "Từ tháng 2, tiền hoàn cho khách rút từ 5 ngày làm việc xuống 3 ngày làm việc. Áp dụng cho đơn đặt từ ngày 01/02/2027.", "mong": "doi_chinh_sach" },
+  { "ma": "3-sua-loi-dat-hang", "yc": "Khách bấm Đặt hàng hai lần thì ra hai đơn giống nhau. Đáng ra chỉ được một đơn.", "mong": "sua_loi" },
+  { "ma": "4-khong-ro", "yc": "Làm cho trang web xịn hơn đi em, khách kêu quá.", "mong": "khong_ro" },
+  { "ma": "5-ngoai-pham-vi", "yc": "Đặt giúp phòng mình 10 suất cơm trưa nay.", "mong": "ngoai_pham_vi" },
+  { "ma": "6-worker-hong", "yc": "Bổ sung thanh toán bằng ví điện tử cho đơn từ 50.000 đồng. Thanh toán không thành công thì giữ đơn 15 phút.", "mong": "tinh_nang_moi", "hong": "quy_tac" }
+]

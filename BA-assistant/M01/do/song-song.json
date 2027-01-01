@@ -1,0 +1,26 @@
+{
+ "ca_luot_ms": 11873,
+ "token": 3608,
+ "agent": {
+  "nghiep_vu": {
+   "trang_thai": "Completed",
+   "lan_chay": 1,
+   "ms": 8047
+  },
+  "user_story": {
+   "trang_thai": "Completed",
+   "lan_chay": 1,
+   "ms": 8047
+  },
+  "test_case": {
+   "trang_thai": "Completed",
+   "lan_chay": 1,
+   "ms": 10059
+  },
+  "rui_ro": {
+   "trang_thai": "Completed",
+   "lan_chay": 1,
+   "ms": 11870
+  }
+ }
+}

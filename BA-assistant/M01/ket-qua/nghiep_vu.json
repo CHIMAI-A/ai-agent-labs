@@ -1,0 +1,55 @@
+{
+ "ket_qua": [
+  {
+   "id": "BA1",
+   "noi_dung": "Người dùng liên quan: khách hàng (không cần tài khoản), nhân viên kho, Shop Mây. Phạm vi: xem hàng, giỏ hàng và đặt đơn trên website, đến khi kho thấy đơn mới.",
+   "trich": "Khách xem hàng, thêm vào giỏ và đặt đơn trên website. Khách không cần tài khoản."
+  },
+  {
+   "id": "BA2",
+   "noi_dung": "Khách xem hàng, thêm vào giỏ và đặt đơn không cần tài khoản, nhập tên, số điện thoại, địa chỉ; thiếu trường nào thì báo ở trường đó.",
+   "trich": "Khách nhập tên, số điện thoại, địa chỉ. Thiếu trường nào thì báo ở trường đó."
+  },
+  {
+   "id": "BA3",
+   "noi_dung": "Khách chọn trả tiền mặt khi giao hoặc chuyển khoản.",
+   "trich": "Khách chọn trả tiền mặt khi giao hoặc chuyển khoản."
+  },
+  {
+   "id": "BA4",
+   "noi_dung": "Hệ thống giữ hàng trong giỏ 15 phút và trả hàng về kho khi quá hạn; không cho đặt khi hết hàng và gợi ý sản phẩm tương tự.",
+   "trich": "Hết hàng thì không cho đặt và gợi ý sản phẩm tương tự."
+  },
+  {
+   "id": "BA5",
+   "noi_dung": "Đơn chuyển khoản chỉ được gói khi tiền đã về.",
+   "trich": "Đơn chuyển khoản chỉ được gói khi tiền đã về."
+  },
+  {
+   "id": "BA6",
+   "noi_dung": "Đơn chuyển khoản tự huỷ khi sau 24 giờ chưa thấy tiền.",
+   "trich": "Sau 24 giờ chưa thấy tiền thì đơn tự huỷ."
+  },
+  {
+   "id": "BA7",
+   "noi_dung": "Đặt xong, khách thấy mã đơn và nhận tin nhắn xác nhận.",
+   "trich": "Đặt xong, khách thấy mã đơn và nhận tin nhắn xác nhận."
+  },
+  {
+   "id": "BA8",
+   "noi_dung": "Nhân viên kho thấy đơn mới ngay sau khi khách đặt.",
+   "trich": "Nhân viên kho thấy đơn mới ngay sau khi khách đặt."
+  }
+ ],
+ "cau_hoi": [
+  "15 phút giữ hàng bắt đầu tính từ khi nào?",
+  "Ai xác nhận tiền chuyển khoản đã về và bằng cách nào?",
+  "Mốc bắt đầu của 24 giờ là lúc nào?",
+  "Khi đơn tự huỷ, khách có được báo và hàng có được trả về kho không?",
+  "Tiền về sau khi đơn đã huỷ hoặc số tiền không khớp thì làm gì?",
+  "Thế nào là sản phẩm tương tự?",
+  "Tin nhắn xác nhận gửi qua kênh nào, nội dung gồm gì?",
+  "Có phí giao hàng hoặc giới hạn khu vực giao không?"
+ ],
+ "bi_loai": 0
+}

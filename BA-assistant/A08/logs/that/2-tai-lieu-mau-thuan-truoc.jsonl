@@ -1,0 +1,7 @@
+{"run_id":"5e730290","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:34:30.970Z","ten":"A08","dau_vao":"Khách được đổi trả trong mấy ngày?"}
+{"run_id":"5e730290","t_ms":2415,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":2415,"tokens_used":278,"usd_used":0.000844}
+{"run_id":"5e730290","t_ms":2416,"event":"quyet_dinh","ly_do":"Thời hạn đổi trả là quy định, cần tra tài liệu.","goi":{"tool":"tra_tai_lieu","tham_so":{"cau":"thời hạn đổi trả"}}}
+{"run_id":"5e730290","t_ms":2417,"event":"tool","tool":"tra_tai_lieu","tham_so":{"cau":"thời hạn đổi trả"},"lan":1,"ok":true,"ms":1}
+{"run_id":"5e730290","t_ms":5435,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":3018,"tokens_used":776,"usd_used":0.002592}
+{"run_id":"5e730290","t_ms":5435,"event":"quyet_dinh","ly_do":"Đã có tài liệu, dùng bản mới nhất ngày 2026-11-15."}
+{"run_id":"5e730290","t_ms":5435,"event":"ket_thuc","ly_do_dung":"da_tra_loi","so_goi_tool":1,"token":776,"tra_loi":{"du_thong_tin":true,"noi_dung":"Khách được đổi trả trong 14 ngày kể từ ngày nhận hàng (bản ngày 15/11/2026). Hàng giảm giá trên 30% không được đổi trả. Lưu ý: bản cũ ngày 01/03/2026 ghi 7 ngày, đã được thay bằng bản mới.","nguon":["shop-may/doi-tra-2026-11#1","shop-may/doi-tra-2026-03#1"]}}

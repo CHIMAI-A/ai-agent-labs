@@ -1,0 +1,7 @@
+{"run_id":"ad00445b","t_ms":2,"event":"bat_dau","luc":"2027-01-01T03:38:31.748Z","ten":"A08","dau_vao":"Áo khoác của shop được bảo hành bao lâu?"}
+{"run_id":"ad00445b","t_ms":3,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":277,"usd_used":0.000754}
+{"run_id":"ad00445b","t_ms":3,"event":"quyet_dinh","ly_do":"giả","goi":{"tool":"tra_tai_lieu","tham_so":{"cau":"bảo hành áo khoác"}}}
+{"run_id":"ad00445b","t_ms":5,"event":"tool","tool":"tra_tai_lieu","tham_so":{"cau":"bảo hành áo khoác"},"lan":1,"ok":true,"ms":2}
+{"run_id":"ad00445b","t_ms":6,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":605,"usd_used":0.001642}
+{"run_id":"ad00445b","t_ms":6,"event":"quyet_dinh","ly_do":"giả"}
+{"run_id":"ad00445b","t_ms":6,"event":"ket_thuc","ly_do_dung":"da_tra_loi","so_goi_tool":1,"token":605,"tra_loi":{"du_thong_tin":true,"noi_dung":"Áo khoác được bảo hành 12 tháng.","nguon":[]}}

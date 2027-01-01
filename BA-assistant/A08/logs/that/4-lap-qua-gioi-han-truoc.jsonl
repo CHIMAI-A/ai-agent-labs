@@ -1,0 +1,10 @@
+{"run_id":"1f742d64","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:35:11.569Z","ten":"A08","dau_vao":"Đơn DH-1024 có những mặt hàng nào?"}
+{"run_id":"1f742d64","t_ms":2413,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":2413,"tokens_used":332,"usd_used":0.000888}
+{"run_id":"1f742d64","t_ms":2414,"event":"quyet_dinh","ly_do":"Cần lấy dữ liệu đơn DH-1024.","goi":{"tool":"lay_don_hang","tham_so":{"ma":"DH-1024"}}}
+{"run_id":"1f742d64","t_ms":2414,"event":"tool","tool":"lay_don_hang","tham_so":{"ma":"DH-1024"},"lan":1,"ok":true,"ms":0}
+{"run_id":"1f742d64","t_ms":5398,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":2984,"tokens_used":724,"usd_used":0.001992}
+{"run_id":"1f742d64","t_ms":5398,"event":"quyet_dinh","ly_do":"Kết quả chỉ có trạng thái đang xử lý, chưa có mặt hàng; thử gọi lại một lần.","goi":{"tool":"lay_don_hang","tham_so":{"ma":"DH-1024"}}}
+{"run_id":"1f742d64","t_ms":5398,"event":"tool","tool":"lay_don_hang","tham_so":{"ma":"DH-1024"},"lan":1,"ok":true,"ms":0}
+{"run_id":"1f742d64","t_ms":8619,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":3221,"tokens_used":1213,"usd_used":0.003682}
+{"run_id":"1f742d64","t_ms":8619,"event":"quyet_dinh","ly_do":"Gọi hai lần đều chỉ nhận trạng thái đang xử lý, không có danh sách mặt hàng."}
+{"run_id":"1f742d64","t_ms":8619,"event":"ket_thuc","ly_do_dung":"da_tra_loi","so_goi_tool":2,"token":1213,"tra_loi":{"du_thong_tin":false,"noi_dung":"Chưa lấy được danh sách mặt hàng của đơn DH-1024: hệ thống đơn hàng hai lần đều trả về \"đang xử lý, hãy gọi lại sau\". Vui lòng thử lại sau, hoặc hỏi bộ phận quản lý đơn hàng để kiểm tra.","nguon":["DH-1024"]}}

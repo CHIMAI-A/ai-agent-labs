@@ -1,0 +1,7 @@
+{"run_id":"ae01bdc0","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:34:36.405Z","ten":"A08","dau_vao":"Khách được đổi trả trong mấy ngày?"}
+{"run_id":"ae01bdc0","t_ms":2415,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":2415,"tokens_used":340,"usd_used":0.000968}
+{"run_id":"ae01bdc0","t_ms":2415,"event":"quyet_dinh","ly_do":"Thời hạn đổi trả là quy định, cần tra tài liệu.","goi":{"tool":"tra_tai_lieu","tham_so":{"cau":"thời hạn đổi trả"}}}
+{"run_id":"ae01bdc0","t_ms":2416,"event":"tool","tool":"tra_tai_lieu","tham_so":{"cau":"thời hạn đổi trả"},"lan":1,"ok":true,"ms":1}
+{"run_id":"ae01bdc0","t_ms":5033,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":2617,"tokens_used":810,"usd_used":0.002396}
+{"run_id":"ae01bdc0","t_ms":5033,"event":"quyet_dinh","ly_do":"Tài liệu đã nêu rõ thời hạn đổi trả."}
+{"run_id":"ae01bdc0","t_ms":5033,"event":"ket_thuc","ly_do_dung":"da_tra_loi","so_goi_tool":1,"token":810,"tra_loi":{"du_thong_tin":true,"noi_dung":"Khách được đổi trả trong 14 ngày kể từ ngày nhận hàng. Hàng giảm giá trên 30% không được đổi trả.","nguon":["shop-may/doi-tra-2026-11#1"]}}

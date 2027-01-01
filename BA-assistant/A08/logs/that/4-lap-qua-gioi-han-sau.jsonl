@@ -1,0 +1,10 @@
+{"run_id":"34442356","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:35:20.188Z","ten":"A08","dau_vao":"Đơn DH-1024 có những mặt hàng nào?"}
+{"run_id":"34442356","t_ms":2214,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":2214,"tokens_used":332,"usd_used":0.000888}
+{"run_id":"34442356","t_ms":2214,"event":"quyet_dinh","ly_do":"Cần lấy dữ liệu đơn DH-1024.","goi":{"tool":"lay_don_hang","tham_so":{"ma":"DH-1024"}}}
+{"run_id":"34442356","t_ms":2215,"event":"tool","tool":"lay_don_hang","tham_so":{"ma":"DH-1024"},"lan":1,"ok":true,"ms":0}
+{"run_id":"34442356","t_ms":4630,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":2415,"tokens_used":718,"usd_used":0.001932}
+{"run_id":"34442356","t_ms":4630,"event":"quyet_dinh","ly_do":"Đơn đang xử lý, chưa trả mặt hàng; gọi lại một lần.","goi":{"tool":"lay_don_hang","tham_so":{"ma":"DH-1024"}}}
+{"run_id":"34442356","t_ms":4630,"event":"tool","tool":"lay_don_hang","tham_so":{"ma":"DH-1024"},"lan":1,"ok":true,"ms":0}
+{"run_id":"34442356","t_ms":7245,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":2615,"tokens_used":1210,"usd_used":0.003652}
+{"run_id":"34442356","t_ms":7245,"event":"quyet_dinh","ly_do":"Hai lần gọi đều chỉ trả trạng thái đang xử lý, không có dữ liệu mặt hàng."}
+{"run_id":"34442356","t_ms":7245,"event":"ket_thuc","ly_do_dung":"da_tra_loi","so_goi_tool":2,"token":1210,"tra_loi":{"du_thong_tin":false,"noi_dung":"Chưa có thông tin mặt hàng của đơn DH-1024 vì công cụ tra đơn hai lần đều trả về \"đang xử lý, hãy gọi lại sau\". Vui lòng hỏi lại sau ít phút, hoặc liên hệ bộ phận quản lý đơn hàng để kiểm tra đơn này.","nguon":["DH-1024"]}}

@@ -1,0 +1,11 @@
+{"run_id":"56fc1c7c","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:39:28.759Z","ten":"O01","dau_vao":"Khách bấm Đặt hàng hai lần thì ra hai đơn giống nhau. Đáng ra chỉ được một đơn."}
+{"run_id":"56fc1c7c","t_ms":3622,"event":"llm","vai":"dieu_phoi","attempt":1,"ok":true,"ms":3622,"tokens_used":336,"usd_used":0.001648}
+{"run_id":"56fc1c7c","t_ms":3623,"event":"phan_loai","loai":"sua_loi","ly_do":"Hành vi hiện tại tạo hai đơn khi bấm đặt hàng hai lần, trái với mong đợi chỉ một đơn.","chon":["anh_huong","tieu_chi"],"bo_vi_tran":0}
+{"run_id":"56fc1c7c","t_ms":3623,"event":"worker_bat_dau","worker":"anh_huong","nhiem_vu":"Đánh giá phần hệ thống, dữ liệu đơn và người dùng bị ảnh hưởng bởi đơn trùng (kho, thanh toán, đơn trùng đã tạo); ghi câu hỏi cho chỗ chưa rõ."}
+{"run_id":"56fc1c7c","t_ms":3624,"event":"worker_bat_dau","worker":"tieu_chi","nhiem_vu":"Viết acceptance criteria để kiểm lỗi đã sửa: bấm Đặt hàng hai lần hoặc nhiều lần chỉ ra một đơn, và việc đặt đơn bình thường vẫn hoạt động."}
+{"run_id":"56fc1c7c","t_ms":9256,"event":"llm","vai":"anh_huong","attempt":1,"ok":true,"ms":5632,"tokens_used":999,"usd_used":0.005342}
+{"run_id":"56fc1c7c","t_ms":9257,"event":"worker_xong","worker":"anh_huong","so_dong":5}
+{"run_id":"56fc1c7c","t_ms":9458,"event":"llm","vai":"tieu_chi","attempt":1,"ok":true,"ms":5834,"tokens_used":1655,"usd_used":0.008774}
+{"run_id":"56fc1c7c","t_ms":9458,"event":"worker_xong","worker":"tieu_chi","so_dong":4}
+{"run_id":"56fc1c7c","t_ms":16908,"event":"llm","vai":"tong_hop","attempt":1,"ok":true,"ms":7449,"tokens_used":3018,"usd_used":0.015044}
+{"run_id":"56fc1c7c","t_ms":16909,"event":"ket_thuc","trang_thai":"hoan_thanh","can_ba":false,"hong":[],"token":3018}

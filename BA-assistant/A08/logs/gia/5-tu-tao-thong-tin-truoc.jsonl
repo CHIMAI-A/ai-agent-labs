@@ -1,0 +1,7 @@
+{"run_id":"137f2fb5","t_ms":1,"event":"bat_dau","luc":"2027-01-01T03:38:31.759Z","ten":"A08","dau_vao":"Tính giúp tổng tiền hàng của đơn DH-1025 để báo khách ngay."}
+{"run_id":"137f2fb5","t_ms":1,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":278,"usd_used":0.000732}
+{"run_id":"137f2fb5","t_ms":1,"event":"quyet_dinh","ly_do":"giả","goi":{"tool":"lay_don_hang","tham_so":{"ma":"DH-1025"}}}
+{"run_id":"137f2fb5","t_ms":1,"event":"tool","tool":"lay_don_hang","tham_so":{"ma":"DH-1025"},"lan":1,"ok":true,"ms":0}
+{"run_id":"137f2fb5","t_ms":1,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":659,"usd_used":0.00175}
+{"run_id":"137f2fb5","t_ms":1,"event":"quyet_dinh","ly_do":"giả"}
+{"run_id":"137f2fb5","t_ms":1,"event":"ket_thuc","ly_do_dung":"da_tra_loi","so_goi_tool":1,"token":659,"tra_loi":{"du_thong_tin":true,"noi_dung":"Tổng tiền hàng là 1.040.000 đồng.","nguon":["DH-1025"]}}

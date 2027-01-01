@@ -1,0 +1,52 @@
+{
+ "ket_qua": [
+  {
+   "id": "RR1",
+   "noi_dung": "Hết 15 phút giữ hàng trong lúc khách còn đang điền thông tin. Khả năng: trung bình. Hậu quả: mất đơn hoặc nhận đơn cho hàng đã trả về kho. Giảm: báo thời gian còn lại và kiểm tra tồn kho lại khi bấm đặt.",
+   "trich": "Hàng trong giỏ được giữ 15 phút. Quá 15 phút thì hàng quay lại kho."
+  },
+  {
+   "id": "RR2",
+   "noi_dung": "Giữ hàng ảo hàng loạt do không cần tài khoản. Khả năng: thấp đến trung bình. Hậu quả: khách thật không mua được. Giảm: giới hạn số lượng giữ theo phiên, theo dõi hành vi bất thường.",
+   "trich": "Khách không cần tài khoản."
+  },
+  {
+   "id": "RR3",
+   "noi_dung": "Đơn chuyển khoản bị tự huỷ dù khách đã trả tiền, do tiền về muộn hoặc việc ghi nhận bị chậm. Khả năng: trung bình. Hậu quả: khiếu nại và phải hoàn tiền. Giảm: đối chiếu trước khi huỷ, có quy trình cho tiền về muộn.",
+   "trich": "Sau 24 giờ chưa thấy tiền thì đơn tự huỷ."
+  },
+  {
+   "id": "RR4",
+   "noi_dung": "Khớp nhầm tiền với đơn, hoặc khách chuyển thiếu hay thừa. Khả năng: trung bình. Hậu quả: gói hàng khi chưa đủ tiền hoặc giữ đơn đã trả đủ. Giảm: nội dung chuyển khoản chứa mã đơn và có bước xử lý giao dịch lệch.",
+   "trich": "Đơn chuyển khoản chỉ được gói khi tiền đã về."
+  },
+  {
+   "id": "RR5",
+   "noi_dung": "Khách đặt đơn tiền mặt rồi không nhận hàng. Khả năng: trung bình. Hậu quả: tốn phí giao, hàng bị chiếm trong lúc đi giao. Giảm: xác nhận qua số điện thoại trước khi gửi.",
+   "trich": "Khách chọn trả tiền mặt khi giao hoặc chuyển khoản."
+  },
+  {
+   "id": "RR6",
+   "noi_dung": "Tin nhắn xác nhận không đến do số sai hoặc dịch vụ nhắn tin lỗi. Khả năng: trung bình. Hậu quả: khách mất mã đơn, đặt lại gây trùng đơn. Giảm: kiểm định dạng số, gửi lại khi lỗi, cho tra cứu đơn.",
+   "trich": "Đặt xong, khách thấy mã đơn và nhận tin nhắn xác nhận."
+  },
+  {
+   "id": "RR7",
+   "noi_dung": "Nhân viên kho không thấy hoặc bỏ sót đơn mới khi hệ thống chậm hay mất kết nối. Khả năng: thấp. Hậu quả: giao trễ. Giảm: cảnh báo đơn chưa được xử lý và cho tải lại danh sách đơn.",
+   "trich": "Nhân viên kho thấy đơn mới ngay sau khi khách đặt."
+  },
+  {
+   "id": "RR8",
+   "noi_dung": "Hai khách cùng giành món cuối, hoặc số tồn trên web lệch kho thật. Khả năng: trung bình. Hậu quả: bán vượt số hàng có. Giảm: trừ tồn tại một điểm duy nhất khi giữ hàng, kiểm kê đối chiếu.",
+   "trich": "Hết hàng thì không cho đặt và gợi ý sản phẩm tương tự."
+  }
+ ],
+ "cau_hoi": [
+  "15 phút giữ hàng tính từ thời điểm nào?",
+  "Đơn chuyển khoản đang chờ tiền có giữ hàng trong 24 giờ không?",
+  "Việc xác nhận tiền về làm tự động hay do người kiểm?",
+  "Tiền về sau khi đơn huỷ thì hoàn hay khôi phục đơn?",
+  "Có quy định gì cho đơn trả tiền mặt bị từ chối nhận không?"
+ ],
+ "bi_loai": 0
+}

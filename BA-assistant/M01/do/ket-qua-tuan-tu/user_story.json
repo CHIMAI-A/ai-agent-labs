@@ -1,0 +1,52 @@
+{
+ "ket_qua": [
+  {
+   "id": "US1",
+   "noi_dung": "Là khách hàng, tôi muốn xem hàng, thêm vào giỏ và đặt đơn trên website mà không cần tài khoản, để mua được hàng nhanh.",
+   "trich": "Khách xem hàng, thêm vào giỏ và đặt đơn trên website. Khách không cần tài khoản."
+  },
+  {
+   "id": "US2",
+   "noi_dung": "Là khách hàng, tôi muốn được báo lỗi ngay ở trường còn thiếu trong phần tên, số điện thoại, địa chỉ, để sửa đúng chỗ.",
+   "trich": "Thiếu trường nào thì báo ở trường đó."
+  },
+  {
+   "id": "US3",
+   "noi_dung": "Là khách hàng, tôi muốn chọn trả tiền mặt khi giao hoặc chuyển khoản, để thanh toán theo cách tiện cho mình.",
+   "trich": "Khách chọn trả tiền mặt khi giao hoặc chuyển khoản."
+  },
+  {
+   "id": "US4",
+   "noi_dung": "Là khách hàng, tôi muốn hàng trong giỏ được giữ 15 phút, để kịp hoàn tất việc đặt đơn.",
+   "trich": "Hàng trong giỏ được giữ 15 phút. Quá 15 phút thì hàng quay lại kho."
+  },
+  {
+   "id": "US5",
+   "noi_dung": "Là khách hàng, tôi muốn được gợi ý sản phẩm tương tự khi hàng đã hết, để chọn món thay thế.",
+   "trich": "Hết hàng thì không cho đặt và gợi ý sản phẩm tương tự."
+  },
+  {
+   "id": "US6",
+   "noi_dung": "Là chủ shop, tôi muốn đơn chuyển khoản chỉ được gói khi tiền đã về và tự huỷ nếu sau 24 giờ chưa thấy tiền, để không gửi hàng chưa được trả tiền.",
+   "trich": "Đơn chuyển khoản chỉ được gói khi tiền đã về. Sau 24 giờ chưa thấy tiền thì đơn tự huỷ."
+  },
+  {
+   "id": "US7",
+   "noi_dung": "Là khách hàng, tôi muốn thấy mã đơn và nhận tin nhắn xác nhận sau khi đặt, để yên tâm là đơn đã đặt thành công.",
+   "trich": "Đặt xong, khách thấy mã đơn và nhận tin nhắn xác nhận."
+  },
+  {
+   "id": "US8",
+   "noi_dung": "Là nhân viên kho, tôi muốn thấy đơn mới ngay sau khi khách đặt, để xử lý đơn kịp thời.",
+   "trich": "Nhân viên kho thấy đơn mới ngay sau khi khách đặt."
+  }
+ ],
+ "cau_hoi": [
+  "15 phút giữ hàng bắt đầu tính từ thời điểm nào?",
+  "Việc kiểm tra tiền chuyển khoản đã về do hệ thống tự làm hay do nhân viên xác nhận?",
+  "Khi đơn tự huỷ sau 24 giờ thì có báo cho khách không, và hàng có quay lại kho không?",
+  "Tiêu chí nào để coi một sản phẩm là tương tự?",
+  "Tin nhắn xác nhận gửi qua kênh nào?"
+ ],
+ "bi_loai": 0
+}

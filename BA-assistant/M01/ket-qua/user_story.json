@@ -1,0 +1,52 @@
+{
+ "ket_qua": [
+  {
+   "id": "US1",
+   "noi_dung": "Là khách hàng, tôi muốn xem hàng, cho vào giỏ và đặt đơn trên website mà không phải tạo tài khoản, để mua sắm thuận tiện.",
+   "trich": "Khách không cần tài khoản."
+  },
+  {
+   "id": "US2",
+   "noi_dung": "Là khách hàng, tôi muốn biết rõ trường nào còn thiếu khi nhập tên, số điện thoại, địa chỉ, để bổ sung cho đúng.",
+   "trich": "Thiếu trường nào thì báo ở trường đó."
+  },
+  {
+   "id": "US3",
+   "noi_dung": "Là khách hàng, tôi muốn chọn trả tiền mặt khi giao hoặc chuyển khoản, để trả tiền theo cách mình muốn.",
+   "trich": "Khách chọn trả tiền mặt khi giao hoặc chuyển khoản."
+  },
+  {
+   "id": "US4",
+   "noi_dung": "Là khách hàng, tôi muốn hàng trong giỏ được giữ 15 phút, để đặt đơn mà không lo bị người khác mua mất.",
+   "trich": "Hàng trong giỏ được giữ 15 phút."
+  },
+  {
+   "id": "US5",
+   "noi_dung": "Là khách hàng, tôi muốn thấy sản phẩm tương tự khi món cần mua đã hết hàng, để có lựa chọn khác.",
+   "trich": "Hết hàng thì không cho đặt và gợi ý sản phẩm tương tự."
+  },
+  {
+   "id": "US6",
+   "noi_dung": "Là chủ shop, tôi muốn đơn chuyển khoản chỉ được gói khi tiền đã về, và đơn tự huỷ sau 24 giờ chưa thấy tiền, để tránh gói hàng cho đơn chưa trả tiền.",
+   "trich": "Đơn chuyển khoản chỉ được gói khi tiền đã về. Sau 24 giờ chưa thấy tiền thì đơn tự huỷ."
+  },
+  {
+   "id": "US7",
+   "noi_dung": "Là khách hàng, tôi muốn thấy mã đơn và nhận tin nhắn xác nhận khi đặt xong, để biết shop đã nhận đơn của mình.",
+   "trich": "Đặt xong, khách thấy mã đơn và nhận tin nhắn xác nhận."
+  },
+  {
+   "id": "US8",
+   "noi_dung": "Là nhân viên kho, tôi muốn thấy đơn mới ngay sau khi khách đặt, để bắt đầu chuẩn bị đơn sớm.",
+   "trich": "Nhân viên kho thấy đơn mới ngay sau khi khách đặt."
+  }
+ ],
+ "cau_hoi": [
+  "15 phút giữ hàng tính từ lúc thêm vào giỏ hay từ lúc bắt đầu thanh toán?",
+  "Làm thế nào để xác định tiền chuyển khoản đã về?",
+  "Đơn tự huỷ sau 24 giờ thì khách có được thông báo không?",
+  "Sản phẩm tương tự được xác định theo tiêu chí gì?",
+  "Có quy định định dạng nào cho số điện thoại và địa chỉ không?"
+ ],
+ "bi_loai": 0
+}

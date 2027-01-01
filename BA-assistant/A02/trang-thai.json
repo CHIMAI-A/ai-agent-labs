@@ -1,0 +1,170 @@
+{
+ "muc_tieu": "Xây chức năng đặt hàng online cho Shop Mây. Khách xem hàng, thêm vào giỏ, nhập địa chỉ, chọn tiền mặt khi giao hoặc chuyển khoản, rồi đặt đơn. Nhân viên kho nhận đơn để đóng gói. Hết hàng thì không cho đặt. Đơn chuyển khoản chỉ được xử lý khi tiền đã về. Quy tắc huỷ đơn: khách chưa chốt, sẽ báo sau.",
+ "tra_loi": {
+  "business_rules": {
+   "hoi": "Quy tắc huỷ đơn của Shop Mây là gì: ai được huỷ, huỷ được đến bước nào của đơn, và nếu khách đã chuyển khoản mà đơn bị huỷ thì xử lý tiền ra sao?",
+   "dap": "Khách được tự huỷ đơn trong 60 phút sau khi đặt. Sau đó phải gọi cửa hàng. Đơn đã đóng gói thì không huỷ được."
+  }
+ },
+ "buoc": {
+  "stakeholder": {
+   "trang_thai": "Done",
+   "lan_chay": 1,
+   "luc": "2027-01-01T03:35:08.485Z",
+   "ket_qua": [
+    {
+     "id": "SH1",
+     "noi_dung": "Khách mua hàng: xem hàng, thêm vào giỏ, nhập địa chỉ, chọn tiền mặt khi giao hoặc chuyển khoản và đặt đơn. Quan tâm đặt được đơn thuận tiện và không đặt nhầm hàng đã hết."
+    },
+    {
+     "id": "SH2",
+     "noi_dung": "Nhân viên kho: nhận đơn để đóng gói. Quan tâm đơn nhận được còn hàng và đơn chuyển khoản chỉ đến bước xử lý khi tiền đã về."
+    },
+    {
+     "id": "SH3",
+     "noi_dung": "Shop Mây (chủ shop): yêu cầu chức năng đặt hàng online. Quan tâm không bán quá hàng đang có và không xử lý đơn chuyển khoản khi chưa nhận được tiền."
+    }
+   ]
+  },
+  "business_rules": {
+   "trang_thai": "Done",
+   "lan_chay": 2,
+   "luc": "2027-01-01T03:35:23.653Z",
+   "ket_qua": [
+    {
+     "id": "BR1",
+     "noi_dung": "Đặt hàng: khách thêm hàng vào giỏ, nhập địa chỉ và chọn hình thức thanh toán rồi mới đặt đơn."
+    },
+    {
+     "id": "BR2",
+     "noi_dung": "Đặt hàng: hàng đã hết thì không cho đặt."
+    },
+    {
+     "id": "BR3",
+     "noi_dung": "Thanh toán: khách chọn tiền mặt khi giao hoặc chuyển khoản."
+    },
+    {
+     "id": "BR4",
+     "noi_dung": "Thanh toán: đơn chuyển khoản chỉ được xử lý khi tiền đã về."
+    },
+    {
+     "id": "BR5",
+     "noi_dung": "Huỷ đơn: khách được tự huỷ đơn trong 60 phút sau khi đặt."
+    },
+    {
+     "id": "BR6",
+     "noi_dung": "Huỷ đơn: sau 60 phút, khách muốn huỷ phải gọi cửa hàng."
+    },
+    {
+     "id": "BR7",
+     "noi_dung": "Huỷ đơn: đơn đã đóng gói thì không huỷ được."
+    }
+   ]
+  },
+  "user_flow": {
+   "trang_thai": "Done",
+   "lan_chay": 2,
+   "luc": "2027-01-01T03:35:19.578Z",
+   "ket_qua": [
+    {
+     "id": "UF1",
+     "noi_dung": "1. Khách vào xem hàng."
+    },
+    {
+     "id": "UF2",
+     "noi_dung": "2. Khách thêm hàng muốn mua vào giỏ."
+    },
+    {
+     "id": "UF3",
+     "noi_dung": "3. Khách nhập địa chỉ nhận hàng."
+    },
+    {
+     "id": "UF4",
+     "noi_dung": "4. Khách chọn hình thức trả tiền: tiền mặt khi giao hoặc chuyển khoản."
+    },
+    {
+     "id": "UF5",
+     "noi_dung": "5. Khách bấm đặt đơn. Nếu còn hàng thì đơn được đặt."
+    },
+    {
+     "id": "UF5E",
+     "noi_dung": "5E. Nhánh lỗi: nếu hàng đã hết thì không cho đặt."
+    },
+    {
+     "id": "UF6",
+     "noi_dung": "6. Đơn tiền mặt khi giao được chuyển cho kho; đơn chuyển khoản chỉ được xử lý khi tiền đã về."
+    },
+    {
+     "id": "UF7",
+     "noi_dung": "7. Nhân viên kho nhận đơn để đóng gói."
+    }
+   ]
+  },
+  "user_story": {
+   "trang_thai": "Done",
+   "lan_chay": 1,
+   "luc": "2027-01-01T03:35:28.084Z",
+   "ket_qua": [
+    {
+     "id": "US1",
+     "noi_dung": "Là khách mua hàng, tôi muốn thêm hàng vào giỏ, nhập địa chỉ, chọn tiền mặt khi giao hoặc chuyển khoản và đặt đơn, để mua hàng online của Shop Mây."
+    },
+    {
+     "id": "US2",
+     "noi_dung": "Là khách mua hàng, tôi muốn không đặt được hàng đã hết, để không đặt đơn mà shop không có hàng giao."
+    },
+    {
+     "id": "US3",
+     "noi_dung": "Là khách mua hàng, tôi muốn tự huỷ đơn trong 60 phút sau khi đặt khi đơn chưa đóng gói, để đổi ý mà không phải gọi cửa hàng."
+    },
+    {
+     "id": "US4",
+     "noi_dung": "Là khách mua hàng đã quá 60 phút sau khi đặt, tôi muốn gọi cửa hàng để yêu cầu huỷ đơn khi đơn chưa đóng gói, để vẫn huỷ được đơn không còn muốn mua."
+    },
+    {
+     "id": "US5",
+     "noi_dung": "Là nhân viên kho, tôi muốn nhận đơn để đóng gói, trong đó đơn chuyển khoản chỉ được xử lý khi tiền đã về, để không đóng gói đơn chưa được trả tiền."
+    }
+   ]
+  },
+  "acceptance_criteria": {
+   "trang_thai": "Done",
+   "lan_chay": 1,
+   "luc": "2027-01-01T03:35:33.119Z",
+   "ket_qua": [
+    {
+     "id": "AC1",
+     "noi_dung": "US1: Khi khách đã có hàng còn trong giỏ, đã nhập địa chỉ và chọn tiền mặt khi giao hoặc chuyển khoản, nếu bấm đặt đơn, thì đơn được đặt."
+    },
+    {
+     "id": "AC2",
+     "noi_dung": "US2: Khi khách đặt đơn, nếu có hàng đã hết, thì không cho đặt."
+    },
+    {
+     "id": "AC3",
+     "noi_dung": "US3: Khi khách tự huỷ đơn, nếu chưa quá 60 phút từ lúc đặt và đơn chưa đóng gói, thì đơn được huỷ."
+    },
+    {
+     "id": "AC4",
+     "noi_dung": "US3: Khi khách muốn tự huỷ đơn, nếu đã quá 60 phút từ lúc đặt, thì không cho tự huỷ và khách phải gọi cửa hàng."
+    },
+    {
+     "id": "AC5",
+     "noi_dung": "US3: Khi khách muốn huỷ đơn, nếu đơn đã đóng gói, thì không huỷ được, kể cả còn trong 60 phút."
+    },
+    {
+     "id": "AC6",
+     "noi_dung": "US4: Khi khách gọi cửa hàng để huỷ sau 60 phút, nếu đơn đã đóng gói, thì không huỷ được; nếu chưa đóng gói thì cửa hàng tiếp nhận yêu cầu huỷ."
+    },
+    {
+     "id": "AC7",
+     "noi_dung": "US5: Khi đơn chọn chuyển khoản, nếu tiền chưa về, thì đơn không được xử lý."
+    },
+    {
+     "id": "AC8",
+     "noi_dung": "US5: Khi đơn chọn chuyển khoản, nếu tiền đã về, thì đơn được xử lý và kho nhận đơn để đóng gói."
+    }
+   ]
+  }
+ }
+}

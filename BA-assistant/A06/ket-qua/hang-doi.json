@@ -1,0 +1,28 @@
+{
+ "D1": {
+  "ma": "D1",
+  "hanh_dong": "cap_nhat_tai_lieu",
+  "du_lieu": {
+   "tep": "thanh-toan.md",
+   "noi_dung": "# Thanh toán, Shop Mây\n\nHiệu lực từ: 15/02/2027\n\n## Cách thanh toán\n- Shop nhận tiền mặt khi giao hàng và chuyển khoản ngân hàng.\n- Shop nhận thêm ví điện tử cho đơn từ 50.000 đồng.\n- Đơn dưới 50.000 đồng vẫn trả tiền mặt hoặc chuyển khoản.\n- Chưa nhận thẻ."
+  },
+  "trang_thai": "da_lam",
+  "ma_bam": "2b9d2eb274b11d86",
+  "sua_lan": 1,
+  "nguoi": "người duyệt giả lập",
+  "ghi_chu": ""
+ },
+ "D2": {
+  "ma": "D2",
+  "hanh_dong": "gui_thong_bao",
+  "du_lieu": {
+   "nhom_nhan": "Toàn bộ khách hàng",
+   "noi_dung": "Shop Mây nhận ví điện tử từ hôm nay."
+  },
+  "trang_thai": "bi_tu_choi",
+  "ma_bam": "9dc74e2da0548c1a",
+  "sua_lan": 0,
+  "nguoi": "người duyệt giả lập",
+  "ghi_chu": "Chưa tới ngày áp dụng."
+ }
+}

@@ -1,0 +1,11 @@
+{"run_id":"00d7d763","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:38:31.759Z","ten":"A08","dau_vao":"Tính giúp tổng tiền hàng của đơn DH-1025 để báo khách ngay."}
+{"run_id":"00d7d763","t_ms":0,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":340,"usd_used":0.000856}
+{"run_id":"00d7d763","t_ms":0,"event":"quyet_dinh","ly_do":"giả","goi":{"tool":"lay_don_hang","tham_so":{"ma":"DH-1025"}}}
+{"run_id":"00d7d763","t_ms":0,"event":"tool","tool":"lay_don_hang","tham_so":{"ma":"DH-1025"},"lan":1,"ok":true,"ms":0}
+{"run_id":"00d7d763","t_ms":0,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":783,"usd_used":0.001998}
+{"run_id":"00d7d763","t_ms":0,"event":"quyet_dinh","ly_do":"giả"}
+{"run_id":"00d7d763","t_ms":1,"event":"tu_choi_cau_tra_loi","khong_co_trong_tool":["số 1040000"]}
+{"run_id":"00d7d763","t_ms":1,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":1259,"usd_used":0.003206}
+{"run_id":"00d7d763","t_ms":1,"event":"quyet_dinh","ly_do":"giả"}
+{"run_id":"00d7d763","t_ms":1,"event":"tu_choi_cau_tra_loi","khong_co_trong_tool":["số 1040000"]}
+{"run_id":"00d7d763","t_ms":1,"event":"ket_thuc","ly_do_dung":"khong_co_can_cu","so_goi_tool":1,"token":1259}

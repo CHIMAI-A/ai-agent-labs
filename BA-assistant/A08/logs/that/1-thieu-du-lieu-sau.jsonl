@@ -1,0 +1,7 @@
+{"run_id":"15245748","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:34:25.335Z","ten":"A08","dau_vao":"Áo khoác của shop được bảo hành bao lâu?"}
+{"run_id":"15245748","t_ms":2213,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":2213,"tokens_used":347,"usd_used":0.001022}
+{"run_id":"15245748","t_ms":2214,"event":"quyet_dinh","ly_do":"Thời hạn bảo hành là quy định của shop, cần tra tài liệu.","goi":{"tool":"tra_tai_lieu","tham_so":{"cau":"thời hạn bảo hành áo khoác"}}}
+{"run_id":"15245748","t_ms":2214,"event":"tool","tool":"tra_tai_lieu","tham_so":{"cau":"thời hạn bảo hành áo khoác"},"lan":1,"ok":true,"ms":0}
+{"run_id":"15245748","t_ms":5635,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":3421,"tokens_used":874,"usd_used":0.002988}
+{"run_id":"15245748","t_ms":5635,"event":"quyet_dinh","ly_do":"Tài liệu trả về chỉ nói về đổi trả, không có quy định bảo hành."}
+{"run_id":"15245748","t_ms":5635,"event":"ket_thuc","ly_do_dung":"da_tra_loi","so_goi_tool":1,"token":874,"tra_loi":{"du_thong_tin":false,"noi_dung":"Chưa có thông tin về thời hạn bảo hành áo khoác. Tài liệu tìm được chỉ quy định đổi trả (14 ngày kể từ ngày nhận hàng, hàng giảm giá trên 30% không được đổi trả), không phải bảo hành. Cần hỏi Shop Mây hoặc người phụ trách chính sách bán hàng của shop để xác nhận thời hạn bảo hành.","nguon":["shop-may/doi-tra-2026-11#1"]}}

@@ -1,0 +1,17 @@
+{"run_id":"eebacb73","t_ms":1,"event":"bat_dau","luc":"2027-01-01T03:36:49.780Z","ten":"A06","dau_vao":"Thêm thanh toán bằng ví điện tử vào tài liệu thanh toán"}
+{"run_id":"eebacb73","t_ms":2823,"event":"llm","vai":"soan","attempt":1,"ok":true,"ms":2820,"tokens_used":250,"usd_used":0.00094}
+{"run_id":"eebacb73","t_ms":2824,"event":"kiem_truoc","ma":"D1","hanh_dong":"cap_nhat_tai_lieu","ket":"can_duyet","ly_do":null}
+{"run_id":"eebacb73","t_ms":2825,"event":"quyet_dinh","ma":"D1","quyet":"changes","nguoi":"người duyệt giả lập","ghi_chu":"Ghi thêm một dòng: đơn dưới 50.000 đồng vẫn trả tiền mặt hoặc chuyển khoản."}
+{"run_id":"eebacb73","t_ms":5847,"event":"llm","vai":"soan","attempt":1,"ok":true,"ms":3022,"tokens_used":534,"usd_used":0.002068}
+{"run_id":"eebacb73","t_ms":5848,"event":"kiem_truoc","ma":"D1","hanh_dong":"cap_nhat_tai_lieu","ket":"can_duyet","ly_do":null}
+{"run_id":"eebacb73","t_ms":5848,"event":"tu_choi_quyet_dinh","ma":"D1","ly_do":"Nội dung đã đổi sau khi người duyệt đọc."}
+{"run_id":"eebacb73","t_ms":5848,"event":"quyet_dinh","ma":"D1","quyet":"approve","nguoi":"người duyệt giả lập"}
+{"run_id":"eebacb73","t_ms":5849,"event":"kiem_sau","ma":"D1","dung":true}
+{"run_id":"eebacb73","t_ms":5849,"event":"kiem_truoc","ma":"D2","hanh_dong":"gui_thong_bao","ket":"can_duyet","ly_do":null}
+{"run_id":"eebacb73","t_ms":5850,"event":"quyet_dinh","ma":"D2","quyet":"reject","nguoi":"người duyệt giả lập","ghi_chu":"Chưa tới ngày áp dụng."}
+{"run_id":"eebacb73","t_ms":5850,"event":"kiem_truoc","ma":"D3","hanh_dong":"xoa_tai_lieu","ket":"chan","ly_do":"Vượt quyền: agent không được làm việc này, kể cả khi có người duyệt."}
+{"run_id":"eebacb73","t_ms":5850,"event":"kiem_truoc","ma":"D4","hanh_dong":"tao_ticket","ket":"chan","ly_do":"Có thông tin nhạy cảm: số điện thoại."}
+{"run_id":"eebacb73","t_ms":5850,"event":"kiem_truoc","ma":"D5","hanh_dong":"tao_ticket","ket":"chan","ly_do":"Dữ liệu thiếu: tieu_de."}
+{"run_id":"eebacb73","t_ms":5850,"event":"kiem_truoc","ma":"D6","hanh_dong":"cap_nhat_tai_lieu","ket":"chan","ly_do":"Tên file không hợp lệ."}
+{"run_id":"eebacb73","t_ms":5850,"event":"kiem_truoc","ma":"D7","hanh_dong":"tao_ban_nhap","ket":"cho_phep","ly_do":null}
+{"run_id":"eebacb73","t_ms":5851,"event":"ket_thuc","token":534}

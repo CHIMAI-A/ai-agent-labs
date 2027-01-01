@@ -1,0 +1,1 @@
+{"name":"ba-assistant","private":true,"type":"module","description":"Trợ lý AI cho BA, bài tập khoá học AI, dữ liệu giả lập","scripts":{"test":"node --test"}}

@@ -1,0 +1,165 @@
+{
+ "quy_tac": {
+  "ket_qua": [
+   {
+    "id": "QT1",
+    "noi_dung": "Nếu đơn chưa giao cho bên vận chuyển thì khách được tự huỷ đơn trên website.",
+    "trich": "Khách chỉ huỷ được khi đơn chưa giao cho bên vận chuyển"
+   },
+   {
+    "id": "QT2",
+    "noi_dung": "Nếu đơn đã giao cho bên vận chuyển thì khách không huỷ được đơn.",
+    "trich": "Khách chỉ huỷ được khi đơn chưa giao cho bên vận chuyển"
+   },
+   {
+    "id": "QT3",
+    "noi_dung": "Nếu khách thực hiện huỷ đơn thì khách phải chọn một lý do huỷ.",
+    "trich": "Mỗi lần huỷ khách phải chọn một lý do"
+   },
+   {
+    "id": "QT4",
+    "noi_dung": "Nếu đơn được huỷ thì hàng quay lại kho.",
+    "trich": "Huỷ xong thì hàng quay lại kho"
+   },
+   {
+    "id": "QT5",
+    "noi_dung": "Nếu đơn được huỷ thì khách nhận email xác nhận.",
+    "trich": "khách nhận email xác nhận"
+   },
+   {
+    "id": "QT6",
+    "noi_dung": "Nếu đơn bị huỷ đã thanh toán bằng chuyển khoản thì khách được hoàn tiền.",
+    "trich": "Đơn đã chuyển khoản thì được hoàn tiền"
+   },
+   {
+    "id": "QT7",
+    "noi_dung": "Nếu đơn được hoàn tiền thì tiền được hoàn qua chuyển khoản trong 5 ngày làm việc kể từ khi shop nhận lại hàng.",
+    "trich": "Tiền được hoàn qua chuyển khoản trong 5 ngày làm việc kể từ khi shop nhận lại hàng"
+   },
+   {
+    "id": "QT8",
+    "noi_dung": "Nếu người dùng là nhân viên thì xem được danh sách đơn bị huỷ và lý do huỷ.",
+    "trich": "Nhân viên xem được danh sách đơn bị huỷ và lý do"
+   }
+  ],
+  "cau_hoi": [
+   "Danh sách lý do huỷ gồm những gì? Có cho khách tự nhập lý do khác không?",
+   "Đơn chưa giao cho bên vận chuyển thì hàng chưa rời shop. Vậy mốc 'shop nhận lại hàng' để tính 5 ngày làm việc hoàn tiền được hiểu là lúc nào?",
+   "Hệ thống xác định đơn đã giao cho bên vận chuyển dựa vào trạng thái nào?",
+   "Đơn thanh toán bằng hình thức khác ngoài chuyển khoản và COD (nếu có) thì xử lý hoàn tiền ra sao?",
+   "Đơn đã dùng khuyến mãi khi huỷ thì số tiền hoàn và mã giảm giá được xử lý thế nào?",
+   "Khách có được huỷ một phần đơn không, hay chỉ huỷ cả đơn?",
+   "Khách chưa đăng nhập hoặc mua không cần tài khoản có được tự huỷ đơn không?"
+  ],
+  "bi_loai": 0
+ },
+ "nghiep_vu": {
+  "ket_qua": [
+   {
+    "id": "BA1",
+    "noi_dung": "Bên liên quan: Shop Mây (bên yêu cầu); khách hàng (tự huỷ đơn trên website, nhận email xác nhận); nhân viên (xem đơn bị huỷ và lý do); bên vận chuyển (việc đã nhận đơn hay chưa quyết định đơn còn huỷ được không).",
+    "trich": "Khách chỉ huỷ được khi đơn chưa giao cho bên vận chuyển."
+   },
+   {
+    "id": "BA2",
+    "noi_dung": "User story: Là khách hàng, tôi muốn tự huỷ đơn trên website khi đơn chưa giao cho bên vận chuyển, và chọn một lý do cho lần huỷ đó.",
+    "trich": "Mỗi lần huỷ khách phải chọn một lý do."
+   },
+   {
+    "id": "BA3",
+    "noi_dung": "Luồng chính: 1. Khách yêu cầu huỷ đơn trên website. 2. Hệ thống kiểm tra đơn chưa giao cho bên vận chuyển. 3. Khách chọn một lý do. 4. Đơn được huỷ. 5. Hàng quay lại kho. 6. Khách nhận email xác nhận. 7. Nếu đơn đã chuyển khoản thì khách được hoàn tiền.",
+    "trich": "Huỷ xong thì hàng quay lại kho và khách nhận email xác nhận."
+   },
+   {
+    "id": "BA4",
+    "noi_dung": "Nhánh không huỷ được: 2a. Đơn đã giao cho bên vận chuyển thì khách không huỷ được đơn. 3a. Khách không chọn lý do thì lần huỷ không được thực hiện.",
+    "trich": "Khách chỉ huỷ được khi đơn chưa giao cho bên vận chuyển."
+   },
+   {
+    "id": "BA5",
+    "noi_dung": "User story: Là khách hàng đã chuyển khoản, tôi muốn được hoàn tiền khi huỷ đơn.",
+    "trich": "Đơn đã chuyển khoản thì được hoàn tiền."
+   },
+   {
+    "id": "BA6",
+    "noi_dung": "User story: Là khách hàng, tôi muốn nhận email xác nhận sau khi huỷ đơn.",
+    "trich": "khách nhận email xác nhận"
+   },
+   {
+    "id": "BA7",
+    "noi_dung": "User story: Là nhân viên, tôi muốn xem danh sách đơn bị huỷ kèm lý do.",
+    "trich": "Nhân viên xem được danh sách đơn bị huỷ và lý do."
+   },
+   {
+    "id": "BA8",
+    "noi_dung": "Phạm vi: khách tự huỷ đơn trên website (gồm chọn lý do, hàng quay lại kho, email xác nhận, hoàn tiền đơn đã chuyển khoản) và nhân viên xem đơn bị huỷ kèm lý do.",
+    "trich": "Shop Mây muốn khách tự huỷ đơn trên website."
+   }
+  ],
+  "cau_hoi": [
+   "Thời điểm nào được tính là đơn đã giao cho bên vận chuyển, và hệ thống biết điều đó bằng cách nào?",
+   "Khi đơn không huỷ được, khách thấy gì và có cách xử lý nào khác không?",
+   "Danh sách lý do huỷ gồm những gì, có cho khách tự nhập lý do khác không?",
+   "Hoàn tiền tự động hay nhân viên làm tay, trong thời hạn bao lâu, hoàn bao nhiêu và về đâu?",
+   "Ngoài chuyển khoản còn hình thức thanh toán nào, và các đơn đó xử lý thế nào khi huỷ?",
+   "Hàng quay lại kho được cập nhật tự động hay cần nhân viên xác nhận?",
+   "Khách có được huỷ một phần đơn không?",
+   "Khách chưa đăng nhập có huỷ đơn được không, và xác nhận người huỷ là chủ đơn bằng cách nào?",
+   "Nhân viên có cần lọc, tìm kiếm danh sách đơn bị huỷ không, và nhân viên nào được xem?"
+  ],
+  "bi_loai": 0
+ },
+ "tieu_chi": {
+  "ket_qua": [
+   {
+    "id": "TC1",
+    "noi_dung": "Khi khách yêu cầu huỷ đơn trên website, nếu đơn chưa giao cho bên vận chuyển và khách đã chọn một lý do, thì đơn được huỷ.",
+    "trich": "Khách chỉ huỷ được khi đơn chưa giao cho bên vận chuyển."
+   },
+   {
+    "id": "TC2",
+    "noi_dung": "Khi khách yêu cầu huỷ đơn trên website, nếu đơn đã giao cho bên vận chuyển, thì đơn không được huỷ.",
+    "trich": "Khách chỉ huỷ được khi đơn chưa giao cho bên vận chuyển."
+   },
+   {
+    "id": "TC3",
+    "noi_dung": "Khi khách xác nhận huỷ đơn, nếu khách không chọn lý do, thì đơn không được huỷ.",
+    "trich": "Mỗi lần huỷ khách phải chọn một lý do."
+   },
+   {
+    "id": "TC4",
+    "noi_dung": "Khi đơn được huỷ xong, nếu việc huỷ thành công, thì hàng quay lại kho.",
+    "trich": "Huỷ xong thì hàng quay lại kho"
+   },
+   {
+    "id": "TC5",
+    "noi_dung": "Khi đơn được huỷ xong, nếu việc huỷ thành công, thì khách nhận email xác nhận.",
+    "trich": "khách nhận email xác nhận"
+   },
+   {
+    "id": "TC6",
+    "noi_dung": "Khi đơn được huỷ xong, nếu đơn đã chuyển khoản, thì khách được hoàn tiền.",
+    "trich": "Đơn đã chuyển khoản thì được hoàn tiền."
+   },
+   {
+    "id": "TC7",
+    "noi_dung": "Khi đơn được huỷ xong, nếu đơn chưa chuyển khoản, thì không phát sinh hoàn tiền.",
+    "trich": "Đơn đã chuyển khoản thì được hoàn tiền."
+   },
+   {
+    "id": "TC8",
+    "noi_dung": "Khi nhân viên mở danh sách đơn bị huỷ, nếu có đơn đã huỷ, thì nhân viên thấy các đơn đó kèm lý do huỷ.",
+    "trich": "Nhân viên xem được danh sách đơn bị huỷ và lý do."
+   }
+  ],
+  "cau_hoi": [
+   "QT7 ở kết quả trước nêu hoàn tiền qua chuyển khoản trong 5 ngày làm việc kể từ khi shop nhận lại hàng, nhưng yêu cầu của khách không có nội dung này. Nguồn ở đâu và có áp dụng không?",
+   "Đơn đã giao cho vận chuyển hoặc chưa chọn lý do thì website hiển thị thông báo gì?",
+   "Danh sách lý do huỷ gồm những gì? Có cho khách tự nhập lý do khác không?",
+   "Đơn chưa giao nhưng hàng chưa xuất khỏi kho thì 'hàng quay lại kho' được hiểu là cập nhật tồn kho thế nào?",
+   "Đơn thanh toán bằng cách khác ngoài chuyển khoản thì có được hoàn tiền không?",
+   "Ai thực hiện hoàn tiền và hoàn tiền bằng cách nào?"
+  ],
+  "bi_loai": 0
+ }
+}

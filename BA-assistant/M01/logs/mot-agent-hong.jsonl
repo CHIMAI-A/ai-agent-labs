@@ -1,0 +1,16 @@
+{"run_id":"612a4fd5","t_ms":1,"event":"bat_dau","luc":"2027-01-01T03:38:24.813Z","ten":"M01","dau_vao":"song-song"}
+{"run_id":"612a4fd5","t_ms":1,"event":"trang_thai","agent":"nghiep_vu","tu":"Pending","den":"Running","lan_chay":1}
+{"run_id":"612a4fd5","t_ms":3,"event":"trang_thai","agent":"user_story","tu":"Pending","den":"Running","lan_chay":1}
+{"run_id":"612a4fd5","t_ms":4,"event":"trang_thai","agent":"test_case","tu":"Pending","den":"Running","lan_chay":1}
+{"run_id":"612a4fd5","t_ms":4,"event":"trang_thai","agent":"rui_ro","tu":"Pending","den":"Running","lan_chay":1}
+{"run_id":"612a4fd5","t_ms":5,"event":"llm","vai":"rui_ro","attempt":1,"ok":false,"error":"HTTP_503","ms":0,"tokens_used":299,"usd_used":0.000598}
+{"run_id":"612a4fd5","t_ms":135,"event":"llm","vai":"rui_ro","attempt":2,"ok":false,"error":"HTTP_503","ms":0,"tokens_used":598,"usd_used":0.001196}
+{"run_id":"612a4fd5","t_ms":365,"event":"llm","vai":"rui_ro","attempt":3,"ok":false,"error":"HTTP_503","ms":0,"tokens_used":897,"usd_used":0.001794}
+{"run_id":"612a4fd5","t_ms":365,"event":"trang_thai","agent":"rui_ro","tu":"Running","den":"Failed","ms":360,"loi":"HTTP_503"}
+{"run_id":"612a4fd5","t_ms":7247,"event":"llm","vai":"nghiep_vu","attempt":1,"ok":true,"ms":7245,"tokens_used":1675,"usd_used":0.00707}
+{"run_id":"612a4fd5","t_ms":7248,"event":"trang_thai","agent":"nghiep_vu","tu":"Running","den":"Completed","ms":7246}
+{"run_id":"612a4fd5","t_ms":7248,"event":"llm","vai":"user_story","attempt":1,"ok":true,"ms":7245,"tokens_used":2450,"usd_used":0.012428}
+{"run_id":"612a4fd5","t_ms":7248,"event":"trang_thai","agent":"user_story","tu":"Running","den":"Completed","ms":7245}
+{"run_id":"612a4fd5","t_ms":8656,"event":"llm","vai":"test_case","attempt":1,"ok":true,"ms":8652,"tokens_used":3299,"usd_used":0.018502}
+{"run_id":"612a4fd5","t_ms":8657,"event":"trang_thai","agent":"test_case","tu":"Running","den":"Completed","ms":8653}
+{"run_id":"612a4fd5","t_ms":8658,"event":"ket_thuc","ca_luot_ms":8657,"token":3299,"trang_thai":{"nghiep_vu":"Completed","user_story":"Completed","test_case":"Completed","rui_ro":"Failed"}}

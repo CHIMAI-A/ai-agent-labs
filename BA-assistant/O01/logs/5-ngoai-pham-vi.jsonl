@@ -1,0 +1,4 @@
+{"run_id":"8d574a4d","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:39:48.888Z","ten":"O01","dau_vao":"Đặt giúp phòng mình 10 suất cơm trưa nay."}
+{"run_id":"8d574a4d","t_ms":3018,"event":"llm","vai":"dieu_phoi","attempt":1,"ok":true,"ms":3018,"tokens_used":262,"usd_used":0.000988}
+{"run_id":"8d574a4d","t_ms":3019,"event":"phan_loai","loai":"ngoai_pham_vi","ly_do":"Đặt cơm trưa cho phòng không liên quan đến sản phẩm của Shop Mây.","chon":[],"bo_vi_tran":0}
+{"run_id":"8d574a4d","t_ms":3019,"event":"ket_thuc","trang_thai":"chuyen_ba","can_ba":true,"token":262}

@@ -1,0 +1,4 @@
+{"run_id":"bce3a69e","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:39:45.668Z","ten":"O01","dau_vao":"Làm cho trang web xịn hơn đi em, khách kêu quá."}
+{"run_id":"bce3a69e","t_ms":3220,"event":"llm","vai":"dieu_phoi","attempt":1,"ok":true,"ms":3220,"tokens_used":306,"usd_used":0.001412}
+{"run_id":"bce3a69e","t_ms":3220,"event":"phan_loai","loai":"khong_ro","ly_do":"Không biết khách muốn cải thiện gì và khách của shop đang phàn nàn điều gì.","chon":[],"bo_vi_tran":0}
+{"run_id":"bce3a69e","t_ms":3220,"event":"ket_thuc","trang_thai":"chuyen_ba","can_ba":true,"token":306}

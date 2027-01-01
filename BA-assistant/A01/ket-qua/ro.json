@@ -1,0 +1,80 @@
+{
+ "trang_thai": "hoan_thanh",
+ "ly_do_dung": "du_thong_tin",
+ "can_ba": false,
+ "da_biet": {
+  "doi_tuong": {
+   "gia_tri": "Khách mua hàng trên website của shop, gồm khách có tài khoản và khách vãng lai",
+   "trich": "Khách mua hàng trên website của shop, cả khách có tài khoản lẫn khách vãng lai"
+  },
+  "pham_vi": {
+   "gia_tri": "Gồm thẻ ATM nội địa và ví điện tử; chưa làm thẻ quốc tế và trả góp",
+   "trich": "Chỉ cần thẻ ATM nội địa và ví điện tử. Thẻ quốc tế và trả góp để sau."
+  },
+  "quy_tac": {
+   "gia_tri": "Trừ tiền ngay lúc đặt; chỉ đơn từ 50.000 đồng trở lên được thanh toán online",
+   "trich": "Trừ tiền ngay lúc đặt. Đơn từ 50.000 đồng trở lên mới được thanh toán online."
+  },
+  "xu_ly_loi": {
+   "gia_tri": "Thanh toán lỗi thì giữ đơn 15 phút để khách trả lại; quá hạn thì huỷ đơn và báo khách",
+   "trich": "Thanh toán lỗi thì giữ đơn 15 phút để khách trả lại, quá thì huỷ đơn và báo cho khách."
+  },
+  "tieu_chi_xong": {
+   "gia_tri": "Trả xong đơn chuyển ngay sang đã thanh toán; kế toán đối soát khớp tiền cuối ngày",
+   "trich": "Khách trả xong thấy đơn chuyển sang đã thanh toán ngay, và kế toán đối soát khớp tiền cuối ngày."
+  }
+ },
+ "con_thieu": [],
+ "so_vong": 4,
+ "user_stories": [
+  {
+   "id": "US1",
+   "noi_dung": "Là khách mua hàng trên website (có tài khoản hoặc vãng lai), tôi muốn thanh toán online bằng thẻ ATM nội địa hoặc ví điện tử khi đặt đơn, để trả tiền ngay lúc đặt hàng."
+  },
+  {
+   "id": "US2",
+   "noi_dung": "Là khách mua hàng, tôi muốn được trả lại khi thanh toán lỗi, để không phải đặt đơn lại từ đầu."
+  },
+  {
+   "id": "US3",
+   "noi_dung": "Là kế toán của shop, tôi muốn đối soát tiền thanh toán online cuối ngày, để biết số tiền khớp."
+  }
+ ],
+ "acceptance_criteria": [
+  {
+   "id": "AC1",
+   "story": "US1",
+   "noi_dung": "Khi khách đặt đơn, nếu giá trị đơn từ 50.000 đồng trở lên, thì khách được chọn thanh toán online bằng thẻ ATM nội địa hoặc ví điện tử và bị trừ tiền ngay lúc đặt."
+  },
+  {
+   "id": "AC2",
+   "story": "US1",
+   "noi_dung": "Khi khách đặt đơn, nếu giá trị đơn dưới 50.000 đồng, thì không cho thanh toán online."
+  },
+  {
+   "id": "AC3",
+   "story": "US1",
+   "noi_dung": "Khi khách thanh toán, nếu thanh toán thành công, thì đơn chuyển ngay sang trạng thái đã thanh toán."
+  },
+  {
+   "id": "AC4",
+   "story": "US2",
+   "noi_dung": "Khi thanh toán lỗi, nếu chưa quá 15 phút, thì đơn được giữ và khách được thanh toán lại."
+  },
+  {
+   "id": "AC5",
+   "story": "US2",
+   "noi_dung": "Khi thanh toán lỗi, nếu quá 15 phút mà khách chưa trả được, thì huỷ đơn và báo cho khách."
+  },
+  {
+   "id": "AC6",
+   "story": "US3",
+   "noi_dung": "Khi đối soát cuối ngày, nếu các giao dịch thanh toán online được ghi nhận đúng, thì tổng tiền khớp với tiền thực nhận."
+  },
+  {
+   "id": "AC7",
+   "story": "US3",
+   "noi_dung": "Khi đối soát cuối ngày, nếu có khoản không khớp, thì lần đối soát đó không đạt tiêu chí chạy đúng."
+  }
+ ]
+}

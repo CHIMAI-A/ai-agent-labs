@@ -1,0 +1,12 @@
+{"run_id":"b0ca424f","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:39:34.351Z","ten":"A04","dau_vao":"Đơn DH-9999 tổng bao nhiêu tiền?"}
+{"run_id":"b0ca424f","t_ms":2818,"event":"llm","vai":"ke_hoach","attempt":1,"ok":true,"ms":2818,"tokens_used":219,"usd_used":0.00091}
+{"run_id":"b0ca424f","t_ms":2818,"event":"ke_hoach","buoc":[{"viec":"Lấy mặt hàng, đơn giá, số lượng của đơn DH-9999","tool":"lay_don_hang"},{"viec":"Tính tổng tiền đơn hàng","tool":"may_tinh"},{"viec":"Trả lời tổng tiền, hoặc nói rõ nếu không tìm thấy đơn hay thiếu giá","tool":null}]}
+{"run_id":"b0ca424f","t_ms":5233,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":2415,"tokens_used":644,"usd_used":0.002008}
+{"run_id":"b0ca424f","t_ms":5233,"event":"quyet_dinh","ly_do":"Cần dữ liệu đơn DH-9999 trước khi tính.","goi":{"tool":"lay_don_hang","tham_so":{"ma":"DH-9999"}}}
+{"run_id":"b0ca424f","t_ms":5233,"event":"tool","tool":"lay_don_hang","tham_so":{"ma":"DH-9999"},"lan":1,"ok":false,"loi":"KHONG_TIM_THAY_DON","ms":0}
+{"run_id":"b0ca424f","t_ms":8253,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":3020,"tokens_used":1149,"usd_used":0.003562}
+{"run_id":"b0ca424f","t_ms":8253,"event":"quyet_dinh","ly_do":"Không tìm thấy đơn và lỗi không cho thử lại."}
+{"run_id":"b0ca424f","t_ms":8254,"event":"tu_choi_cau_tra_loi","khong_co_trong_tool":["nguồn DH-9999"]}
+{"run_id":"b0ca424f","t_ms":11072,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":2818,"tokens_used":1687,"usd_used":0.005174}
+{"run_id":"b0ca424f","t_ms":11072,"event":"quyet_dinh","ly_do":"Đơn không tìm thấy nên không có nguồn nào để dẫn."}
+{"run_id":"b0ca424f","t_ms":11072,"event":"ket_thuc","ly_do_dung":"da_tra_loi","so_goi_tool":1,"token":1687,"tra_loi":{"du_thong_tin":false,"noi_dung":"Không tìm thấy đơn DH-9999 nên chưa có số liệu để tính tổng tiền. Bạn kiểm tra lại mã đơn với khách, hoặc hỏi người phụ trách đơn hàng.","nguon":[]}}

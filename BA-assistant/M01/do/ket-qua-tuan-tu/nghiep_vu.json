@@ -1,0 +1,55 @@
+{
+ "ket_qua": [
+  {
+   "id": "BA1",
+   "noi_dung": "Người dùng liên quan: khách hàng không cần tài khoản, nhân viên kho, và Shop Mây là bên yêu cầu. Phạm vi: đặt hàng online trên website.",
+   "trich": "Khách xem hàng, thêm vào giỏ và đặt đơn trên website. Khách không cần tài khoản."
+  },
+  {
+   "id": "BA2",
+   "noi_dung": "Khách xem hàng, thêm vào giỏ và đặt đơn; sau khi đặt xong thấy mã đơn và nhận tin nhắn xác nhận.",
+   "trich": "Đặt xong, khách thấy mã đơn và nhận tin nhắn xác nhận."
+  },
+  {
+   "id": "BA3",
+   "noi_dung": "Khách nhập tên, số điện thoại, địa chỉ; trường nào thiếu thì được báo ngay ở trường đó.",
+   "trich": "Khách nhập tên, số điện thoại, địa chỉ. Thiếu trường nào thì báo ở trường đó."
+  },
+  {
+   "id": "BA4",
+   "noi_dung": "Khách chọn trả tiền mặt khi giao hoặc chuyển khoản.",
+   "trich": "Khách chọn trả tiền mặt khi giao hoặc chuyển khoản."
+  },
+  {
+   "id": "BA5",
+   "noi_dung": "Hệ thống giữ hàng trong giỏ 15 phút, quá hạn thì trả hàng về kho. Khi hết hàng thì không cho đặt và gợi ý sản phẩm tương tự.",
+   "trich": "Hàng trong giỏ được giữ 15 phút. Quá 15 phút thì hàng quay lại kho."
+  },
+  {
+   "id": "BA6",
+   "noi_dung": "Đơn chuyển khoản chỉ được gói khi tiền đã về.",
+   "trich": "Đơn chuyển khoản chỉ được gói khi tiền đã về"
+  },
+  {
+   "id": "BA7",
+   "noi_dung": "Đơn chuyển khoản tự huỷ nếu sau 24 giờ chưa thấy tiền.",
+   "trich": "Sau 24 giờ chưa thấy tiền thì đơn tự huỷ."
+  },
+  {
+   "id": "BA8",
+   "noi_dung": "Nhân viên kho thấy đơn mới ngay sau khi khách đặt.",
+   "trich": "Nhân viên kho thấy đơn mới ngay sau khi khách đặt."
+  }
+ ],
+ "cau_hoi": [
+  "Mốc bắt đầu tính 15 phút giữ hàng là lúc nào?",
+  "Việc tiền đã về được kiểm tra bằng cách nào, do hệ thống hay nhân viên?",
+  "24 giờ tính từ lúc đặt đơn hay từ mốc khác, và có báo khách khi đơn tự huỷ không?",
+  "Đơn tự huỷ thì hàng có quay lại kho không?",
+  "Tiền về muộn sau khi đơn đã huỷ thì xử lý thế nào?",
+  "Sản phẩm tương tự được chọn theo tiêu chí nào?",
+  "Tin nhắn xác nhận gửi qua kênh nào?",
+  "Nhân viên kho thấy đơn chuyển khoản ngay khi đặt hay chỉ sau khi tiền về?"
+ ],
+ "bi_loai": 0
+}

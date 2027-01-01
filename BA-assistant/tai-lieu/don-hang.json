@@ -1,0 +1,4 @@
+{
+  "DH-1024": { "khach": "thành viên Vàng", "hang": [{ "ten": "Áo khoác", "gia": 650000, "so_luong": 2 }, { "ten": "Khăn", "gia": 120000, "so_luong": 1 }] },
+  "DH-1025": { "khach": "thường", "hang": [{ "ten": "Giày", "gia": 890000, "so_luong": 1 }, { "ten": "Túi vải", "gia": null, "so_luong": 1 }] }
+}

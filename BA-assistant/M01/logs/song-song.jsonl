@@ -1,0 +1,14 @@
+{"run_id":"193a286a","t_ms":1,"event":"bat_dau","luc":"2027-01-01T03:37:38.618Z","ten":"M01","dau_vao":"song-song"}
+{"run_id":"193a286a","t_ms":2,"event":"trang_thai","agent":"nghiep_vu","tu":"Pending","den":"Running","lan_chay":1}
+{"run_id":"193a286a","t_ms":3,"event":"trang_thai","agent":"user_story","tu":"Pending","den":"Running","lan_chay":1}
+{"run_id":"193a286a","t_ms":4,"event":"trang_thai","agent":"test_case","tu":"Pending","den":"Running","lan_chay":1}
+{"run_id":"193a286a","t_ms":4,"event":"trang_thai","agent":"rui_ro","tu":"Pending","den":"Running","lan_chay":1}
+{"run_id":"193a286a","t_ms":8048,"event":"llm","vai":"nghiep_vu","attempt":1,"ok":true,"ms":8046,"tokens_used":829,"usd_used":0.005786}
+{"run_id":"193a286a","t_ms":8049,"event":"trang_thai","agent":"nghiep_vu","tu":"Running","den":"Completed","ms":8047}
+{"run_id":"193a286a","t_ms":8050,"event":"llm","vai":"user_story","attempt":1,"ok":true,"ms":8047,"tokens_used":1638,"usd_used":0.011484}
+{"run_id":"193a286a","t_ms":8050,"event":"trang_thai","agent":"user_story","tu":"Running","den":"Completed","ms":8047}
+{"run_id":"193a286a","t_ms":10063,"event":"llm","vai":"test_case","attempt":1,"ok":true,"ms":10059,"tokens_used":2568,"usd_used":0.018368}
+{"run_id":"193a286a","t_ms":10063,"event":"trang_thai","agent":"test_case","tu":"Running","den":"Completed","ms":10059}
+{"run_id":"193a286a","t_ms":11873,"event":"llm","vai":"rui_ro","attempt":1,"ok":true,"ms":11869,"tokens_used":3608,"usd_used":0.026376}
+{"run_id":"193a286a","t_ms":11874,"event":"trang_thai","agent":"rui_ro","tu":"Running","den":"Completed","ms":11870}
+{"run_id":"193a286a","t_ms":11875,"event":"ket_thuc","ca_luot_ms":11873,"token":3608,"trang_thai":{"nghiep_vu":"Completed","user_story":"Completed","test_case":"Completed","rui_ro":"Completed"}}

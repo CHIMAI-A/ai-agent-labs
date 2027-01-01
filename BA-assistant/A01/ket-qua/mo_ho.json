@@ -1,0 +1,28 @@
+{
+ "trang_thai": "dung",
+ "ly_do_dung": "cham_gioi_han_vong",
+ "can_ba": true,
+ "da_biet": {},
+ "con_thieu": [
+  "doi_tuong",
+  "pham_vi",
+  "quy_tac",
+  "xu_ly_loi",
+  "tieu_chi_xong"
+ ],
+ "so_vong": 5,
+ "cau_hoi_cho_ba": [
+  {
+   "muc": "doi_tuong",
+   "cau": "Một người chưa đăng ký tài khoản vào mua hàng, anh có cho họ trả tiền online không? (Có / Không / Chờ hỏi sếp)"
+  },
+  {
+   "muc": "pham_vi",
+   "cau": "Hiện khách hay muốn trả cho shop bằng cách nào nhất: thẻ ngân hàng, ví điện tử hay chuyển khoản?"
+  },
+  {
+   "muc": "tieu_chi_xong",
+   "cau": "Làm xong, anh thử mua một đơn thì cần thấy gì mới coi là ổn? Ví dụ: đơn báo 'đã thanh toán', anh nhận được tiền, khách nhận được tin xác nhận."
+  }
+ ]
+}

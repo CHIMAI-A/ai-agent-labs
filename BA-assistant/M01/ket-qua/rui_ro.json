@@ -1,0 +1,52 @@
+{
+ "ket_qua": [
+  {
+   "id": "RR1",
+   "noi_dung": "Khách bị mất hàng đã giữ khi thao tác chậm quá 15 phút. Khả năng: trung bình. Hậu quả: bỏ đơn giữa chừng. Giảm: đếm ngược thời gian giữ và báo rõ khi hàng hết hạn giữ.",
+   "trich": "Hàng trong giỏ được giữ 15 phút. Quá 15 phút thì hàng quay lại kho."
+  },
+  {
+   "id": "RR2",
+   "noi_dung": "Bán vượt tồn kho khi nhiều khách đặt cùng lúc món còn ít. Khả năng: trung bình. Hậu quả: phải huỷ đơn, mất uy tín. Giảm: kiểm và trừ tồn kho trong một thao tác duy nhất.",
+   "trich": "Hết hàng thì không cho đặt và gợi ý sản phẩm tương tự."
+  },
+  {
+   "id": "RR3",
+   "noi_dung": "Giữ hàng ảo bởi người không định mua, vì không cần tài khoản. Khả năng: thấp đến trung bình. Hậu quả: hàng báo hết trong khi chưa bán. Giảm: giới hạn số lượng giữ mỗi phiên.",
+   "trich": "Khách không cần tài khoản."
+  },
+  {
+   "id": "RR4",
+   "noi_dung": "Đơn đã trả tiền vẫn bị huỷ do tiền về chậm hoặc chưa được ghi nhận kịp. Khả năng: trung bình. Hậu quả: khiếu nại, hoàn tiền thủ công. Giảm: đối soát trước thời điểm huỷ và quy định xử lý tiền về muộn.",
+   "trich": "Sau 24 giờ chưa thấy tiền thì đơn tự huỷ."
+  },
+  {
+   "id": "RR5",
+   "noi_dung": "Ghi nhận tiền sai: thiếu số tiền hoặc không biết tiền thuộc đơn nào. Khả năng: trung bình. Hậu quả: gói nhầm đơn hoặc chậm giao. Giảm: gắn mã đơn vào nội dung chuyển khoản, kiểm số tiền trước khi cho gói.",
+   "trich": "Đơn chuyển khoản chỉ được gói khi tiền đã về."
+  },
+  {
+   "id": "RR6",
+   "noi_dung": "Từ chối nhận hàng hoặc đơn ảo với hình thức trả tiền mặt. Khả năng: trung bình. Hậu quả: mất phí giao và công đóng gói. Giảm: xác nhận đơn qua điện thoại trước khi giao.",
+   "trich": "Khách chọn trả tiền mặt khi giao hoặc chuyển khoản."
+  },
+  {
+   "id": "RR7",
+   "noi_dung": "Thông tin giao hàng sai định dạng nhưng không bị chặn vì chỉ kiểm trường trống. Khả năng: trung bình. Hậu quả: không liên lạc hoặc giao được. Giảm: kiểm định dạng số điện thoại và cho khách xem lại trước khi đặt.",
+   "trich": "Khách nhập tên, số điện thoại, địa chỉ. Thiếu trường nào thì báo ở trường đó."
+  },
+  {
+   "id": "RR8",
+   "noi_dung": "Tin nhắn xác nhận không tới, khách không còn mã đơn. Khả năng: trung bình. Hậu quả: đặt trùng, tăng việc hỗ trợ. Giảm: gửi lại khi lỗi và có cách tra đơn không cần tài khoản.",
+   "trich": "Đặt xong, khách thấy mã đơn và nhận tin nhắn xác nhận."
+  }
+ ],
+ "cau_hoi": [
+  "Mốc bắt đầu tính 15 phút giữ hàng là lúc nào?",
+  "Hàng của đơn chuyển khoản chờ tiền được giữ bao lâu?",
+  "Ai xác nhận tiền đã về và bằng cách nào?",
+  "Khi đơn bị huỷ mà tiền về sau đó thì làm gì?",
+  "Khách có được huỷ đơn không, bằng cách nào?"
+ ],
+ "bi_loai": 0
+}

@@ -1,0 +1,10 @@
+{"run_id":"97779c91","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:38:31.758Z","ten":"A08","dau_vao":"Đơn DH-1024 có những mặt hàng nào?"}
+{"run_id":"97779c91","t_ms":0,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":334,"usd_used":0.000844}
+{"run_id":"97779c91","t_ms":0,"event":"quyet_dinh","ly_do":"giả","goi":{"tool":"lay_don_hang","tham_so":{"ma":"DH-1024"}}}
+{"run_id":"97779c91","t_ms":0,"event":"tool","tool":"lay_don_hang","tham_so":{"ma":"DH-1024"},"lan":1,"ok":true,"ms":0}
+{"run_id":"97779c91","t_ms":0,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":716,"usd_used":0.001784}
+{"run_id":"97779c91","t_ms":0,"event":"quyet_dinh","ly_do":"giả","goi":{"tool":"lay_don_hang","tham_so":{"ma":"DH-1024"}}}
+{"run_id":"97779c91","t_ms":0,"event":"tool","tool":"lay_don_hang","tham_so":{"ma":"DH-1024"},"lan":1,"ok":true,"ms":0}
+{"run_id":"97779c91","t_ms":0,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":1145,"usd_used":0.002818}
+{"run_id":"97779c91","t_ms":0,"event":"quyet_dinh","ly_do":"giả","goi":{"tool":"lay_don_hang","tham_so":{"ma":"DH-1024"}}}
+{"run_id":"97779c91","t_ms":0,"event":"ket_thuc","ly_do_dung":"khong_tien_trien","so_goi_tool":3,"token":1145}

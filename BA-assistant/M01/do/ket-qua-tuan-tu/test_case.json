@@ -1,0 +1,48 @@
+{
+ "ket_qua": [
+  {
+   "id": "TS1",
+   "noi_dung": "Đặt đơn thành công với tiền mặt. Bước: vào website không đăng nhập, xem hàng, thêm vào giỏ, nhập tên, số điện thoại, địa chỉ, chọn trả tiền mặt khi giao, đặt đơn. Dữ liệu: sản phẩm còn hàng, thông tin khách đầy đủ. Mong đợi: đơn được tạo, khách thấy mã đơn và nhận tin nhắn xác nhận.",
+   "trich": "Khách không cần tài khoản."
+  },
+  {
+   "id": "TS2",
+   "noi_dung": "Ca lỗi thiếu trường. Bước: đặt đơn ba lượt, mỗi lượt bỏ trống một trường. Dữ liệu: lượt 1 thiếu tên, lượt 2 thiếu số điện thoại, lượt 3 thiếu địa chỉ. Mong đợi: không tạo đơn; thông báo hiện ở đúng trường bị thiếu.",
+   "trich": "Thiếu trường nào thì báo ở trường đó."
+  },
+  {
+   "id": "TS3",
+   "noi_dung": "Ca lỗi hết hàng. Bước: chọn sản phẩm hết hàng, thử thêm vào giỏ và đặt đơn. Dữ liệu: sản phẩm hết hàng. Mong đợi: không cho đặt và gợi ý sản phẩm tương tự.",
+   "trich": "Hết hàng thì không cho đặt và gợi ý sản phẩm tương tự."
+  },
+  {
+   "id": "TS4",
+   "noi_dung": "Ca quá hạn giữ hàng. Bước: thêm sản phẩm vào giỏ, không đặt đơn, chờ quá 15 phút, kiểm tra kho. Dữ liệu: sản phẩm còn hàng. Mong đợi: hàng quay lại kho.",
+   "trich": "Quá 15 phút thì hàng quay lại kho."
+  },
+  {
+   "id": "TS5",
+   "noi_dung": "Đơn chuyển khoản, tiền về. Bước: đặt đơn chọn chuyển khoản, kiểm tra đơn trước khi tiền về, ghi nhận tiền về, kiểm tra lại. Dữ liệu: đơn hợp lệ trả bằng chuyển khoản. Mong đợi: chưa có tiền thì không được gói; tiền về thì được gói.",
+   "trich": "Đơn chuyển khoản chỉ được gói khi tiền đã về."
+  },
+  {
+   "id": "TS6",
+   "noi_dung": "Ca lỗi chuyển khoản quá hạn. Bước: đặt đơn chuyển khoản, không ghi nhận tiền, chờ quá 24 giờ, kiểm tra đơn. Dữ liệu: đơn hợp lệ trả bằng chuyển khoản. Mong đợi: đơn tự huỷ.",
+   "trich": "Sau 24 giờ chưa thấy tiền thì đơn tự huỷ."
+  },
+  {
+   "id": "TS7",
+   "noi_dung": "Kho thấy đơn mới. Bước: nhân viên kho mở màn hình đơn, khách đặt một đơn, kiểm tra màn hình kho. Dữ liệu: đơn hợp lệ. Mong đợi: đơn mới hiện ngay sau khi khách đặt.",
+   "trich": "Nhân viên kho thấy đơn mới ngay sau khi khách đặt."
+  }
+ ],
+ "cau_hoi": [
+  "Mốc 15 phút bắt đầu tính từ lúc nào? Khách đang nhập thông tin mà hết hạn thì xử lý ra sao?",
+  "Đơn chuyển khoản tự huỷ thì hàng có quay lại kho và khách có nhận tin báo không?",
+  "Tiền về được xác nhận bằng cách nào và ai xác nhận?",
+  "Tiền về sau khi đơn đã huỷ thì xử lý thế nào?",
+  "Số điện thoại, địa chỉ có yêu cầu định dạng không?",
+  "'Ngay' khi kho thấy đơn mới có ngưỡng thời gian cụ thể nào không?"
+ ],
+ "bi_loai": 0
+}

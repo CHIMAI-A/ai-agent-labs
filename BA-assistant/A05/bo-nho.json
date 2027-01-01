@@ -1,0 +1,24 @@
+{
+ "shop-may": {
+  "phi_giao_noi_thanh": {
+   "gia_tri": "25.000 đồng",
+   "trang_thai": "da_xac_nhan",
+   "trich": "Đổi lại nhé: phí giao hàng nội thành là 25.000 đồng, sếp duyệt rồi.",
+   "tin": "T4",
+   "gia_tri_cu": [
+    {
+     "gia_tri": "20.000 đồng",
+     "trang_thai": "da_thay_doi",
+     "tin": "T1"
+    }
+   ]
+  },
+  "mien_phi_giao_hang": {
+   "gia_tri": "Miễn phí giao cho đơn từ 500.000 đồng",
+   "trang_thai": "chua_xac_nhan",
+   "trich": "Chắc là sẽ miễn phí giao cho đơn từ 500.000 đồng, để tôi hỏi lại sếp.",
+   "tin": "T2",
+   "gia_tri_cu": []
+  }
+ }
+}

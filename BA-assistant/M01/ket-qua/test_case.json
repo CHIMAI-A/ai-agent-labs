@@ -1,0 +1,43 @@
+{
+ "ket_qua": [
+  {
+   "id": "TS1",
+   "noi_dung": "Đặt đơn tiền mặt thành công. Bước: không đăng nhập, thêm hàng vào giỏ, nhập đủ thông tin, chọn trả tiền mặt khi giao, đặt đơn. Dữ liệu: sản phẩm còn hàng; tên, số điện thoại, địa chỉ mẫu. Mong đợi: khách thấy mã đơn, nhận tin nhắn xác nhận, nhân viên kho thấy đơn mới ngay.",
+   "trich": "Nhân viên kho thấy đơn mới ngay sau khi khách đặt."
+  },
+  {
+   "id": "TS2",
+   "noi_dung": "Ca lỗi thiếu thông tin. Bước: đặt đơn khi lần lượt bỏ trống tên, số điện thoại, địa chỉ, rồi bỏ trống cả ba. Dữ liệu: giỏ có sản phẩm còn hàng. Mong đợi: không tạo đơn; mỗi trường thiếu được báo ngay ở trường đó.",
+   "trich": "Thiếu trường nào thì báo ở trường đó."
+  },
+  {
+   "id": "TS3",
+   "noi_dung": "Ca lỗi hết hàng. Bước: chọn sản phẩm đã hết hàng và thử đặt. Dữ liệu: sản phẩm không còn hàng. Mong đợi: không cho đặt; có gợi ý sản phẩm tương tự.",
+   "trich": "Hết hàng thì không cho đặt và gợi ý sản phẩm tương tự."
+  },
+  {
+   "id": "TS4",
+   "noi_dung": "Giữ hàng trong và ngoài hạn. Bước: thêm hàng vào giỏ, kiểm tra kho khi chưa quá 15 phút, chờ quá 15 phút rồi kiểm tra lại. Dữ liệu: sản phẩm còn hàng, không đặt đơn. Mong đợi: trong hạn hàng được giữ; quá hạn hàng quay lại kho.",
+   "trich": "Hàng trong giỏ được giữ 15 phút. Quá 15 phút thì hàng quay lại kho."
+  },
+  {
+   "id": "TS5",
+   "noi_dung": "Đơn chuyển khoản đã nhận tiền. Bước: đặt đơn chọn chuyển khoản, thử gói trước khi tiền về, ghi nhận tiền về, thử gói lại. Dữ liệu: đơn hợp lệ trả bằng chuyển khoản. Mong đợi: trước khi tiền về không gói được; sau đó gói được.",
+   "trich": "Đơn chuyển khoản chỉ được gói khi tiền đã về."
+  },
+  {
+   "id": "TS6",
+   "noi_dung": "Ca lỗi chưa thấy tiền. Bước: đặt đơn chuyển khoản, để quá 24 giờ không có tiền, kiểm tra đơn. Dữ liệu: đơn hợp lệ trả bằng chuyển khoản. Mong đợi: đơn tự huỷ và không được gói.",
+   "trich": "Sau 24 giờ chưa thấy tiền thì đơn tự huỷ."
+  }
+ ],
+ "cau_hoi": [
+  "15 phút giữ hàng tính từ thời điểm nào? Đặt đơn sau khi hết hạn mà hàng vẫn còn thì có được không?",
+  "Đơn tự huỷ sau 24 giờ thì hàng và khách được xử lý thế nào?",
+  "Ai hoặc hệ thống nào xác nhận tiền đã về?",
+  "Tiền về muộn sau khi đơn đã huỷ thì có hoàn lại không?",
+  "Khách không có tài khoản thì xem lại mã đơn bằng cách nào?",
+  "Số điện thoại có quy tắc kiểm tra định dạng không?"
+ ],
+ "bi_loai": 0
+}

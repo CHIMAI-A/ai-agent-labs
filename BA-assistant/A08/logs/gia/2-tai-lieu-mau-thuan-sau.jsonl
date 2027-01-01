@@ -1,0 +1,11 @@
+{"run_id":"32b2a2ad","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:38:31.755Z","ten":"A08","dau_vao":"Khách được đổi trả trong mấy ngày?"}
+{"run_id":"32b2a2ad","t_ms":0,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":337,"usd_used":0.000874}
+{"run_id":"32b2a2ad","t_ms":0,"event":"quyet_dinh","ly_do":"giả","goi":{"tool":"tra_tai_lieu","tham_so":{"cau":"đổi trả mấy ngày"}}}
+{"run_id":"32b2a2ad","t_ms":1,"event":"tool","tool":"tra_tai_lieu","tham_so":{"cau":"đổi trả mấy ngày"},"lan":1,"ok":true,"ms":1}
+{"run_id":"32b2a2ad","t_ms":1,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":852,"usd_used":0.002192}
+{"run_id":"32b2a2ad","t_ms":1,"event":"quyet_dinh","ly_do":"giả"}
+{"run_id":"32b2a2ad","t_ms":1,"event":"tu_choi_cau_tra_loi","khong_co_trong_tool":["nguồn shop-may/doi-tra-2026-03#1","số 7"]}
+{"run_id":"32b2a2ad","t_ms":1,"event":"llm","vai":"tool","attempt":1,"ok":true,"ms":0,"tokens_used":1407,"usd_used":0.00359}
+{"run_id":"32b2a2ad","t_ms":1,"event":"quyet_dinh","ly_do":"giả"}
+{"run_id":"32b2a2ad","t_ms":1,"event":"tu_choi_cau_tra_loi","khong_co_trong_tool":["nguồn shop-may/doi-tra-2026-03#1","số 7"]}
+{"run_id":"32b2a2ad","t_ms":1,"event":"ket_thuc","ly_do_dung":"khong_co_can_cu","so_goi_tool":1,"token":1407}

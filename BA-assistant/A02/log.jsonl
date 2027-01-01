@@ -1,0 +1,36 @@
+{"run_id":"0924f489","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:35:04.452Z","ten":"A02","dau_vao":"--tat-sau user_flow"}
+{"run_id":"0924f489","t_ms":1,"event":"tao_ke_hoach","trang_thai":{"stakeholder":"Pending","business_rules":"Pending","user_flow":"Pending","user_story":"Pending","acceptance_criteria":"Pending"}}
+{"run_id":"0924f489","t_ms":1,"event":"trang_thai","buoc":"stakeholder","tu":"Pending","den":"In Progress"}
+{"run_id":"0924f489","t_ms":4032,"event":"llm","vai":"ke_hoach","attempt":1,"ok":true,"ms":4031,"tokens_used":387,"usd_used":0.00187}
+{"run_id":"0924f489","t_ms":4033,"event":"trang_thai","buoc":"stakeholder","tu":"In Progress","den":"Done"}
+{"run_id":"0924f489","t_ms":4034,"event":"trang_thai","buoc":"business_rules","tu":"Pending","den":"In Progress"}
+{"run_id":"0924f489","t_ms":6854,"event":"llm","vai":"ke_hoach","attempt":1,"ok":true,"ms":2820,"tokens_used":695,"usd_used":0.00283}
+{"run_id":"0924f489","t_ms":6855,"event":"trang_thai","buoc":"business_rules","tu":"In Progress","den":"Blocked","cau_hoi":"Quy tắc huỷ đơn của Shop Mây là gì: ai được huỷ, huỷ được đến bước nào của đơn, và nếu khách đã chuyển khoản mà đơn bị huỷ thì xử lý tiền ra sao?"}
+{"run_id":"0924f489","t_ms":6855,"event":"trang_thai","buoc":"user_flow","tu":"Pending","den":"In Progress"}
+{"run_id":"0924f489","t_ms":10881,"event":"llm","vai":"ke_hoach","attempt":1,"ok":true,"ms":4026,"tokens_used":1252,"usd_used":0.005096}
+{"run_id":"0924f489","t_ms":10881,"event":"bi_tat_dot_ngot","buoc":"user_flow","chua_luu":true}
+{"run_id":"e841b42e","t_ms":0,"event":"bat_dau","luc":"2027-01-01T03:35:15.381Z","ten":"A02","dau_vao":"chạy"}
+{"run_id":"e841b42e","t_ms":1,"event":"khoi_phuc","trang_thai":{"stakeholder":"Done","business_rules":"Blocked","user_flow":"In Progress","user_story":"Pending","acceptance_criteria":"Pending"}}
+{"run_id":"e841b42e","t_ms":1,"event":"bo_qua","buoc":"stakeholder","vi":"đã Done"}
+{"run_id":"e841b42e","t_ms":1,"event":"bo_qua","buoc":"business_rules","vi":"đang Blocked"}
+{"run_id":"e841b42e","t_ms":1,"event":"trang_thai","buoc":"user_flow","tu":"In Progress","den":"In Progress"}
+{"run_id":"e841b42e","t_ms":4197,"event":"llm","vai":"ke_hoach","attempt":1,"ok":true,"ms":4196,"tokens_used":572,"usd_used":0.002416}
+{"run_id":"e841b42e","t_ms":4198,"event":"trang_thai","buoc":"user_flow","tu":"In Progress","den":"Done"}
+{"run_id":"e841b42e","t_ms":4198,"event":"bo_qua","buoc":"user_story","vi":"chờ business_rules"}
+{"run_id":"e841b42e","t_ms":4198,"event":"bo_qua","buoc":"acceptance_criteria","vi":"chờ business_rules, user_story"}
+{"run_id":"e841b42e","t_ms":4198,"event":"ket_thuc","xong":2,"tong":5,"token":572}
+{"run_id":"c0038169","t_ms":1,"event":"bat_dau","luc":"2027-01-01T03:35:19.621Z","ten":"A02","dau_vao":"--tra-loi business_rules=Khách được tự huỷ đơn trong 60 phút sau khi đặt. Sau đó phải gọi cửa hàng. Đơn đã đóng gói thì không huỷ được."}
+{"run_id":"c0038169","t_ms":1,"event":"khoi_phuc","trang_thai":{"stakeholder":"Done","business_rules":"Blocked","user_flow":"Done","user_story":"Pending","acceptance_criteria":"Pending"}}
+{"run_id":"c0038169","t_ms":1,"event":"trang_thai","buoc":"business_rules","tu":"Blocked","den":"Pending"}
+{"run_id":"c0038169","t_ms":1,"event":"bo_qua","buoc":"stakeholder","vi":"đã Done"}
+{"run_id":"c0038169","t_ms":2,"event":"trang_thai","buoc":"business_rules","tu":"Pending","den":"In Progress"}
+{"run_id":"c0038169","t_ms":4032,"event":"llm","vai":"ke_hoach","attempt":1,"ok":true,"ms":4030,"tokens_used":503,"usd_used":0.002254}
+{"run_id":"c0038169","t_ms":4033,"event":"trang_thai","buoc":"business_rules","tu":"In Progress","den":"Done"}
+{"run_id":"c0038169","t_ms":4033,"event":"bo_qua","buoc":"user_flow","vi":"đã Done"}
+{"run_id":"c0038169","t_ms":4033,"event":"trang_thai","buoc":"user_story","tu":"Pending","den":"In Progress"}
+{"run_id":"c0038169","t_ms":8463,"event":"llm","vai":"ke_hoach","attempt":1,"ok":true,"ms":4429,"tokens_used":1640,"usd_used":0.006184}
+{"run_id":"c0038169","t_ms":8464,"event":"trang_thai","buoc":"user_story","tu":"In Progress","den":"Done"}
+{"run_id":"c0038169","t_ms":8465,"event":"trang_thai","buoc":"acceptance_criteria","tu":"Pending","den":"In Progress"}
+{"run_id":"c0038169","t_ms":13498,"event":"llm","vai":"ke_hoach","attempt":1,"ok":true,"ms":5033,"tokens_used":2700,"usd_used":0.010416}
+{"run_id":"c0038169","t_ms":13499,"event":"trang_thai","buoc":"acceptance_criteria","tu":"In Progress","den":"Done"}
+{"run_id":"c0038169","t_ms":13499,"event":"ket_thuc","xong":5,"tong":5,"token":2700}

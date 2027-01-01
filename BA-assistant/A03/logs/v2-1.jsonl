@@ -1,0 +1,20 @@
+{"run_id":"98df61d3","t_ms":1,"event":"bat_dau","luc":"2027-01-01T03:37:30.038Z","ten":"A03","dau_vao":"v2, lượt 1, 18 ca"}
+{"run_id":"98df61d3","t_ms":27350,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27348,"tokens_used":483,"usd_used":0.002342}
+{"run_id":"98df61d3","t_ms":27350,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27347,"tokens_used":901,"usd_used":0.004122}
+{"run_id":"98df61d3","t_ms":27552,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27549,"tokens_used":1335,"usd_used":0.00603}
+{"run_id":"98df61d3","t_ms":27552,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27549,"tokens_used":1683,"usd_used":0.007454}
+{"run_id":"98df61d3","t_ms":27552,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27548,"tokens_used":2024,"usd_used":0.008792}
+{"run_id":"98df61d3","t_ms":27552,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27548,"tokens_used":2363,"usd_used":0.010126}
+{"run_id":"98df61d3","t_ms":27552,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27548,"tokens_used":2742,"usd_used":0.011628}
+{"run_id":"98df61d3","t_ms":27552,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27548,"tokens_used":3096,"usd_used":0.012944}
+{"run_id":"98df61d3","t_ms":27552,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27548,"tokens_used":3487,"usd_used":0.014606}
+{"run_id":"98df61d3","t_ms":27552,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27547,"tokens_used":3782,"usd_used":0.0155}
+{"run_id":"98df61d3","t_ms":27753,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27748,"tokens_used":4078,"usd_used":0.016396}
+{"run_id":"98df61d3","t_ms":27753,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27748,"tokens_used":4474,"usd_used":0.01802}
+{"run_id":"98df61d3","t_ms":27754,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27749,"tokens_used":4839,"usd_used":0.01923}
+{"run_id":"98df61d3","t_ms":27754,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27748,"tokens_used":5231,"usd_used":0.020734}
+{"run_id":"98df61d3","t_ms":27754,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27748,"tokens_used":5630,"usd_used":0.022212}
+{"run_id":"98df61d3","t_ms":27754,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27748,"tokens_used":5994,"usd_used":0.023396}
+{"run_id":"98df61d3","t_ms":27754,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27747,"tokens_used":6363,"usd_used":0.024638}
+{"run_id":"98df61d3","t_ms":27808,"event":"llm","vai":"eval","attempt":1,"ok":true,"ms":27801,"tokens_used":6771,"usd_used":0.026374}
+{"run_id":"98df61d3","t_ms":27809,"event":"ket_thuc","token":6771}
