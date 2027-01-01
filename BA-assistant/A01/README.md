@@ -32,6 +32,6 @@ Năm mục phải có: ai dùng, phạm vi, quy tắc, xử lý lỗi, tiêu ch�
 | `het_thoi_gian` | Quá 30 phút | Chuyển BA, giữ phần đã biết |
 | `loi_model` | Model lỗi sau khi đã thử lại | Chuyển BA, kèm mã lỗi |
 
-Hai lý do đầu có log thật. `het_ngan_sach` mới kiểm bằng test. `het_thoi_gian` và `loi_model` chưa thử.
+Hai lý do đầu có log thật. Ba lý do còn lại kiểm bằng test với model giả, trong [ba.test.js](../ba.test.js).
 
 Chạy lại: `node A01/chay.js ro`, `node A01/chay.js mo_ho`.

@@ -33,6 +33,14 @@ test('A01: hết ngân sách token thì dừng, không báo là xong', async () 
   const r = await thuThap('x'.repeat(50), { mt: MT([hoi('quy_tac')], { tong: 3200 }), hoiKhach: async () => 'a' });
   assert.equal(r.ly_do_dung, 'het_ngan_sach');
 });
+test('A01: hết thời gian hoặc model lỗi thì dừng với lý do riêng, giữ phần đã biết', async () => {
+  const biet = { ...hoi('quy_tac'), thong_tin: [{ muc: 'doi_tuong', gia_tri: 'x', trich: 'khách mua hàng' }] };
+  const cham = async () => { await new Promise((r) => setTimeout(r, 30)); return 'tuỳ em'; };
+  const r1 = await thuThap('khách mua hàng trả online', { mt: MT([biet]), hoiKhach: cham, hanMs: 20 });
+  assert.deepEqual([r1.ly_do_dung, r1.can_ba, Object.keys(r1.da_biet)], ['het_thoi_gian', true, ['doi_tuong']]);
+  const r2 = await thuThap('x', { mt: MT(gayLoi(null, 'thu_thap')), hoiKhach: cham });
+  assert.deepEqual([r2.ly_do_dung, r2.loi, r2.can_ba], ['loi_model', 'HTTP_503', true]);
+});
 test('A02: tắt giữa chừng rồi chạy tiếp, bước Done không chạy lại', async () => {
   const f = join(tam(), 't.json'); const d = { ket_qua: [{ id: '1', noi_dung: 'x' }], thieu: null };
   await chayKeHoach(f, { mt: MT([d]), yeuCau: 'x', tatSau: 'user_flow', tat: () => {} });
