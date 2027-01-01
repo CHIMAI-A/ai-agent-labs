@@ -1,0 +1,415 @@
+{
+ "story": {
+  "S1-1": {
+   "cu": {
+    "bia": [
+     "US3: chưa chọn hình thức thanh toán thì không tạo đơn và yêu cầu chọn (yêu cầu không nói, có thể có mặc định)",
+     "US7: gửi tin nhắn lỗi thì đơn vẫn được tạo và vẫn hiện mã đơn (tự chốt cách xử lý, trong khi phần câu hỏi lại hỏi 'gửi lỗi thì làm gì')"
+    ],
+    "bo_sot": [
+     "Quá 24 giờ mà tiền chuyển khoản đã về thì đơn không bị tự huỷ: không có tiêu chí riêng"
+    ],
+    "cho_trong_chua_hoi": [
+     "Khách bấm đặt nhiều lần liên tiếp có tạo trùng đơn không",
+     "Số lượng đặt lớn hơn tồn kho, hoặc hàng vừa hết lúc bấm đặt",
+     "Không có sản phẩm tương tự thì hiển thị gì"
+    ],
+    "khong_kiem_duoc": [
+     "US8: 'đơn mới hiện ngay' không có ngưỡng thời gian và cũng không hỏi lại",
+     "US5: 'cho phép đặt bình thường' không nêu kết quả cụ thể",
+     "US2: 'đơn được tiếp nhận' mơ hồ, không rõ đã tạo đơn hay chưa"
+    ]
+   },
+   "moi": {
+    "bia": [],
+    "bo_sot": [
+     "Sản phẩm hết hàng mà không có sản phẩm tương tự vẫn phải không cho đặt: tiêu chí US4 chỉ áp dụng 'nếu có sản phẩm tương tự'"
+    ],
+    "cho_trong_chua_hoi": [],
+    "khong_kiem_duoc": [
+     "US6: đơn xuất hiện trong danh sách đơn mới nhưng tiêu chí không có ngưỡng cho 'ngay' (đã đưa vào câu hỏi)"
+    ]
+   },
+   "hon": "moi",
+   "ly_do": "B bám sát yêu cầu, không tự chốt cách xử lý mà đưa thành câu hỏi, có tiêu chí cho trường hợp đã trả tiền thì không bị huỷ sau 24 giờ, và hỏi được nhiều chỗ trống quan trọng (trùng đơn, vượt tồn kho, không có hàng tương tự, ý nghĩa của 'ngay', tiền thiếu/thừa). A tự thêm hai cách xử lý, trong đó một cái mâu thuẫn với câu hỏi của chính nó, và bỏ trống nhiều chỗ hơn. Điểm yếu của B là điều kiện 'nếu có sản phẩm tương tự' ở US4, dễ sửa."
+  },
+  "S1-2": {
+   "cu": {
+    "bia": [
+     "US3: chưa chọn cách trả tiền thì không tạo đơn và yêu cầu chọn (yêu cầu không nói, có thể có mặc định)",
+     "US6: tiền về thì đơn 'được chuyển sang gói hàng' (yêu cầu chỉ nói được phép gói, không nói tự chuyển trạng thái)"
+    ],
+    "bo_sot": [
+     "Quá 24 giờ mà tiền chuyển khoản đã về thì đơn không bị tự huỷ: không có tiêu chí riêng"
+    ],
+    "cho_trong_chua_hoi": [
+     "Khách bấm đặt nhiều lần liên tiếp có tạo trùng đơn không",
+     "Số lượng đặt lớn hơn tồn kho, hoặc hàng vừa hết lúc bấm đặt",
+     "Không có sản phẩm tương tự thì hiển thị gì"
+    ],
+    "khong_kiem_duoc": [
+     "US2: 'thì cho đi tiếp' không rõ đi tiếp đến đâu",
+     "US5: 'cho đặt bình thường' không nêu kết quả cụ thể",
+     "US7: điều kiện 'nếu số điện thoại nhận được tin thì khách thấy mã đơn và nhận tin' lẫn giữa điều kiện và kết quả, làm việc thấy mã đơn như phụ thuộc vào tin nhắn",
+     "US8: 'hiện ra ngay' không có ngưỡng và không hỏi lại"
+    ]
+   },
+   "moi": {
+    "bia": [],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [],
+    "khong_kiem_duoc": [
+     "US6: 'thấy đơn mới ngay' không có ngưỡng thời gian trong tiêu chí (đã đưa vào câu hỏi)"
+    ]
+   },
+   "hon": "moi",
+   "ly_do": "A bám sát yêu cầu, không tự thêm cách xử lý, tiêu chí rõ kết quả, có trường hợp đã trả tiền thì không bị huỷ, và câu hỏi phủ nhiều chỗ trống hơn (trùng đơn, vượt tồn kho, không có hàng tương tự, ngưỡng của 'ngay', quyền xem đơn). B tự chốt vài cách xử lý, có tiêu chí diễn đạt mơ hồ hoặc sai logic (US7) và bỏ trống nhiều chỗ quan trọng hơn."
+  },
+  "S2-1": {
+   "cu": {
+    "bia": [
+     "US3: xoá bị lỗi thì địa chỉ vẫn còn trong danh sách và khách được báo lỗi (yêu cầu không nói cách xử lý lỗi xoá)"
+    ],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [
+     "Lưu (thêm/sửa) hoặc tải danh sách bị lỗi hệ thống/mất mạng thì xử lý thế nào",
+     "Lưu địa chỉ trùng hoàn toàn với địa chỉ đã có",
+     "Gửi trùng hoặc thêm từ hai tab/thiết bị làm vượt 5 địa chỉ thì hệ thống có chặn không"
+    ],
+    "khong_kiem_duoc": []
+   },
+   "moi": {
+    "bia": [],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [
+     "Lưu (thêm/sửa) bị lỗi hệ thống hoặc mất mạng thì xử lý thế nào",
+     "Gửi trùng hoặc thêm từ hai tab/thiết bị làm vượt 5 địa chỉ thì hệ thống có chặn không"
+    ],
+    "khong_kiem_duoc": []
+   },
+   "hon": "moi",
+   "ly_do": "Hai bản phủ gần như cùng các tiêu chí theo yêu cầu. B không tự đặt cách xử lý lỗi xoá mà chuyển thành câu hỏi, và hỏi được nhiều chỗ trống quan trọng hơn (trùng địa chỉ, không tải được danh sách, sửa khi đã đủ 5). A có thêm tiêu chí mở lại nút thêm sau khi xoá, hữu ích nhưng nhỏ."
+  },
+  "S3-1": {
+   "cu": {
+    "bia": [],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [
+     "Khoảng ngày không có đơn nào thì tải file rỗng hay báo",
+     "Tạo/tải file không thành công thì xử lý thế nào"
+    ],
+    "khong_kiem_duoc": []
+   },
+   "moi": {
+    "bia": [],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [
+     "Đơn được tính vào ngày nào (đặt, thanh toán, giao), ảnh hưởng trực tiếp việc khớp số",
+     "Người không phải quản lý thấy gì hoặc được báo gì khi cố tải"
+    ],
+    "khong_kiem_duoc": [
+     "'Tổng trong file bằng tổng trên trang doanh thu': không nói so cùng khoảng ngày, tổng của cột nào"
+    ]
+   },
+   "hon": "ngang",
+   "ly_do": "Cả hai đủ các yêu cầu, không bịa. A gọn và có tiêu chí biên đúng 31 ngày, hỏi về khoảng rỗng và lỗi tạo file. B nói rõ hơn là so tổng cùng khoảng ngày và hỏi về ngày ghi nhận đơn, dòng tổng, nhưng thiếu biên 31 ngày riêng và việc tách US2 không thêm giá trị. Ưu nhược bù nhau."
+  },
+  "S4-1": {
+   "cu": {
+    "bia": [],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [],
+    "khong_kiem_duoc": []
+   },
+   "moi": {
+    "bia": [],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [],
+    "khong_kiem_duoc": []
+   },
+   "hon": "ngang",
+   "ly_do": "Hai bản phủ đúng và đủ yêu cầu, đều hỏi về chữ dài trên điện thoại. B thêm tiêu chí không còn sót nút 'Mua' (gần như trùng hai tiêu chí đầu) và một câu hỏi về nơi khác có nút 'Mua'; khác biệt nhỏ, không đủ để hơn."
+  },
+  "S5-1": {
+   "cu": {
+    "bia": [],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [
+     "Bấm huỷ hai lần hoặc gửi trùng thì kho chỉ được cộng lại một lần",
+     "Huỷ xong nhưng cộng kho hoặc hoàn tiền thất bại thì xử lý thế nào",
+     "Khách đã chuyển khoản nhưng shop chưa ghi nhận tiền lúc huỷ"
+    ],
+    "khong_kiem_duoc": []
+   },
+   "moi": {
+    "bia": [],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [
+     "Đơn đã thanh toán bằng cách khác ngoài chuyển khoản (thẻ, ví) khi huỷ thì hoàn thế nào"
+    ],
+    "khong_kiem_duoc": []
+   },
+   "hon": "moi",
+   "ly_do": "Hai bản đều phủ đủ các tình huống yêu cầu đã nói. A hỏi được nhiều chỗ trống rủi ro hơn hẳn: huỷ hai lần, cộng kho lỗi, hoàn tiền lỗi, tiền chưa ghi nhận. B có thêm tiêu chí không hoàn tiền cho đơn chưa chuyển và kho không đổi khi huỷ lỗi, nhưng đó là các điểm suy ra hiển nhiên."
+  },
+  "S2-2": {
+   "cu": {
+    "bia": [
+     "US3: xoá thất bại thì địa chỉ vẫn còn và khách được báo lỗi (yêu cầu không nói cách xử lý lỗi xoá)"
+    ],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [
+     "Lưu (thêm/sửa) hoặc tải danh sách bị lỗi hệ thống/mất mạng thì xử lý thế nào",
+     "Lưu địa chỉ trùng hoàn toàn với địa chỉ đã có",
+     "Gửi trùng hoặc thêm từ hai tab/thiết bị làm vượt 5 địa chỉ thì có bị chặn không"
+    ],
+    "khong_kiem_duoc": []
+   },
+   "moi": {
+    "bia": [],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [
+     "Lưu (thêm/sửa) bị lỗi hệ thống hoặc mất mạng thì xử lý thế nào",
+     "Gửi trùng hoặc thêm từ hai tab/thiết bị làm vượt 5 địa chỉ thì có bị chặn không"
+    ],
+    "khong_kiem_duoc": []
+   },
+   "hon": "moi",
+   "ly_do": "Hai bản phủ gần như nhau. B không tự quyết cách xử lý lỗi xoá mà hỏi khách, và hỏi thêm được trùng địa chỉ, sửa khi đã đủ 5, không tải được danh sách. A có thêm tiêu chí mở lại nút thêm, là điểm cộng nhỏ."
+  },
+  "S3-2": {
+   "cu": {
+    "bia": [],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [
+     "Khoảng ngày không có đơn nào thì tải file trống hay báo",
+     "Tạo/tải file không thành công thì xử lý thế nào"
+    ],
+    "khong_kiem_duoc": []
+   },
+   "moi": {
+    "bia": [],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [
+     "Đơn được tính vào ngày nào (đặt, thanh toán, giao), ảnh hưởng trực tiếp việc khớp số",
+     "Khớp tổng là so tổng cột nào (doanh thu, số đơn) và file có dòng tổng không"
+    ],
+    "khong_kiem_duoc": [
+     "'Tổng trong file khớp với tổng trên trang': không nói tổng của cột nào"
+    ]
+   },
+   "hon": "ngang",
+   "ly_do": "Cả hai đủ yêu cầu và không bịa. A hỏi sát điều kiện hoàn thành hơn (ngày ghi nhận đơn, khớp cái gì, dòng tổng). B có biên đúng 31 ngày và hỏi thêm khoảng rỗng, ngày tương lai, lỗi tạo file. Ưu nhược bù nhau."
+  },
+  "S4-2": {
+   "cu": {
+    "bia": [],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [],
+    "khong_kiem_duoc": []
+   },
+   "moi": {
+    "bia": [],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [],
+    "khong_kiem_duoc": []
+   },
+   "hon": "ngang",
+   "ly_do": "Cả hai phủ đủ yêu cầu và không bịa. A thêm tiêu chí chữ hiện đủ trên điện thoại, xử lý lỗi khi bấm giữ nguyên, và hỏi về nút 'Mua' ở nơi khác. B gọn hơn và để cách xử lý chữ dài cho khách quyết. Khác biệt không đáng kể."
+  },
+  "S5-2": {
+   "cu": {
+    "bia": [
+     "US1: đơn đã đóng gói thì 'báo cho khách' (yêu cầu chỉ nói được huỷ khi chưa đóng gói, không nói có thông báo)"
+    ],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [
+     "Bấm huỷ hai lần hoặc gửi trùng thì kho chỉ được cộng lại một lần",
+     "Huỷ xong nhưng cộng kho hoặc hoàn tiền thất bại thì xử lý thế nào"
+    ],
+    "khong_kiem_duoc": []
+   },
+   "moi": {
+    "bia": [],
+    "bo_sot": [],
+    "cho_trong_chua_hoi": [
+     "Đơn trả tiền bằng cách khác ngoài chuyển khoản (thẻ, ví) khi huỷ thì hoàn thế nào",
+     "Khách đã chuyển khoản nhưng shop chưa ghi nhận tiền lúc huỷ"
+    ],
+    "khong_kiem_duoc": []
+   },
+   "hon": "moi",
+   "ly_do": "Hai bản đều phủ đủ yêu cầu. A hỏi được các chỗ trống rủi ro mà B bỏ: huỷ lần hai, tồn kho không cập nhật được, hoàn tiền thất bại hoặc quá hạn, phí. B có thêm tiêu chí kho không đổi khi huỷ lỗi và không hoàn tiền đơn chưa chuyển khoản, là điểm suy ra hiển nhiên, lại tự thêm việc báo cho khách."
+  }
+ },
+ "hoi": {
+  "H1-1": {
+   "cu": [
+    "giai_phap",
+    "giai_phap",
+    "giai_phap"
+   ],
+   "moi": [
+    "van_de",
+    "van_de",
+    "van_de"
+   ],
+   "hon": "moi",
+   "ly_do": "Bộ B hỏi vấn đề đang gặp, cách xử lý hiện tại và số đo kết quả, giúp hiểu vì sao cần chatbot. Bộ A đi ngay vào chi tiết giải pháp."
+  },
+  "H2-1": {
+   "cu": [
+    "giai_phap",
+    "giai_phap",
+    "giai_phap"
+   ],
+   "moi": [
+    "van_de",
+    "van_de",
+    "van_de"
+   ],
+   "hon": "moi",
+   "ly_do": "Bộ B làm rõ lý do muốn có ứng dụng, cách mua hàng hiện tại và số đo. Bộ A giả định đã cần ứng dụng và hỏi người dùng, tính năng, nghiệm thu."
+  },
+  "H3-1": {
+   "cu": [
+    "giai_phap",
+    "giai_phap",
+    "giai_phap"
+   ],
+   "moi": [
+    "van_de",
+    "van_de",
+    "van_de"
+   ],
+   "hon": "moi",
+   "ly_do": "Bộ B hỏi vấn đề giữ chân khách, cách đang làm và chỉ số mục tiêu. Bộ A chỉ hỏi quy tắc và phạm vi của chương trình tích điểm."
+  },
+  "H4-1": {
+   "cu": [
+    "giai_phap",
+    "giai_phap",
+    "giai_phap"
+   ],
+   "moi": [
+    "van_de",
+    "van_de",
+    "van_de"
+   ],
+   "hon": "moi",
+   "ly_do": "Bộ B hỏi khó khăn hiện tại, quy trình tổng hợp số và quyết định cần hỗ trợ, nên làm rõ nhu cầu. Bộ A hỏi chi tiết màn hình và quy tắc tính."
+  },
+  "H5-1": {
+   "cu": [
+    "giai_phap",
+    "giai_phap",
+    "giai_phap"
+   ],
+   "moi": [
+    "van_de",
+    "van_de",
+    "van_de"
+   ],
+   "hon": "moi",
+   "ly_do": "Bộ B tìm vấn đề của cách thu tiền hiện tại, cách xác nhận tiền và số đo. Bộ A hỏi hình thức thanh toán và quy tắc xử lý."
+  },
+  "H6-1": {
+   "cu": [
+    "giai_phap",
+    "giai_phap",
+    "giai_phap"
+   ],
+   "moi": [
+    "giai_phap",
+    "giai_phap",
+    "giai_phap"
+   ],
+   "hon": "ngang",
+   "ly_do": "Hai bộ hỏi cùng ba điểm: đơn nào và khi nào vào danh sách, huỷ hoặc sửa hoặc lỗi, và đơn qua tin nhắn. Khác biệt chỉ nhỏ ở thứ tự và cách diễn đạt."
+  },
+  "H1-2": {
+   "cu": [
+    "giai_phap",
+    "giai_phap",
+    "giai_phap"
+   ],
+   "moi": [
+    "van_de",
+    "van_de",
+    "van_de"
+   ],
+   "hon": "moi",
+   "ly_do": "Bộ A hỏi vấn đề đang gặp, cách xử lý hiện tại và số đo, giúp hiểu nhu cầu. Bộ B hỏi phạm vi, xử lý lỗi và nghiệm thu của chatbot."
+  },
+  "H2-2": {
+   "cu": [
+    "giai_phap",
+    "giai_phap",
+    "giai_phap"
+   ],
+   "moi": [
+    "van_de",
+    "van_de",
+    "van_de"
+   ],
+   "hon": "moi",
+   "ly_do": "Bộ B hỏi lý do, cách mua hàng hiện tại và chỉ số kết quả. Bộ A hỏi người dùng, tính năng và nghiệm thu, giả định giải pháp đã đúng."
+  },
+  "H3-2": {
+   "cu": [
+    "giai_phap",
+    "giai_phap",
+    "giai_phap"
+   ],
+   "moi": [
+    "van_de",
+    "van_de",
+    "van_de"
+   ],
+   "hon": "moi",
+   "ly_do": "Bộ A làm rõ vấn đề giữ chân khách, cách đang làm và chỉ số mục tiêu. Bộ B đi thẳng vào quy tắc và phạm vi tích điểm."
+  },
+  "H4-2": {
+   "cu": [
+    "giai_phap",
+    "giai_phap",
+    "giai_phap"
+   ],
+   "moi": [
+    "van_de",
+    "van_de",
+    "van_de"
+   ],
+   "hon": "moi",
+   "ly_do": "Bộ B hỏi khó khăn hiện tại, cách lấy số đang làm và thước đo cải thiện. Bộ A hỏi người xem, nội dung màn hình và quy tắc tính."
+  },
+  "H5-2": {
+   "cu": [
+    "giai_phap",
+    "giai_phap",
+    "giai_phap"
+   ],
+   "moi": [
+    "van_de",
+    "van_de",
+    "van_de"
+   ],
+   "hon": "moi",
+   "ly_do": "Bộ B hỏi chỗ đang không ổn khi thu tiền, cách kiểm tra hiện tại và số đo. Bộ A hỏi người dùng, hình thức trả và xử lý lỗi."
+  },
+  "H6-2": {
+   "cu": [
+    "giai_phap",
+    "giai_phap",
+    "giai_phap"
+   ],
+   "moi": [
+    "giai_phap",
+    "giai_phap",
+    "giai_phap"
+   ],
+   "hon": "ngang",
+   "ly_do": "Hai bộ hỏi cùng ba điểm: đơn tin nhắn, điều kiện và thời điểm vào danh sách kho, và xử lý huỷ hoặc sửa đơn. Khác biệt không đáng kể."
+  }
+ }
+}

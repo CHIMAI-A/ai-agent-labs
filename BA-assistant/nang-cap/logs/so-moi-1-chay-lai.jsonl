@@ -1,0 +1,2 @@
+{"run_id":"8763b527","t_ms":1,"event":"bat_dau","luc":"2027-01-01T04:00:39.316Z","ten":"nang-cap","dau_vao":"so-moi-1-chay-lai"}
+{"run_id":"8763b527","t_ms":22745,"event":"llm","vai":"viet_story","attempt":1,"ok":true,"ms":22744,"tokens_used":1941,"usd_used":0.014922}

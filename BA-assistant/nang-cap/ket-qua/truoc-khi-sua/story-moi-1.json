@@ -1,0 +1,330 @@
+{
+ "S1": {
+  "loi": "INVALID_OUTPUT"
+ },
+ "S2": {
+  "user_stories": [
+   {
+    "id": "US1",
+    "noi_dung": "Là khách đã đăng nhập, tôi muốn thêm địa chỉ giao hàng vào danh sách đã lưu, để lần sau đặt hàng không phải nhập lại."
+   },
+   {
+    "id": "US2",
+    "noi_dung": "Là khách đã đăng nhập, tôi muốn sửa địa chỉ đã lưu, để hàng được giao đúng khi thông tin thay đổi."
+   },
+   {
+    "id": "US3",
+    "noi_dung": "Là khách đã đăng nhập, tôi muốn xoá địa chỉ đã lưu, để danh sách chỉ còn những nơi tôi còn nhận hàng."
+   },
+   {
+    "id": "US4",
+    "noi_dung": "Là khách đã đăng nhập đang đặt hàng, tôi muốn thấy các địa chỉ đã lưu, để chọn nơi nhận mà không phải gõ lại."
+   }
+  ],
+  "acceptance_criteria": [
+   {
+    "id": "AC1",
+    "story": "US1",
+    "loai": "thuong",
+    "noi_dung": "Khi khách lưu địa chỉ mới, nếu đã nhập đủ tên, số điện thoại, tỉnh, phường, số nhà và đang có dưới 5 địa chỉ, thì địa chỉ được thêm vào danh sách đã lưu.",
+    "trich": "Khách đã đăng nhập được lưu tối đa 5 địa chỉ giao hàng."
+   },
+   {
+    "id": "AC2",
+    "story": "US1",
+    "loai": "loi",
+    "noi_dung": "Khi khách lưu địa chỉ mới, nếu thiếu tên, số điện thoại, tỉnh, phường hoặc số nhà, thì thông báo thiếu hiện ở đúng trường đó và địa chỉ không được lưu.",
+    "trich": "Thiếu trường nào thì báo ở trường đó và không lưu."
+   },
+   {
+    "id": "AC3",
+    "story": "US1",
+    "loai": "bien",
+    "noi_dung": "Khi khách xem danh sách địa chỉ, nếu đã có đủ 5 địa chỉ, thì nút thêm bị khoá.",
+    "trich": "Đủ 5 địa chỉ thì nút thêm bị khoá."
+   },
+   {
+    "id": "AC4",
+    "story": "US2",
+    "loai": "thuong",
+    "noi_dung": "Khi khách sửa một địa chỉ đã lưu và lưu lại, nếu đủ các trường, thì danh sách hiện thông tin mới của địa chỉ đó.",
+    "trich": "Xong khi khách thêm, sửa, xoá được"
+   },
+   {
+    "id": "AC5",
+    "story": "US2",
+    "loai": "loi",
+    "noi_dung": "Khi khách lưu địa chỉ đang sửa, nếu có trường bị bỏ trống, thì thông báo thiếu hiện ở đúng trường đó và thay đổi không được lưu.",
+    "trich": "Thiếu trường nào thì báo ở trường đó và không lưu."
+   },
+   {
+    "id": "AC6",
+    "story": "US3",
+    "loai": "thuong",
+    "noi_dung": "Khi khách xoá một địa chỉ đã lưu, thì địa chỉ đó không còn trong danh sách.",
+    "trich": "Xong khi khách thêm, sửa, xoá được"
+   },
+   {
+    "id": "AC7",
+    "story": "US4",
+    "loai": "thuong",
+    "noi_dung": "Khi khách đặt hàng, nếu đã có địa chỉ lưu, thì các địa chỉ đó hiện ra ở bước đặt hàng.",
+    "trich": "địa chỉ hiện lúc đặt hàng"
+   }
+  ],
+  "cau_hoi": [
+   {
+    "story": "US1",
+    "loai": "loi",
+    "cau": "Số điện thoại sai định dạng thì xử lý thế nào?"
+   },
+   {
+    "story": "US1",
+    "loai": "bien",
+    "cau": "Khách lưu một địa chỉ trùng hoàn toàn với địa chỉ đã có thì có cho lưu không?"
+   },
+   {
+    "story": "US2",
+    "loai": "bien",
+    "cau": "Khi đã đủ 5 địa chỉ, khách vẫn sửa được địa chỉ cũ chứ?"
+   },
+   {
+    "story": "US3",
+    "loai": "bien",
+    "cau": "Xoá địa chỉ có cần bước xác nhận không?"
+   },
+   {
+    "story": "US3",
+    "loai": "loi",
+    "cau": "Xoá địa chỉ không thành công thì xử lý thế nào?"
+   },
+   {
+    "story": "US3",
+    "loai": "bien",
+    "cau": "Xoá địa chỉ đang dùng cho đơn chưa giao thì đơn đó xử lý thế nào?"
+   },
+   {
+    "story": "US4",
+    "loai": "bien",
+    "cau": "Khách chưa lưu địa chỉ nào thì bước đặt hàng hiển thị gì?"
+   },
+   {
+    "story": "US4",
+    "loai": "bien",
+    "cau": "Có địa chỉ nào được chọn sẵn khi đặt hàng không?"
+   },
+   {
+    "story": "US4",
+    "loai": "loi",
+    "cau": "Không tải được danh sách địa chỉ lúc đặt hàng thì xử lý thế nào? Khách nhập tay được không?"
+   }
+  ],
+  "khong_ap_dung": [],
+  "bi_chuyen": 0
+ },
+ "S3": {
+  "user_stories": [
+   {
+    "id": "US1",
+    "noi_dung": "Là quản lý, tôi muốn tải báo cáo doanh thu theo ngày ra file Excel cho khoảng ngày đã chọn, để lưu và đối chiếu doanh thu ngoài trang web."
+   }
+  ],
+  "acceptance_criteria": [
+   {
+    "id": "AC1",
+    "story": "US1",
+    "loai": "thuong",
+    "noi_dung": "Khi quản lý tải báo cáo, nếu khoảng ngày đã chọn không quá 31 ngày, thì nhận được file Excel có các cột ngày, số đơn, doanh thu.",
+    "trich": "Quản lý tải báo cáo doanh thu theo ngày ra file Excel"
+   },
+   {
+    "id": "AC2",
+    "story": "US1",
+    "loai": "thuong",
+    "noi_dung": "Khi quản lý mở file đã tải, thì tổng trong file bằng tổng trên trang doanh thu.",
+    "trich": "Xong khi tổng trong file khớp với trang doanh thu."
+   },
+   {
+    "id": "AC3",
+    "story": "US1",
+    "loai": "bien",
+    "noi_dung": "Khi quản lý tải báo cáo, nếu chọn đúng 31 ngày, thì file được tải về.",
+    "trich": "tối đa 31 ngày mỗi lần"
+   },
+   {
+    "id": "AC4",
+    "story": "US1",
+    "loai": "loi",
+    "noi_dung": "Khi quản lý tải báo cáo, nếu chọn quá 31 ngày, thì thấy báo lỗi và không có file nào được tải.",
+    "trich": "Chọn quá 31 ngày thì báo lỗi và không tải."
+   },
+   {
+    "id": "AC5",
+    "story": "US1",
+    "loai": "loi",
+    "noi_dung": "Khi một người không phải quản lý tìm cách tải báo cáo, thì không tải được file.",
+    "trich": "Chỉ quản lý được tải."
+   }
+  ],
+  "cau_hoi": [
+   {
+    "story": "US1",
+    "loai": "bien",
+    "cau": "Khoảng ngày không có đơn nào thì tải file rỗng hay báo cho quản lý? Ngày không có đơn có hiện dòng riêng không?"
+   },
+   {
+    "story": "US1",
+    "loai": "loi",
+    "cau": "Ngày bắt đầu sau ngày kết thúc hoặc chưa chọn ngày thì xử lý thế nào?"
+   },
+   {
+    "story": "US1",
+    "loai": "bien",
+    "cau": "Doanh thu và số đơn tính những đơn nào? Đơn huỷ, đơn trả, đơn chưa thu tiền có tính không?"
+   },
+   {
+    "story": "US1",
+    "loai": "loi",
+    "cau": "Tạo file không thành công thì xử lý thế nào?"
+   }
+  ],
+  "khong_ap_dung": [],
+  "bi_chuyen": 0
+ },
+ "S4": {
+  "user_stories": [
+   {
+    "id": "US1",
+    "noi_dung": "Là khách đang xem hàng, tôi muốn nút mua ở trang sản phẩm và trang danh sách ghi \"Thêm vào giỏ\", để biết trước rằng bấm vào là hàng được cho vào giỏ."
+   }
+  ],
+  "acceptance_criteria": [
+   {
+    "id": "AC1",
+    "story": "US1",
+    "loai": "thuong",
+    "noi_dung": "Khi khách mở trang sản phẩm trên bản máy tính hoặc điện thoại, thì nút hiện chữ \"Thêm vào giỏ\".",
+    "trich": "Đổi chữ trên nút \"Mua\" thành \"Thêm vào giỏ\" ở trang sản phẩm và trang danh sách, cả bản máy tính và điện thoại."
+   },
+   {
+    "id": "AC2",
+    "story": "US1",
+    "loai": "thuong",
+    "noi_dung": "Khi khách mở trang danh sách trên bản máy tính hoặc điện thoại, thì nút hiện chữ \"Thêm vào giỏ\".",
+    "trich": "Đổi chữ trên nút \"Mua\" thành \"Thêm vào giỏ\" ở trang sản phẩm và trang danh sách, cả bản máy tính và điện thoại."
+   },
+   {
+    "id": "AC3",
+    "story": "US1",
+    "loai": "thuong",
+    "noi_dung": "Khi khách bấm nút \"Thêm vào giỏ\", thì kết quả giống như khi bấm nút \"Mua\" hiện nay.",
+    "trich": "Nút vẫn làm đúng việc như hiện nay."
+   }
+  ],
+  "cau_hoi": [
+   {
+    "story": "US1",
+    "loai": "bien",
+    "cau": "Trên màn hình điện thoại hẹp, chữ mới dài hơn có được xuống dòng hay phải viết gọn lại không?"
+   }
+  ],
+  "khong_ap_dung": [
+   {
+    "story": "US1",
+    "loai": "loi",
+    "ly_do": "Yêu cầu chỉ đổi chữ trên nút, không thêm dữ liệu nhập, quyền hay thao tác mới có thể thất bại; việc nút làm giữ nguyên như hiện nay."
+   }
+  ],
+  "bi_chuyen": 0
+ },
+ "S5": {
+  "user_stories": [
+   {
+    "id": "US1",
+    "noi_dung": "Là khách đã đặt đơn chưa đóng gói, tôi muốn tự huỷ đơn trên website, để không phải nhận hàng mình không còn muốn mua."
+   },
+   {
+    "id": "US2",
+    "noi_dung": "Là nhân viên kho, tôi muốn hàng của đơn đã huỷ được cộng lại vào kho, để số lượng còn bán được đúng với thực tế."
+   },
+   {
+    "id": "US3",
+    "noi_dung": "Là khách đã chuyển khoản và huỷ đơn, tôi muốn được shop hoàn tiền trong 5 ngày làm việc, để không mất tiền cho đơn không nhận."
+   }
+  ],
+  "acceptance_criteria": [
+   {
+    "id": "AC1",
+    "story": "US1",
+    "loai": "thuong",
+    "noi_dung": "Khi khách huỷ đơn trên website, nếu đơn chưa đóng gói, thì đơn được huỷ.",
+    "trich": "Khách tự huỷ đơn trên website khi đơn chưa đóng gói."
+   },
+   {
+    "id": "AC2",
+    "story": "US1",
+    "loai": "loi",
+    "noi_dung": "Khi khách tìm cách huỷ đơn, nếu đơn đã đóng gói, thì khách không huỷ được.",
+    "trich": "Khách tự huỷ đơn trên website khi đơn chưa đóng gói."
+   },
+   {
+    "id": "AC3",
+    "story": "US2",
+    "loai": "thuong",
+    "noi_dung": "Khi đơn được huỷ xong, thì kho thấy số lượng của từng mặt hàng trong đơn tăng lại đúng bằng số đã đặt.",
+    "trich": "Huỷ xong thì hàng quay lại kho."
+   },
+   {
+    "id": "AC4",
+    "story": "US3",
+    "loai": "thuong",
+    "noi_dung": "Khi đơn đã chuyển khoản được huỷ, thì khách được hoàn tiền trong 5 ngày làm việc.",
+    "trich": "Đơn đã chuyển khoản thì shop hoàn tiền trong 5 ngày làm việc."
+   }
+  ],
+  "cau_hoi": [
+   {
+    "story": "US1",
+    "loai": "bien",
+    "cau": "Khách bấm huỷ đúng lúc kho đang đóng gói thì bên nào được ưu tiên?"
+   },
+   {
+    "story": "US1",
+    "loai": "loi",
+    "cau": "Khách không cần tài khoản hay phải đăng nhập mới huỷ được? Xác minh đúng chủ đơn bằng cách nào?"
+   },
+   {
+    "story": "US1",
+    "loai": "loi",
+    "cau": "Khi không huỷ được, khách thấy thông báo gì hoặc được hướng dẫn làm gì?"
+   },
+   {
+    "story": "US2",
+    "loai": "bien",
+    "cau": "Khách bấm huỷ hai lần thì cần đảm bảo hàng chỉ cộng lại một lần, shop có xác nhận quy tắc này không?"
+   },
+   {
+    "story": "US2",
+    "loai": "loi",
+    "cau": "Cộng hàng lại kho không thành công thì xử lý thế nào?"
+   },
+   {
+    "story": "US3",
+    "loai": "bien",
+    "cau": "5 ngày làm việc tính từ lúc nào, và ngày nào được coi là ngày làm việc?"
+   },
+   {
+    "story": "US3",
+    "loai": "loi",
+    "cau": "Hoàn tiền không thành công, ví dụ thiếu hoặc sai số tài khoản nhận, thì xử lý thế nào? Shop lấy thông tin tài khoản của khách bằng cách nào?"
+   },
+   {
+    "story": "US3",
+    "loai": "bien",
+    "cau": "Khách đã chuyển khoản nhưng shop chưa ghi nhận tiền về lúc huỷ thì xử lý thế nào?"
+   }
+  ],
+  "khong_ap_dung": [],
+  "bi_chuyen": 0
+ }
+}

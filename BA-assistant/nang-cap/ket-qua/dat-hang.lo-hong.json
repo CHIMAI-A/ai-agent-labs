@@ -1,0 +1,46 @@
+{
+ "kiem_tra": "xsd=skipped errors=0 warnings=0 layout=0",
+ "buoc_khong_co_can_cu": [],
+ "lo_hong": [
+  {
+   "cho": "Huỷ đơn",
+   "muc": "nghiem_trong",
+   "tinh_huong": "Khách đặt 2 áo, chọn chuyển khoản rồi không chuyển. Sau 24 giờ đơn tự huỷ.",
+   "hau_qua": "Không có bước trả hàng của đơn về kho nên hàng có thể bị treo. Khách và nhân viên kho không được báo đơn đã huỷ.",
+   "de_xuat": "Sau khi huỷ đơn, trả toàn bộ hàng trong đơn về kho, cập nhật trạng thái cho kho và báo cho khách.",
+   "cau_hoi": "Khi đơn tự huỷ, shop muốn báo cho khách bằng cách nào và hàng có được mở bán lại ngay không?"
+  },
+  {
+   "cho": "Chờ tiền chuyển khoản",
+   "muc": "nghiem_trong",
+   "tinh_huong": "Khách đặt chiếc váy cuối cùng và chọn chuyển khoản. Hàng chỉ được giữ 15 phút trong giỏ, còn tiền được chờ tới 24 giờ. Trong lúc đó khách khác đặt cũng chiếc váy này.",
+   "hau_qua": "Một món có thể bán cho hai người. Khách đã chuyển tiền có thể không có hàng.",
+   "de_xuat": "Quy định rõ hàng của đơn đã đặt được giữ ra sao trong thời gian chờ chuyển khoản.",
+   "cau_hoi": "Sau khi đã đặt đơn chuyển khoản, shop có giữ hàng suốt thời gian chờ tiền không?"
+  },
+  {
+   "cho": "Đã quá 24 giờ chưa thấy tiền",
+   "muc": "nghiem_trong",
+   "tinh_huong": "Khách chuyển khoản ở giờ thứ 23 nhưng ngân hàng ghi nhận ở giờ thứ 25, hoặc khách chuyển thiếu tiền hay ghi sai mã đơn.",
+   "hau_qua": "Đơn bị huỷ dù khách đã trả tiền, hoặc tiền không khớp với đơn nào. Không có nhánh đối soát hay hoàn tiền.",
+   "de_xuat": "Thêm bước xử lý tiền về muộn, sai số tiền hoặc sai nội dung, có người phụ trách và có báo cho khách.",
+   "cau_hoi": "Tiền về sau khi đơn đã huỷ, hoặc chuyển sai số tiền, thì shop khôi phục đơn hay hoàn tiền, và ai làm việc này?"
+  },
+  {
+   "cho": "Gửi tin nhắn xác nhận",
+   "muc": "nghiem_trong",
+   "tinh_huong": "Khách đặt đơn trả tiền mặt đúng lúc dịch vụ tin nhắn bị lỗi.",
+   "hau_qua": "Quy trình dừng ở bước gửi tin, nhân viên kho không thấy đơn mới. Khách không cần tài khoản nên có thể mất luôn mã đơn.",
+   "de_xuat": "Đưa đơn sang kho ngay khi tạo đơn, chạy song song với việc gửi tin. Tin gửi lỗi thì ghi nhận để gửi lại hoặc liên hệ khách.",
+   "cau_hoi": "Khi tin nhắn gửi không được, shop muốn gửi lại hay có người gọi cho khách?"
+  },
+  {
+   "cho": "Trả hàng về kho",
+   "muc": "nen_xem",
+   "tinh_huong": "Khách thêm hàng vào giỏ, đến phút 16 mới bấm đặt đơn.",
+   "hau_qua": "Quy trình đã kết thúc, khách không được báo hết thời gian giữ hàng và thông tin gửi lên không có bước nào nhận.",
+   "de_xuat": "Báo cho khách khi hết thời gian giữ. Khi khách đặt sau đó, kiểm tra tồn kho lại rồi mới cho đặt.",
+   "cau_hoi": "Khách đặt đơn sau khi hết 15 phút mà hàng vẫn còn thì shop cho đặt tiếp hay bắt thêm lại vào giỏ?"
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "process_name": "Đặt hàng online Shop Mây",
+ "pools": [
+  {
+   "id": "khach",
+   "name": "Khách"
+  },
+  {
+   "id": "shop",
+   "name": "Shop Mây",
+   "lanes": [
+    {
+     "id": "web",
+     "name": "Website"
+    },
+    {
+     "id": "kho",
+     "name": "Nhân viên kho"
+    }
+   ],
+   "nodes": [
+    {
+     "id": "s1",
+     "type": "startEvent",
+     "name": "Khách đã thêm hàng vào giỏ",
+     "lane": "web",
+     "event": "message"
+    },
+    {
+     "id": "t1",
+     "type": "serviceTask",
+     "name": "Kiểm tra tồn kho",
+     "lane": "web"
+    },
+    {
+     "id": "g1",
+     "type": "exclusiveGateway",
+     "name": "Còn hàng không?",
+     "lane": "web"
+    },
+    {
+     "id": "t2",
+     "type": "serviceTask",
+     "name": "Gợi ý sản phẩm tương tự",
+     "lane": "web"
+    },
+    {
+     "id": "e1",
+     "type": "endEvent",
+     "name": "Đơn không được đặt",
+     "lane": "web"
+    },
+    {
+     "id": "t3",
+     "type": "serviceTask",
+     "name": "Giữ hàng trong giỏ",
+     "lane": "web"
+    },
+    {
+     "id": "g2",
+     "type": "eventBasedGateway",
+     "name": "Chờ khách đặt đơn",
+     "lane": "web"
+    },
+    {
+     "id": "c1",
+     "type": "intermediateCatchEvent",
+     "name": "Đã nhận thông tin đặt đơn",
+     "lane": "web",
+     "event": "message"
+    },
+    {
+     "id": "c2",
+     "type": "intermediateCatchEvent",
+     "name": "Đã quá 15 phút giữ hàng",
+     "lane": "web",
+     "event": "timer"
+    },
+    {
+     "id": "t4",
+     "type": "serviceTask",
+     "name": "Trả hàng về kho",
+     "lane": "web"
+    },
+    {
+     "id": "e2",
+     "type": "endEvent",
+     "name": "Đã hết thời gian giữ hàng",
+     "lane": "web"
+    },
+    {
+     "id": "t5",
+     "type": "serviceTask",
+     "name": "Kiểm tra thông tin khách",
+     "lane": "web"
+    },
+    {
+     "id": "g3",
+     "type": "exclusiveGateway",
+     "name": "Đủ tên, số điện thoại, địa chỉ?",
+     "lane": "web"
+    },
+    {
+     "id": "t6",
+     "type": "serviceTask",
+     "name": "Báo lỗi tại trường thiếu",
+     "lane": "web"
+    },
+    {
+     "id": "t7",
+     "type": "serviceTask",
+     "name": "Tạo đơn hàng",
+     "lane": "web"
+    },
+    {
+     "id": "t8",
+     "type": "serviceTask",
+     "name": "Hiển thị mã đơn",
+     "lane": "web"
+    },
+    {
+     "id": "t9",
+     "type": "sendTask",
+     "name": "Gửi tin nhắn xác nhận",
+     "lane": "web"
+    },
+    {
+     "id": "t10",
+     "type": "userTask",
+     "name": "Xem đơn mới",
+     "lane": "kho"
+    },
+    {
+     "id": "g4",
+     "type": "exclusiveGateway",
+     "name": "Khách chọn trả bằng cách nào?",
+     "lane": "web"
+    },
+    {
+     "id": "g5",
+     "type": "eventBasedGateway",
+     "name": "Chờ tiền chuyển khoản",
+     "lane": "web"
+    },
+    {
+     "id": "c3",
+     "type": "intermediateCatchEvent",
+     "name": "Tiền đã về",
+     "lane": "web",
+     "event": "message"
+    },
+    {
+     "id": "c4",
+     "type": "intermediateCatchEvent",
+     "name": "Đã quá 24 giờ chưa thấy tiền",
+     "lane": "web",
+     "event": "timer"
+    },
+    {
+     "id": "t11",
+     "type": "serviceTask",
+     "name": "Huỷ đơn",
+     "lane": "web"
+    },
+    {
+     "id": "e3",
+     "type": "endEvent",
+     "name": "Đơn đã tự huỷ",
+     "lane": "web"
+    },
+    {
+     "id": "t12",
+     "type": "userTask",
+     "name": "Gói đơn hàng",
+     "lane": "kho"
+    },
+    {
+     "id": "e4",
+     "type": "endEvent",
+     "name": "Đơn đã được gói",
+     "lane": "kho"
+    }
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "source": "s1",
+   "target": "t1"
+  },
+  {
+   "source": "t1",
+   "target": "g1"
+  },
+  {
+   "source": "g1",
+   "target": "t2",
+   "name": "Hết hàng"
+  },
+  {
+   "source": "t2",
+   "target": "e1"
+  },
+  {
+   "source": "g1",
+   "target": "t3",
+   "name": "Còn hàng"
+  },
+  {
+   "source": "t3",
+   "target": "g2"
+  },
+  {
+   "source": "g2",
+   "target": "c1"
+  },
+  {
+   "source": "g2",
+   "target": "c2"
+  },
+  {
+   "source": "c2",
+   "target": "t4"
+  },
+  {
+   "source": "t4",
+   "target": "e2"
+  },
+  {
+   "source": "c1",
+   "target": "t5"
+  },
+  {
+   "source": "t5",
+   "target": "g3"
+  },
+  {
+   "source": "g3",
+   "target": "t6",
+   "name": "Thiếu"
+  },
+  {
+   "source": "t6",
+   "target": "g2"
+  },
+  {
+   "source": "g3",
+   "target": "t7",
+   "name": "Đủ"
+  },
+  {
+   "source": "t7",
+   "target": "t8"
+  },
+  {
+   "source": "t8",
+   "target": "t9"
+  },
+  {
+   "source": "t9",
+   "target": "t10"
+  },
+  {
+   "source": "t10",
+   "target": "g4"
+  },
+  {
+   "source": "g4",
+   "target": "t12",
+   "name": "Tiền mặt khi giao"
+  },
+  {
+   "source": "g4",
+   "target": "g5",
+   "name": "Chuyển khoản"
+  },
+  {
+   "source": "g5",
+   "target": "c3"
+  },
+  {
+   "source": "g5",
+   "target": "c4"
+  },
+  {
+   "source": "c3",
+   "target": "t12"
+  },
+  {
+   "source": "c4",
+   "target": "t11"
+  },
+  {
+   "source": "t11",
+   "target": "e3"
+  },
+  {
+   "source": "t12",
+   "target": "e4"
+  }
+ ],
+ "message_flows": [
+  {
+   "source": "khach",
+   "target": "s1",
+   "name": "Thêm vào giỏ"
+  },
+  {
+   "source": "khach",
+   "target": "c1",
+   "name": "Thông tin và cách trả tiền"
+  },
+  {
+   "source": "t6",
+   "target": "khach",
+   "name": "Lỗi trường thiếu"
+  },
+  {
+   "source": "t2",
+   "target": "khach",
+   "name": "Sản phẩm tương tự"
+  },
+  {
+   "source": "t8",
+   "target": "khach",
+   "name": "Mã đơn"
+  },
+  {
+   "source": "t9",
+   "target": "khach",
+   "name": "Tin nhắn xác nhận"
+  },
+  {
+   "source": "khach",
+   "target": "c3",
+   "name": "Tiền chuyển khoản"
+  }
+ ],
+ "can_cu": [
+  {
+   "id": "t1",
+   "trich": "Hết hàng thì không cho đặt và gợi ý sản phẩm tương tự."
+  },
+  {
+   "id": "t2",
+   "trich": "Hết hàng thì không cho đặt và gợi ý sản phẩm tương tự."
+  },
+  {
+   "id": "t3",
+   "trich": "Hàng trong giỏ được giữ 15 phút."
+  },
+  {
+   "id": "c1",
+   "trich": "Khách nhập tên, số điện thoại, địa chỉ."
+  },
+  {
+   "id": "c2",
+   "trich": "Quá 15 phút thì hàng quay lại kho."
+  },
+  {
+   "id": "t4",
+   "trich": "Quá 15 phút thì hàng quay lại kho."
+  },
+  {
+   "id": "t5",
+   "trich": "Khách nhập tên, số điện thoại, địa chỉ."
+  },
+  {
+   "id": "t6",
+   "trich": "Thiếu trường nào thì báo ở trường đó."
+  },
+  {
+   "id": "t7",
+   "trich": "Khách xem hàng, thêm vào giỏ và đặt đơn trên website."
+  },
+  {
+   "id": "t8",
+   "trich": "Đặt xong, khách thấy mã đơn và nhận tin nhắn xác nhận."
+  },
+  {
+   "id": "t9",
+   "trich": "Đặt xong, khách thấy mã đơn và nhận tin nhắn xác nhận."
+  },
+  {
+   "id": "t10",
+   "trich": "Nhân viên kho thấy đơn mới ngay sau khi khách đặt."
+  },
+  {
+   "id": "c3",
+   "trich": "Đơn chuyển khoản chỉ được gói khi tiền đã về."
+  },
+  {
+   "id": "c4",
+   "trich": "Sau 24 giờ chưa thấy tiền thì đơn tự huỷ."
+  },
+  {
+   "id": "t11",
+   "trich": "Sau 24 giờ chưa thấy tiền thì đơn tự huỷ."
+  },
+  {
+   "id": "t12",
+   "trich": "Đơn chuyển khoản chỉ được gói khi tiền đã về."
+  }
+ ]
+}

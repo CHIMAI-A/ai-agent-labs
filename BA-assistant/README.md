@@ -3,7 +3,7 @@
 Một bộ agent giúp BA thu thập, phân tích và kiểm yêu cầu. Mỗi thư mục là một bài: `A01` đến `A08`, `M01`, `O01`. Shop Mây và Phòng khám Lá là dự án giả lập.
 
 ```bash
-node --test            # 16 test, dùng model giả
+node --test            # 21 test, dùng model giả
 node A01/chay.js that  # tự đóng vai khách, cần một model trả lời ở chay/hop/
 ```
 
@@ -19,6 +19,7 @@ node A01/chay.js that  # tự đóng vai khách, cần một model trả lời �
 | [A08](A08) | Trace và 5 tình huống lỗi |
 | [M01](M01) | 4 agent chạy cùng lúc |
 | [O01](O01) | Điều phối đến đúng worker |
+| [nang-cap](nang-cap) | Bản nâng cấp sau khi nộp bài: hỏi vấn đề trước, tiêu chí đủ ba loại, vẽ BPMN |
 
 ## Các điều cần biết khi đọc kết quả
 

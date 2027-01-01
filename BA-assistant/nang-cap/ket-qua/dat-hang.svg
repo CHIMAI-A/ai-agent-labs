@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4590" height="610" viewBox="0 0 4590 610" font-family="Arial" font-size="12">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker><marker id="open" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#fff" stroke="#333"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="40" y="40" width="4470" height="70" fill="none" stroke="#333"/>
+<text x="55.0" y="79.0" text-anchor="middle" transform="rotate(-90 55.0 75.0)">Khách</text>
+<rect x="40" y="170" width="4470" height="360" fill="none" stroke="#333"/>
+<text x="55.0" y="354.0" text-anchor="middle" transform="rotate(-90 55.0 350.0)">Shop Mây</text>
+<rect x="70" y="170" width="4440" height="180" fill="none" stroke="#333"/>
+<text x="85.0" y="264.0" text-anchor="middle" transform="rotate(-90 85.0 260.0)">Website</text>
+<rect x="70" y="350" width="4440" height="180" fill="none" stroke="#333"/>
+<text x="85.0" y="444.0" text-anchor="middle" transform="rotate(-90 85.0 440.0)">Nhân viên kho</text>
+<circle cx="180.0" cy="260.0" r="18.0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="180.0" y="264.0" text-anchor="middle" font-size="16">✉</text>
+<rect x="300" y="220" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="350.0" y="257.0" text-anchor="middle">Kiểm tra tồn</text><text x="350.0" y="271.0" text-anchor="middle">kho</text>
+<polygon points="520.0,235 545,260.0 520.0,285 495,260.0" fill="#fff" stroke="#333"/>
+<text x="520.0" y="264.0" text-anchor="middle" font-size="20">×</text>
+<rect x="640" y="220" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="690.0" y="257.0" text-anchor="middle">Gợi ý sản phẩm</text><text x="690.0" y="271.0" text-anchor="middle">tương tự</text>
+<circle cx="860.0" cy="260.0" r="18.0" fill="#fff" stroke="#333" stroke-width="3"/>
+<rect x="980" y="220" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="1030.0" y="257.0" text-anchor="middle">Giữ hàng trong</text><text x="1030.0" y="271.0" text-anchor="middle">giỏ</text>
+<polygon points="1200.0,235 1225,260.0 1200.0,285 1175,260.0" fill="#fff" stroke="#333"/>
+<text x="1200.0" y="264.0" text-anchor="middle" font-size="20">⬠</text>
+<circle cx="1370.0" cy="260.0" r="18.0" fill="#fff" stroke="#333" stroke-width="1"/>
+<circle cx="1370.0" cy="260.0" r="15.0" fill="none" stroke="#333"/>
+<text x="1370.0" y="264.0" text-anchor="middle" font-size="16">✉</text>
+<circle cx="1540.0" cy="260.0" r="18.0" fill="#fff" stroke="#333" stroke-width="1"/>
+<circle cx="1540.0" cy="260.0" r="15.0" fill="none" stroke="#333"/>
+<text x="1540.0" y="264.0" text-anchor="middle" font-size="16">⏱</text>
+<rect x="1660" y="220" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="1710.0" y="264.0" text-anchor="middle">Trả hàng về kho</text>
+<circle cx="1880.0" cy="260.0" r="18.0" fill="#fff" stroke="#333" stroke-width="3"/>
+<rect x="2000" y="220" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="2050.0" y="257.0" text-anchor="middle">Kiểm tra thông</text><text x="2050.0" y="271.0" text-anchor="middle">tin khách</text>
+<polygon points="2220.0,235 2245,260.0 2220.0,285 2195,260.0" fill="#fff" stroke="#333"/>
+<text x="2220.0" y="264.0" text-anchor="middle" font-size="20">×</text>
+<rect x="2340" y="220" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="2390.0" y="257.0" text-anchor="middle">Báo lỗi tại</text><text x="2390.0" y="271.0" text-anchor="middle">trường thiếu</text>
+<rect x="2510" y="220" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="2560.0" y="264.0" text-anchor="middle">Tạo đơn hàng</text>
+<rect x="2680" y="220" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="2730.0" y="264.0" text-anchor="middle">Hiển thị mã đơn</text>
+<rect x="2850" y="220" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="2900.0" y="257.0" text-anchor="middle">Gửi tin nhắn</text><text x="2900.0" y="271.0" text-anchor="middle">xác nhận</text>
+<rect x="3020" y="400" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="3070.0" y="444.0" text-anchor="middle">Xem đơn mới</text>
+<polygon points="3240.0,235 3265,260.0 3240.0,285 3215,260.0" fill="#fff" stroke="#333"/>
+<text x="3240.0" y="264.0" text-anchor="middle" font-size="20">×</text>
+<polygon points="3410.0,235 3435,260.0 3410.0,285 3385,260.0" fill="#fff" stroke="#333"/>
+<text x="3410.0" y="264.0" text-anchor="middle" font-size="20">⬠</text>
+<circle cx="3580.0" cy="260.0" r="18.0" fill="#fff" stroke="#333" stroke-width="1"/>
+<circle cx="3580.0" cy="260.0" r="15.0" fill="none" stroke="#333"/>
+<text x="3580.0" y="264.0" text-anchor="middle" font-size="16">✉</text>
+<circle cx="3750.0" cy="260.0" r="18.0" fill="#fff" stroke="#333" stroke-width="1"/>
+<circle cx="3750.0" cy="260.0" r="15.0" fill="none" stroke="#333"/>
+<text x="3750.0" y="264.0" text-anchor="middle" font-size="16">⏱</text>
+<rect x="3870" y="220" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="3920.0" y="264.0" text-anchor="middle">Huỷ đơn</text>
+<circle cx="4090.0" cy="260.0" r="18.0" fill="#fff" stroke="#333" stroke-width="3"/>
+<rect x="4210" y="400" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="4260.0" y="444.0" text-anchor="middle">Gói đơn hàng</text>
+<circle cx="4430.0" cy="440.0" r="18.0" fill="#fff" stroke="#333" stroke-width="3"/>
+<polyline points="198,260 300,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="400,260 495,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="545,260 640,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="740,260 842,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="520,285 520,312 960,312 960,260 980,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1080,260 1175,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1225,260 1352,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1200,285 1200,305 1540,305 1540,278" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1558,260 1660,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1760,260 1862,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1370,242 1370,208 1980,208 1980,260 2000,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2100,260 2195,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2245,260 2340,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2390,220 2390,186 1200,186 1200,235" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2220,285 2220,312 2490,312 2490,260 2510,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2610,260 2680,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2780,260 2850,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2950,260 3070,260 3070,400" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="3120,440 3240,440 3240,285" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="3240,235 3240,208 4260,208 4260,400" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="3265,260 3385,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="3435,260 3562,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="3410,285 3410,305 3750,305 3750,278" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="3580,278 3580,440 4210,440" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="3768,260 3870,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="3970,260 4072,260" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="4310,440 4412,440" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="180,110 180,242" fill="none" stroke="#333" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="1408,110 1408,260 1388,260" fill="none" stroke="#333" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="2440,260 2460,260 2460,110" fill="none" stroke="#333" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="690,220 690,110" fill="none" stroke="#333" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="2730,220 2730,110" fill="none" stroke="#333" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="2900,220 2900,110" fill="none" stroke="#333" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="3580,110 3580,242" fill="none" stroke="#333" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="180.0" y="293.0" text-anchor="middle" font-size="11">Khách đã thêm</text><text x="180.0" y="307.0" text-anchor="middle" font-size="11">hàng vào giỏ</text>
+<text x="520.0" y="214.0" text-anchor="middle" font-size="11">Còn hàng</text><text x="520.0" y="228.0" text-anchor="middle" font-size="11">không?</text>
+<text x="860.0" y="293.0" text-anchor="middle" font-size="11">Đơn không được</text><text x="860.0" y="307.0" text-anchor="middle" font-size="11">đặt</text>
+<text x="1248.0" y="214.0" text-anchor="middle" font-size="11">Chờ khách đặt</text><text x="1248.0" y="228.0" text-anchor="middle" font-size="11">đơn</text>
+<text x="1370.0" y="317.0" text-anchor="middle" font-size="11">Đã nhận thông</text><text x="1370.0" y="331.0" text-anchor="middle" font-size="11">tin đặt đơn</text>
+<text x="1540.0" y="221.0" text-anchor="middle" font-size="11">Đã quá 15 phút</text><text x="1540.0" y="235.0" text-anchor="middle" font-size="11">giữ hàng</text>
+<text x="1880.0" y="293.0" text-anchor="middle" font-size="11">Đã hết thời</text><text x="1880.0" y="307.0" text-anchor="middle" font-size="11">gian giữ hàng</text>
+<text x="2220.0" y="200.0" text-anchor="middle" font-size="11">Đủ tên, số</text><text x="2220.0" y="214.0" text-anchor="middle" font-size="11">điện thoại,</text><text x="2220.0" y="228.0" text-anchor="middle" font-size="11">địa chỉ?</text>
+<text x="3166.0" y="257.0" text-anchor="middle" font-size="11">Khách chọn trả</text><text x="3166.0" y="271.0" text-anchor="middle" font-size="11">bằng cách nào?</text>
+<text x="3365.0" y="300.0" text-anchor="middle" font-size="11">Chờ tiền</text><text x="3365.0" y="314.0" text-anchor="middle" font-size="11">chuyển khoản</text>
+<text x="3635.0" y="264.0" text-anchor="middle" font-size="11">Tiền đã về</text>
+<text x="3750.0" y="221.0" text-anchor="middle" font-size="11">Đã quá 24 giờ</text><text x="3750.0" y="235.0" text-anchor="middle" font-size="11">chưa thấy tiền</text>
+<text x="4090.0" y="293.0" text-anchor="middle" font-size="11">Đơn đã tự huỷ</text>
+<text x="4430.0" y="473.0" text-anchor="middle" font-size="11">Đơn đã được</text><text x="4430.0" y="487.0" text-anchor="middle" font-size="11">gói</text>
+<text x="592.0" y="253.0" text-anchor="middle" font-size="11">Hết hàng</text>
+<text x="551.0" y="302.0" text-anchor="middle" font-size="11">Còn hàng</text>
+<text x="2292.0" y="253.0" text-anchor="middle" font-size="11">Thiếu</text>
+<text x="2233.0" y="302.0" text-anchor="middle" font-size="11">Đủ</text>
+<text x="3197.0" y="213.0" text-anchor="middle" font-size="11">Tiền mặt khi</text><text x="3197.0" y="227.0" text-anchor="middle" font-size="11">giao</text>
+<text x="3325.0" y="253.0" text-anchor="middle" font-size="11">Chuyển khoản</text>
+<text x="223.0" y="153.0" text-anchor="middle" font-size="11">Thêm vào giỏ</text>
+<text x="1454.0" y="152.0" text-anchor="middle" font-size="11">Thông tin và</text><text x="1454.0" y="166.0" text-anchor="middle" font-size="11">cách trả tiền</text>
+<text x="2497.0" y="182.0" text-anchor="middle" font-size="11">Lỗi trường</text><text x="2497.0" y="196.0" text-anchor="middle" font-size="11">thiếu</text>
+<text x="739.0" y="184.0" text-anchor="middle" font-size="11">Sản phẩm tương</text><text x="739.0" y="198.0" text-anchor="middle" font-size="11">tự</text>
+<text x="2755.0" y="191.0" text-anchor="middle" font-size="11">Mã đơn</text>
+<text x="2943.0" y="184.0" text-anchor="middle" font-size="11">Tin nhắn xác</text><text x="2943.0" y="198.0" text-anchor="middle" font-size="11">nhận</text>
+<text x="3620.0" y="146.0" text-anchor="middle" font-size="11">Tiền chuyển</text><text x="3620.0" y="160.0" text-anchor="middle" font-size="11">khoản</text>
+</svg>

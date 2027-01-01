@@ -1,0 +1,131 @@
+{
+ "thu_thap": {
+  "trang_thai": "hoan_thanh",
+  "ly_do_dung": "du_thong_tin",
+  "can_ba": false,
+  "da_biet": {
+   "muc_tieu": {
+    "gia_tri": "Buổi tối không có người trực, khách hỏi phí giao và tình trạng đơn phải chờ đến sáng, nhiều khách bỏ đi. Mong muốn: hai loại câu hỏi này được trả lời trong 1 phút, kể cả ban đêm.",
+    "trich": "Buổi tối không có ai trực nên khách nhắn hỏi phí giao và tình trạng đơn thì sáng hôm sau mới được trả lời, nhiều khách bỏ đi. Tôi muốn hai loại câu hỏi đó được trả lời trong vòng 1 phút, kể cả ban đêm."
+   },
+   "doi_tuong": {
+    "gia_tri": "Khách nhắn hỏi trên website",
+    "trich": "khách nhắn hỏi phí giao và tình trạng đơn"
+   },
+   "pham_vi": {
+    "gia_tri": "Gồm: trả lời phí giao hàng và tình trạng đơn. Không gồm: tư vấn chọn hàng, nhận đặt đơn qua chat.",
+    "trich": "Chỉ trả lời phí giao hàng và tình trạng đơn. Chưa tư vấn chọn hàng, chưa nhận đặt đơn qua chat."
+   },
+   "quy_tac": {
+    "gia_tri": "Phí giao hàng 30.000 đồng.",
+    "trich": "Phí giao hàng là 30.000 đồng."
+   },
+   "xu_ly_loi": {
+    "gia_tri": "Nhập sai mã đơn hoặc số điện thoại thì báo không tìm thấy đơn.",
+    "trich": "Nhập sai mã đơn hoặc số điện thoại thì báo là không tìm thấy đơn."
+   },
+   "tieu_chi_xong": {
+    "gia_tri": "Khách hỏi phí giao hoặc tình trạng đơn lúc nửa đêm vẫn có câu trả lời đúng trong 1 phút.",
+    "trich": "Xong khi khách hỏi phí giao hoặc tình trạng đơn lúc nửa đêm vẫn có câu trả lời đúng trong 1 phút."
+   }
+  },
+  "con_thieu": [],
+  "so_vong": 5,
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "viet": {
+  "user_stories": [
+   {
+    "id": "US1",
+    "noi_dung": "Là khách đang xem website, tôi muốn hỏi phí giao hàng qua chat bất kể giờ nào, để biết chi phí ngay mà không phải chờ đến sáng hôm sau."
+   },
+   {
+    "id": "US2",
+    "noi_dung": "Là khách đã đặt hàng, tôi muốn xem tình trạng đơn qua chat bằng mã đơn và số điện thoại đặt hàng, để yên tâm về đơn của mình kể cả ban đêm."
+   },
+   {
+    "id": "US3",
+    "noi_dung": "Là khách có câu hỏi mà chatbot không trả lời được, tôi muốn câu hỏi của mình được ghi lại, để nhân viên trả lời tôi vào sáng hôm sau."
+   }
+  ],
+  "acceptance_criteria": [
+   {
+    "id": "AC1",
+    "story": "US1",
+    "loai": "thuong",
+    "noi_dung": "Khi khách hỏi phí giao hàng, nếu chatbot đang hoạt động, thì khách nhận được câu trả lời phí giao là 30.000 đồng trong vòng 1 phút.",
+    "trich": "Phí giao hàng là 30.000 đồng."
+   },
+   {
+    "id": "AC2",
+    "story": "US1",
+    "loai": "bien",
+    "noi_dung": "Khi khách hỏi phí giao hàng lúc nửa đêm, nếu không có nhân viên trực, thì khách vẫn nhận được câu trả lời đúng trong vòng 1 phút.",
+    "trich": "khách hỏi phí giao hoặc tình trạng đơn lúc nửa đêm vẫn có câu trả lời đúng trong 1 phút"
+   },
+   {
+    "id": "AC3",
+    "story": "US2",
+    "loai": "thuong",
+    "noi_dung": "Khi khách hỏi tình trạng đơn, nếu nhập đúng mã đơn và số điện thoại đặt hàng, thì khách nhận được tình trạng đúng của đơn đó trong vòng 1 phút.",
+    "trich": "Muốn xem tình trạng đơn thì khách phải nhập mã đơn và số điện thoại đặt hàng."
+   },
+   {
+    "id": "AC4",
+    "story": "US2",
+    "loai": "bien",
+    "noi_dung": "Khi khách hỏi tình trạng đơn lúc nửa đêm, nếu nhập đúng mã đơn và số điện thoại đặt hàng, thì khách vẫn nhận được tình trạng đúng trong vòng 1 phút.",
+    "trich": "khách hỏi phí giao hoặc tình trạng đơn lúc nửa đêm vẫn có câu trả lời đúng trong 1 phút"
+   },
+   {
+    "id": "AC5",
+    "story": "US2",
+    "loai": "loi",
+    "noi_dung": "Khi khách hỏi tình trạng đơn, nếu nhập sai mã đơn hoặc số điện thoại, thì chatbot báo không tìm thấy đơn và không cho biết tình trạng đơn.",
+    "trich": "Nhập sai mã đơn hoặc số điện thoại thì báo là không tìm thấy đơn."
+   },
+   {
+    "id": "AC6",
+    "story": "US3",
+    "loai": "thuong",
+    "noi_dung": "Khi khách hỏi một câu chatbot không trả lời được, thì câu hỏi được ghi lại và nhân viên xem được để trả lời vào sáng hôm sau.",
+    "trich": "Câu nào không trả lời được thì ghi lại để nhân viên trả lời vào sáng hôm sau."
+   }
+  ],
+  "cau_hoi": [
+   {
+    "story": "US2",
+    "loai": "bien",
+    "cau": "Khách bỏ trống mã đơn hoặc số điện thoại, hoặc nhập sai nhiều lần liên tiếp, thì chatbot xử lý thế nào?"
+   },
+   {
+    "story": "US2",
+    "loai": "loi",
+    "cau": "Khi chatbot không tra được dữ liệu đơn (hệ thống đơn hàng lỗi) thì báo gì cho khách, có ghi lại để nhân viên xử lý không?"
+   },
+   {
+    "story": "US3",
+    "loai": "bien",
+    "cau": "Cần khách để lại thông tin gì để nhân viên liên hệ lại, và nếu khách không để lại hoặc gửi trùng một câu thì sao?"
+   },
+   {
+    "story": "US3",
+    "loai": "loi",
+    "cau": "Nếu việc ghi lại câu hỏi không thành công thì chatbot báo gì cho khách?"
+   },
+   {
+    "story": "US3",
+    "loai": "bien",
+    "cau": "\"Sáng hôm sau\" là trước mấy giờ, và câu hỏi gửi trong giờ có người trực thì xử lý thế nào?"
+   },
+   {
+    "story": "US1",
+    "loai": "loi",
+    "cau": "Khi chatbot không trả lời được câu hỏi phí giao trong 1 phút (ví dụ đang gặp sự cố) thì khách thấy gì?"
+   }
+  ],
+  "khong_ap_dung": [],
+  "bi_chuyen": 0
+ }
+}

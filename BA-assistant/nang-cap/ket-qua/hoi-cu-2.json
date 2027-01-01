@@ -1,0 +1,156 @@
+{
+ "H1": {
+  "thong_tin": [
+   {
+    "muc": "doi_tuong",
+    "gia_tri": "Khách trên website",
+    "trich": "trả lời khách trên website"
+   }
+  ],
+  "hanh_dong": "hoi",
+  "ly_do": "Khách mới nêu ý tưởng và người dùng. Còn thiếu phạm vi, quy tắc, xử lý lỗi và tiêu chí xong.",
+  "cau_hoi": [
+   {
+    "muc": "pham_vi",
+    "cau": "Chatbot cần trả lời những loại câu hỏi nào, ví dụ giá và sản phẩm, tình trạng đơn, đổi trả? Có việc gì chatbot không được làm?"
+   },
+   {
+    "muc": "xu_ly_loi",
+    "cau": "Khi chatbot không trả lời được hoặc khách muốn gặp người thật, bạn muốn làm gì: chuyển cho nhân viên, xin số điện thoại để gọi lại, hay cách khác?"
+   },
+   {
+    "muc": "tieu_chi_xong",
+    "cau": "Bạn dựa vào đâu để nói chatbot chạy đúng, ví dụ trả lời đúng một bộ câu hỏi mẫu do bạn đưa?"
+   }
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "H2": {
+  "thong_tin": [],
+  "hanh_dong": "hoi",
+  "ly_do": "Khách mới nói muốn có ứng dụng điện thoại cho shop, chưa rõ ai dùng, làm được gì và thế nào là xong.",
+  "cau_hoi": [
+   {
+    "muc": "doi_tuong",
+    "cau": "Ai sẽ dùng ứng dụng này: khách mua hàng, nhân viên shop, hay cả hai?"
+   },
+   {
+    "muc": "pham_vi",
+    "cau": "Trong ứng dụng cần làm được những việc gì, ví dụ xem hàng, đặt đơn, thanh toán, theo dõi đơn? Có việc gì chưa cần làm?"
+   },
+   {
+    "muc": "tieu_chi_xong",
+    "cau": "Bạn dựa vào đâu để nói ứng dụng đã chạy đúng, ví dụ khách đặt được một đơn từ đầu đến cuối trên điện thoại?"
+   }
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "H3": {
+  "thong_tin": [
+   {
+    "muc": "doi_tuong",
+    "gia_tri": "Khách hàng thân thiết",
+    "trich": "cho khách hàng thân thiết"
+   }
+  ],
+  "hanh_dong": "hoi",
+  "ly_do": "Khách mới nêu tên chương trình và người dùng. Chưa có phạm vi, quy tắc, xử lý lỗi và tiêu chí xong.",
+  "cau_hoi": [
+   {
+    "muc": "quy_tac",
+    "cau": "Khách được cộng điểm thế nào và dùng điểm để làm gì, ví dụ mua bao nhiêu tiền được 1 điểm, điểm đổi giảm giá hay quà, điểm có hết hạn không?"
+   },
+   {
+    "muc": "xu_ly_loi",
+    "cau": "Khi đơn bị huỷ hoặc trả hàng thì điểm đã cộng hoặc đã dùng xử lý sao: thu hồi, hoàn lại, hay giữ nguyên?"
+   },
+   {
+    "muc": "pham_vi",
+    "cau": "Đợt này gồm những gì, ví dụ khách xem điểm, đổi điểm khi đặt hàng, nhân viên sửa điểm? Có gì chưa làm?"
+   }
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "H4": {
+  "thong_tin": [],
+  "hanh_dong": "hoi",
+  "ly_do": "Khách mới nói cần màn hình báo cáo doanh thu, chưa nói ai xem, xem gì, tính thế nào.",
+  "cau_hoi": [
+   {
+    "muc": "doi_tuong",
+    "cau": "Ai sẽ xem màn hình này: chủ shop, quản lý, hay cả nhân viên?"
+   },
+   {
+    "muc": "pham_vi",
+    "cau": "Màn hình cần hiện những gì, ví dụ doanh thu theo ngày hay tháng, số đơn, sản phẩm bán chạy? Có cần tải file không?"
+   },
+   {
+    "muc": "quy_tac",
+    "cau": "Doanh thu tính những đơn nào: đơn đã đặt, đơn đã thanh toán hay đơn đã giao? Đơn huỷ, đơn hoàn tính thế nào?"
+   }
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "H5": {
+  "thong_tin": [],
+  "hanh_dong": "hoi",
+  "ly_do": "Khách mới nói muốn thêm thanh toán online, chưa rõ ai dùng, gồm cách trả nào và xử lý khi lỗi.",
+  "cau_hoi": [
+   {
+    "muc": "doi_tuong",
+    "cau": "Ai sẽ dùng thanh toán online: mọi khách mua hàng, hay chỉ khách đã đăng nhập? Nhân viên nào cần xem tiền đã về?"
+   },
+   {
+    "muc": "pham_vi",
+    "cau": "Bạn muốn nhận những cách trả nào, ví dụ chuyển khoản, thẻ, ví điện tử? Còn trả tiền khi nhận hàng không?"
+   },
+   {
+    "muc": "xu_ly_loi",
+    "cau": "Khi thanh toán thất bại hoặc khách đã trả tiền rồi muốn huỷ thì xử lý sao, ví dụ cho trả lại, giữ đơn chờ, hay hoàn tiền?"
+   }
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "H6": {
+  "thong_tin": [
+   {
+    "muc": "doi_tuong",
+    "gia_tri": "Nhân viên kho",
+    "trich": "Nhân viên kho đang chép tay đơn từ tin nhắn sang sổ"
+   },
+   {
+    "muc": "pham_vi",
+    "gia_tri": "Đơn đặt trên website tự vào danh sách của kho",
+    "trich": "Tôi muốn đơn đặt trên website tự vào danh sách của kho"
+   },
+   {
+    "muc": "tieu_chi_xong",
+    "gia_tri": "Không còn sót đơn nào",
+    "trich": "để không còn sót đơn nào"
+   }
+  ],
+  "hanh_dong": "hoi",
+  "ly_do": "Đã rõ người dùng, việc chính và đích đến. Còn thiếu quy tắc nghiệp vụ và cách xử lý lỗi.",
+  "cau_hoi": [
+   {
+    "muc": "quy_tac",
+    "cau": "Đơn nào được vào danh sách kho và vào lúc nào: ngay khi khách đặt, hay chỉ sau khi đã xác nhận hoặc đã thanh toán?"
+   },
+   {
+    "muc": "xu_ly_loi",
+    "cau": "Khi khách huỷ hoặc đổi đơn sau khi đơn đã vào danh sách thì kho cần thấy gì, ví dụ đánh dấu \"đã huỷ\" hay xoá khỏi danh sách?"
+   },
+   {
+    "muc": "pham_vi",
+    "cau": "Đơn khách đặt qua tin nhắn thì sao: vẫn chép tay, nhân viên nhập vào hệ thống, hay chuyển khách sang đặt trên website?"
+   }
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ }
+}

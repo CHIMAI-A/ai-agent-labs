@@ -1,0 +1,144 @@
+{
+ "H1": {
+  "thong_tin": [],
+  "hanh_dong": "hoi",
+  "ly_do": "Khách mới nêu giải pháp (chatbot AI), chưa nói vấn đề đang gặp, nên lượt này chỉ hỏi về vấn đề đứng sau.",
+  "cau_hoi": [
+   {
+    "muc": "muc_tieu",
+    "cau": "Hiện việc trả lời khách đang có gì không ổn: trả lời chậm, bỏ sót ngoài giờ, hay nhân viên quá tải vì câu hỏi lặp lại? Ai đang gặp chuyện đó?"
+   },
+   {
+    "muc": "muc_tieu",
+    "cau": "Hiện giờ khách hỏi qua đâu và ai đang trả lời, xử lý ra sao?"
+   },
+   {
+    "muc": "muc_tieu",
+    "cau": "Anh/chị sẽ nhìn vào con số nào để biết tình hình đã tốt hơn, ví dụ thời gian chờ, số tin bị bỏ sót hay số giờ nhân viên phải trả lời? Hiện con số đó đang là bao nhiêu?"
+   }
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "H2": {
+  "thong_tin": [],
+  "hanh_dong": "hoi",
+  "ly_do": "Khách nêu sẵn giải pháp (ứng dụng điện thoại riêng), chưa nói vấn đề đằng sau, nên cần làm rõ trước.",
+  "cau_hoi": [
+   {
+    "muc": "muc_tieu",
+    "cau": "Hiện shop đang gặp chuyện gì khiến anh/chị muốn có ứng dụng riêng, và ai gặp: khách khó đặt hàng, khách ít quay lại, hay nhân viên xử lý đơn vất vả?"
+   },
+   {
+    "muc": "muc_tieu",
+    "cau": "Hiện khách đang mua hàng của shop bằng cách nào, và shop đang xử lý chuyện đó ra sao?"
+   },
+   {
+    "muc": "muc_tieu",
+    "cau": "Nhìn vào con số nào thì anh/chị biết là đã tốt hơn, ví dụ số đơn, tỷ lệ khách mua lại hay thời gian xử lý một đơn? Hiện đang là bao nhiêu?"
+   }
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "H3": {
+  "thong_tin": [],
+  "hanh_dong": "hoi",
+  "ly_do": "Tích điểm là một giải pháp; khách chưa nói vấn đề cần giải quyết hay con số muốn cải thiện.",
+  "cau_hoi": [
+   {
+    "muc": "muc_tieu",
+    "cau": "Điều gì đang không ổn khiến anh/chị muốn làm tích điểm: khách mua một lần rồi không quay lại, mua ít dần, hay chuyện khác? Nhóm khách nào đang như vậy?"
+   },
+   {
+    "muc": "muc_tieu",
+    "cau": "Hiện shop đang giữ chân khách quen bằng cách nào, ví dụ giảm giá thủ công, ghi sổ, hay chưa làm gì?"
+   },
+   {
+    "muc": "muc_tieu",
+    "cau": "Anh/chị muốn con số nào thay đổi để coi là thành công, ví dụ tỷ lệ khách mua lại hoặc số đơn mỗi khách? Hiện đang là bao nhiêu và mong đạt bao nhiêu?"
+   }
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "H4": {
+  "thong_tin": [],
+  "hanh_dong": "hoi",
+  "ly_do": "Khách nêu sẵn tính năng (màn hình báo cáo), chưa nói đang vướng gì khi theo dõi doanh thu.",
+  "cau_hoi": [
+   {
+    "muc": "muc_tieu",
+    "cau": "Hiện anh/chị đang vướng gì khi theo dõi doanh thu: mất nhiều thời gian gộp số, số liệu hay sai lệch, hay biết quá muộn để kịp xử lý? Ai đang gặp chuyện đó?"
+   },
+   {
+    "muc": "muc_tieu",
+    "cau": "Hiện giờ số doanh thu được lấy từ đâu, ai tổng hợp, và mất bao lâu, bao lâu một lần?"
+   },
+   {
+    "muc": "muc_tieu",
+    "cau": "Có báo cáo rồi, anh/chị sẽ quyết định việc gì dựa vào nó, và nhìn vào đâu để biết tình hình đã tốt hơn, ví dụ thời gian tổng hợp hay số lần sai số?"
+   }
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "H5": {
+  "thong_tin": [],
+  "hanh_dong": "hoi",
+  "ly_do": "Thanh toán online là giải pháp khách nêu sẵn; chưa rõ vấn đề với cách thu tiền hiện tại.",
+  "cau_hoi": [
+   {
+    "muc": "muc_tieu",
+    "cau": "Cách thu tiền hiện tại đang có gì không ổn: khách bỏ đơn lúc trả tiền, khách không nhận hàng trả tiền mặt, hay mất công kiểm tra chuyển khoản? Ai gặp chuyện đó?"
+   },
+   {
+    "muc": "muc_tieu",
+    "cau": "Hiện khách đang trả tiền bằng những cách nào, và shop xác nhận đã nhận tiền ra sao?"
+   },
+   {
+    "muc": "muc_tieu",
+    "cau": "Anh/chị sẽ nhìn con số nào để biết đã tốt hơn, ví dụ tỷ lệ đơn bị bỏ, tỷ lệ đơn bị trả hay thời gian đối soát? Hiện đang là bao nhiêu?"
+   }
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ },
+ "H6": {
+  "thong_tin": [
+   {
+    "muc": "muc_tieu",
+    "gia_tri": "Nhân viên kho chép tay đơn từ tin nhắn sang sổ, mất khoảng 2 giờ mỗi ngày và tuần nào cũng sót vài đơn. Mong muốn không còn sót đơn.",
+    "trich": "Nhân viên kho đang chép tay đơn từ tin nhắn sang sổ, mỗi ngày mất khoảng 2 giờ và tuần nào cũng sót vài đơn."
+   },
+   {
+    "muc": "doi_tuong",
+    "gia_tri": "Nhân viên kho dùng danh sách đơn",
+    "trich": "đơn đặt trên website tự vào danh sách của kho"
+   },
+   {
+    "muc": "pham_vi",
+    "gia_tri": "Đơn đặt trên website tự vào danh sách của kho",
+    "trich": "Tôi muốn đơn đặt trên website tự vào danh sách của kho"
+   }
+  ],
+  "hanh_dong": "hoi",
+  "ly_do": "Vấn đề và người gặp đã rõ. Còn thiếu giới hạn phạm vi, quy tắc, xử lý lỗi và tiêu chí xong.",
+  "cau_hoi": [
+   {
+    "muc": "pham_vi",
+    "cau": "Đơn khách vẫn đặt qua tin nhắn thì sao: giữ cách chép tay, có chỗ cho nhân viên nhập vào cùng danh sách, hay nằm ngoài lần làm này?"
+   },
+   {
+    "muc": "quy_tac",
+    "cau": "Đơn nào thì được vào danh sách kho và vào lúc nào: ngay khi khách đặt, sau khi shop xác nhận, hay sau khi đã nhận tiền?"
+   },
+   {
+    "muc": "xu_ly_loi",
+    "cau": "Khi khách đổi ý huỷ hoặc sửa đơn, hoặc đặt trùng hai lần, thì danh sách của kho cần xử lý thế nào?"
+   }
+  ],
+  "user_stories": [],
+  "acceptance_criteria": []
+ }
+}

@@ -23,14 +23,20 @@ Chỉ trả JSON:
 {"thong_tin":[{"muc":"...","gia_tri":"...","trich":"..."}],"hanh_dong":"hoi"|"viet","ly_do":"...","cau_hoi":[{"muc":"...","cau":"..."}],"user_stories":[{"id":"US1","noi_dung":"Là ..., tôi muốn ..., để ..."}],"acceptance_criteria":[{"id":"AC1","story":"US1","noi_dung":"Khi ..., nếu ..., thì ..."}]}
 Trường không dùng thì để mảng rỗng.`;
 
-const kiem = (d) => kiemKhuon(d, { thong_tin: 'array', hanh_dong: ['hoi', 'viet'], ly_do: 'string', cau_hoi: 'array', user_stories: 'array', acceptance_criteria: 'array' })
-  ?? (d.hanh_dong === 'hoi' && !(d.cau_hoi.length >= 1 && d.cau_hoi.length <= 3 && d.cau_hoi.every((c) => MUC[c.muc] && c.cau)) ? 'CAU_HOI_SAI' : null);
+const taoKiem = (muc) => (d) => kiemKhuon(d, { thong_tin: 'array', hanh_dong: ['hoi', 'viet'], ly_do: 'string', cau_hoi: 'array', user_stories: 'array', acceptance_criteria: 'array' })
+  ?? (d.hanh_dong === 'hoi' && !(d.cau_hoi.length >= 1 && d.cau_hoi.length <= 3 && d.cau_hoi.every((c) => muc[c.muc] && c.cau)) ? 'CAU_HOI_SAI' : null);
 
-/** hoiKhach(cau_hoi) trả về lời khách. Đó có thể là người thật gõ ở bàn phím hoặc kịch bản. */
-export async function thuThap(yeuCau, { mt, hoiKhach, toiDaVong = 5, hanMs = 30 * 60_000 }) {
+const duStory = (d) => d.user_stories.length > 0 && d.user_stories.every((s) => d.acceptance_criteria.filter((a) => a.story === s.id).length >= 2);
+
+/**
+ * hoiKhach(cau_hoi) trả về lời khách. Đó có thể là người thật gõ ở bàn phím hoặc kịch bản.
+ * muc, prompt, duBai cho phép bản nâng cấp dùng lại đúng vòng lặp này với bộ mục và cách viết khác.
+ */
+export async function thuThap(yeuCau, { mt, hoiKhach, toiDaVong = 5, hanMs = 30 * 60_000, muc = MUC, prompt = PROMPT, duBai = duStory }) {
+  const kiem = taoKiem(muc);
   const loiKhach = [yeuCau], hoiThoai = [`Khách: ${yeuCau}`], biet = {}, t0 = Date.now();
   let phanHoi = '';
-  const thieu = () => Object.keys(MUC).filter((m) => !biet[m]);
+  const thieu = () => Object.keys(muc).filter((m) => !biet[m]);
   const dung = (ly_do, them = {}) => {
     const kq = { trang_thai: ly_do === 'du_thong_tin' ? 'hoan_thanh' : 'dung', ly_do_dung: ly_do, can_ba: ly_do !== 'du_thong_tin', da_biet: biet, con_thieu: thieu(), ...them };
     mt.ghi({ event: 'ket_thuc', ly_do_dung: ly_do, so_vong: kq.so_vong, con_thieu: kq.con_thieu, token: mt.ns.daDung });
@@ -40,18 +46,17 @@ export async function thuThap(yeuCau, { mt, hoiKhach, toiDaVong = 5, hanMs = 30 
     if (Date.now() - t0 > hanMs) return dung('het_thoi_gian', { so_vong: vong - 1 });
     let d;
     try {
-      d = await mt.goi({ vai: 'thu_thap', system: PROMPT, user: `<hoi_thoai>\n${hoiThoai.join('\n')}\n</hoi_thoai>\n<con_thieu>${thieu().join(', ')}</con_thieu>${phanHoi}`, kiem, maxOut: 3000 });
+      d = await mt.goi({ vai: 'thu_thap', system: prompt, user: `<hoi_thoai>\n${hoiThoai.join('\n')}\n</hoi_thoai>\n<con_thieu>${thieu().join(', ')}</con_thieu>${phanHoi}`, kiem, maxOut: 3000 });
     } catch (e) { return dung(e.code === 'BUDGET_EXHAUSTED' || e.code === 'COST_EXHAUSTED' ? 'het_ngan_sach' : 'loi_model', { so_vong: vong, loi: e.code }); }
     const biLoai = [];
     for (const t of d.thong_tin) {
-      if (!MUC[t.muc]) continue;
+      if (!muc[t.muc]) continue;
       if (coTrong(t.trich, loiKhach.join('\n'))) biet[t.muc] = { gia_tri: t.gia_tri, trich: t.trich }; else biLoai.push(t.muc);
     }
     mt.ghi({ event: 'danh_gia', vong, hanh_dong: d.hanh_dong, ly_do: d.ly_do, da_biet: Object.keys(biet), con_thieu: thieu(), trich_bi_loai: biLoai });
     phanHoi = '';
     if (d.hanh_dong === 'viet') {
-      const du = d.user_stories.length && d.user_stories.every((s) => d.acceptance_criteria.filter((a) => a.story === s.id).length >= 2);
-      if (!thieu().length && du) return dung('du_thong_tin', { so_vong: vong, user_stories: d.user_stories, acceptance_criteria: d.acceptance_criteria });
+      if (!thieu().length && duBai(d)) return dung('du_thong_tin', { so_vong: vong, user_stories: d.user_stories, acceptance_criteria: d.acceptance_criteria });
       phanHoi = `\n<chuong_trinh_tu_choi>${thieu().length ? `Chưa viết được, còn thiếu: ${thieu().join(', ')}. Trích dẫn phải đúng nguyên văn lời khách.` : 'Mỗi story cần ít nhất 2 acceptance criteria.'}</chuong_trinh_tu_choi>`;
       continue;
     }
