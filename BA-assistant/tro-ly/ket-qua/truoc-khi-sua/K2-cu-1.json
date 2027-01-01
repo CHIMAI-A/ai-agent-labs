@@ -1,0 +1,242 @@
+{
+ "ly_do_dung": "cham_gioi_han_vong",
+ "so_luot_hoi": 4,
+ "loi_khach": [
+  "Làm cho phòng khám phần mềm đặt lịch online.",
+  "Khổ nhất là buổi sáng, điện thoại bận liên tục, khoảng một phần ba cuộc gọi không có ai nghe. Lịch thì lễ tân ghi vào sổ giấy, tuần nào cũng có vài ca trùng giờ. Tôi nhìn vào số cuộc gọi nhỡ, muốn nó giảm xuống còn dưới một phần mười.",
+  "Người nhà cũng được đặt hộ bệnh nhân. Bệnh nhân tự đổi hoặc huỷ được nếu còn ít nhất 4 giờ, muộn hơn thì phải gọi điện. Nhắc lịch thì nhắn tin trước 1 ngày. Mỗi lượt khám 20 phút, mỗi bác sĩ một người một lúc. Đặt trước ít nhất 2 giờ và nhiều nhất 14 ngày. Còn thanh toán hay việc gì chưa làm thì chuyện đó tôi chưa nghĩ tới.",
+  "Việc nào làm ngay, việc nào để sau thì chuyện đó tôi chưa nghĩ tới. Hai người cùng chọn một giờ thì không được, mỗi bác sĩ một lúc chỉ khám một người. Bác sĩ nghỉ đột xuất thì lễ tân gọi từng người để dời lịch. Ai đặt mà không đến 2 lần trong 3 tháng thì không được đặt online nữa, phải gọi điện. Tin nhắc gửi không được thì tôi chưa nghĩ tới, chạy thử thấy gì thì coi là đúng cũng vậy.",
+  "Làm việc nào, để lại việc nào thì tôi chưa nghĩ tới. Mấy điều coi là xong thì đúng ý tôi: mỗi bác sĩ một giờ chỉ một người, còn dưới 4 giờ thì không tự đổi huỷ được mà phải gọi điện, đặt trước ít nhất 2 giờ và nhiều nhất 14 ngày, nhắn tin trước 1 ngày. Cần thêm gì thì tôi chưa nghĩ tới, tin nhắn gửi không được thì xử lý sao tôi cũng chưa nghĩ tới."
+ ],
+ "da_biet": [
+  {
+   "noi_dung": "Buổi sáng điện thoại bận liên tục, khoảng một phần ba cuộc gọi không ai nghe; lễ tân ghi sổ giấy, tuần nào cũng có vài ca trùng giờ. Mục tiêu: cuộc gọi nhỡ giảm còn dưới một phần mười."
+  },
+  {
+   "noi_dung": "Bệnh nhân và người nhà đặt hộ bệnh nhân"
+  },
+  {
+   "noi_dung": "Bệnh nhân tự đổi/huỷ nếu còn ít nhất 4 giờ, muộn hơn phải gọi điện; nhắn tin nhắc trước 1 ngày; mỗi lượt khám 20 phút, mỗi bác sĩ một người một lúc; đặt trước ít nhất 2 giờ, nhiều nhất 14 ngày."
+  },
+  {
+   "noi_dung": "Không cho hai người cùng đặt một giờ của một bác sĩ; bác sĩ nghỉ đột xuất thì lễ tân gọi từng người dời lịch; không đến 2 lần trong 3 tháng thì không được đặt online, phải gọi điện."
+  },
+  {
+   "noi_dung": "Mỗi bác sĩ một giờ chỉ một người; còn dưới 4 giờ không tự đổi/huỷ được, phải gọi điện; đặt trước ít nhất 2 giờ, nhiều nhất 14 ngày; nhắn tin trước 1 ngày."
+  }
+ ],
+ "user_stories": [
+  {
+   "id": "US1",
+   "noi_dung": "Là bệnh nhân, tôi muốn đặt lịch khám online với bác sĩ, để giữ được giờ khám mà không phải gọi điện vào lúc đường dây bận."
+  },
+  {
+   "id": "US2",
+   "noi_dung": "Là người nhà của bệnh nhân, tôi muốn đặt lịch khám hộ, để người thân có giờ khám dù không tự đặt."
+  },
+  {
+   "id": "US3",
+   "noi_dung": "Là bệnh nhân đã đặt lịch, tôi muốn tự đổi giờ khám, để vẫn được khám khi bận đột xuất mà không phải gọi điện."
+  },
+  {
+   "id": "US4",
+   "noi_dung": "Là bệnh nhân đã đặt lịch, tôi muốn tự huỷ lịch, để giờ khám không bị giữ khi tôi không đến được."
+  },
+  {
+   "id": "US5",
+   "noi_dung": "Là bệnh nhân đã đặt lịch, tôi muốn nhận tin nhắn nhắc trước ngày khám, để không quên đi khám."
+  },
+  {
+   "id": "US6",
+   "noi_dung": "Là lễ tân, tôi muốn dời lịch của các bệnh nhân khi bác sĩ nghỉ đột xuất, để không ai đến phòng khám mà không được khám."
+  },
+  {
+   "id": "US7",
+   "noi_dung": "Là phòng khám, chúng tôi muốn chặn đặt online với người đặt mà không đến nhiều lần, để giờ khám không bị giữ chỗ rồi bỏ trống."
+  }
+ ],
+ "acceptance_criteria": [
+  {
+   "id": "AC1",
+   "story": "US1",
+   "loai": "thuong",
+   "noi_dung": "Khi bệnh nhân đặt một giờ khám, nếu bác sĩ chưa có ai ở giờ đó và giờ đó nằm trong khoảng được đặt, thì lịch được ghi nhận cho bệnh nhân với bác sĩ, dài 20 phút.",
+   "trich": "Mỗi lượt khám 20 phút, mỗi bác sĩ một người một lúc."
+  },
+  {
+   "id": "AC2",
+   "story": "US1",
+   "loai": "loi",
+   "noi_dung": "Khi bệnh nhân đặt một giờ khám, nếu bác sĩ đã có người ở giờ đó, thì lịch mới không được ghi nhận.",
+   "trich": "Hai người cùng chọn một giờ thì không được, mỗi bác sĩ một lúc chỉ khám một người."
+  },
+  {
+   "id": "AC3",
+   "story": "US1",
+   "loai": "bien",
+   "noi_dung": "Khi bệnh nhân đặt lịch, nếu giờ khám còn đúng 2 giờ nữa, thì lịch được ghi nhận.",
+   "trich": "Đặt trước ít nhất 2 giờ và nhiều nhất 14 ngày."
+  },
+  {
+   "id": "AC4",
+   "story": "US1",
+   "loai": "bien",
+   "noi_dung": "Khi bệnh nhân đặt lịch, nếu giờ khám còn dưới 2 giờ nữa hoặc xa hơn 14 ngày, thì lịch không được ghi nhận.",
+   "trich": "đặt trước ít nhất 2 giờ và nhiều nhất 14 ngày"
+  },
+  {
+   "id": "AC5",
+   "story": "US2",
+   "loai": "thuong",
+   "noi_dung": "Khi người nhà đặt lịch hộ, nếu giờ khám còn trống và nằm trong khoảng được đặt, thì lịch được ghi nhận cho bệnh nhân được đặt hộ.",
+   "trich": "Người nhà cũng được đặt hộ bệnh nhân."
+  },
+  {
+   "id": "AC6",
+   "story": "US2",
+   "loai": "loi",
+   "noi_dung": "Khi người nhà đặt lịch hộ, nếu bác sĩ đã có người ở giờ đó, thì lịch mới không được ghi nhận.",
+   "trich": "mỗi bác sĩ một giờ chỉ một người"
+  },
+  {
+   "id": "AC7",
+   "story": "US3",
+   "loai": "thuong",
+   "noi_dung": "Khi bệnh nhân đổi giờ khám, nếu lịch cũ còn hơn 4 giờ và giờ mới đặt được, thì lịch chuyển sang giờ mới và giờ cũ trống lại.",
+   "trich": "Bệnh nhân tự đổi hoặc huỷ được nếu còn ít nhất 4 giờ"
+  },
+  {
+   "id": "AC8",
+   "story": "US3",
+   "loai": "bien",
+   "noi_dung": "Khi bệnh nhân đổi lịch, nếu còn đúng 4 giờ trước giờ khám, thì bệnh nhân vẫn tự đổi được.",
+   "trich": "Bệnh nhân tự đổi hoặc huỷ được nếu còn ít nhất 4 giờ"
+  },
+  {
+   "id": "AC9",
+   "story": "US3",
+   "loai": "loi",
+   "noi_dung": "Khi bệnh nhân đổi lịch, nếu còn dưới 4 giờ, thì lịch giữ nguyên và bệnh nhân được báo phải gọi điện.",
+   "trich": "còn dưới 4 giờ thì không tự đổi huỷ được mà phải gọi điện"
+  },
+  {
+   "id": "AC10",
+   "story": "US3",
+   "loai": "loi",
+   "noi_dung": "Khi bệnh nhân đổi lịch, nếu giờ mới của bác sĩ đã có người, thì lịch cũ được giữ nguyên.",
+   "trich": "Hai người cùng chọn một giờ thì không được"
+  },
+  {
+   "id": "AC11",
+   "story": "US4",
+   "loai": "thuong",
+   "noi_dung": "Khi bệnh nhân huỷ lịch, nếu còn hơn 4 giờ trước giờ khám, thì lịch được huỷ.",
+   "trich": "Bệnh nhân tự đổi hoặc huỷ được nếu còn ít nhất 4 giờ"
+  },
+  {
+   "id": "AC12",
+   "story": "US4",
+   "loai": "bien",
+   "noi_dung": "Khi bệnh nhân huỷ lịch, nếu còn đúng 4 giờ trước giờ khám, thì lịch vẫn được huỷ.",
+   "trich": "Bệnh nhân tự đổi hoặc huỷ được nếu còn ít nhất 4 giờ"
+  },
+  {
+   "id": "AC13",
+   "story": "US4",
+   "loai": "loi",
+   "noi_dung": "Khi bệnh nhân huỷ lịch, nếu còn dưới 4 giờ, thì lịch giữ nguyên và bệnh nhân được báo phải gọi điện.",
+   "trich": "muộn hơn thì phải gọi điện"
+  },
+  {
+   "id": "AC14",
+   "story": "US5",
+   "loai": "thuong",
+   "noi_dung": "Khi còn 1 ngày đến ngày khám, nếu lịch còn hiệu lực, thì bệnh nhân nhận một tin nhắn nhắc lịch.",
+   "trich": "Nhắc lịch thì nhắn tin trước 1 ngày."
+  },
+  {
+   "id": "AC15",
+   "story": "US6",
+   "loai": "thuong",
+   "noi_dung": "Khi bác sĩ nghỉ đột xuất, nếu lễ tân gọi được bệnh nhân và thống nhất giờ mới còn trống, thì lịch được chuyển sang giờ mới.",
+   "trich": "Bác sĩ nghỉ đột xuất thì lễ tân gọi từng người để dời lịch."
+  },
+  {
+   "id": "AC16",
+   "story": "US7",
+   "loai": "thuong",
+   "noi_dung": "Khi một người đặt lịch online, nếu người đó đã đặt mà không đến 2 lần trong 3 tháng, thì lịch không được ghi nhận và người đó được báo phải gọi điện.",
+   "trich": "Ai đặt mà không đến 2 lần trong 3 tháng thì không được đặt online nữa, phải gọi điện."
+  },
+  {
+   "id": "AC17",
+   "story": "US7",
+   "loai": "bien",
+   "noi_dung": "Khi một người đặt lịch online, nếu người đó mới không đến 1 lần trong 3 tháng, thì người đó vẫn đặt được.",
+   "trich": "Ai đặt mà không đến 2 lần trong 3 tháng thì không được đặt online nữa"
+  }
+ ],
+ "cau_hoi": [
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Bệnh nhân có được chọn bác sĩ không, và sau khi đặt xong thì được xác nhận bằng cách nào?"
+  },
+  {
+   "story": "US2",
+   "loai": "bien",
+   "cau": "Một người nhà được đặt hộ tối đa mấy người, và người nhà có được đổi, huỷ lịch đã đặt hộ không?"
+  },
+  {
+   "story": "US4",
+   "loai": "bien",
+   "cau": "Lịch đã huỷ thì giờ đó có mở lại cho người khác đặt ngay không?"
+  },
+  {
+   "story": "US5",
+   "loai": "bien",
+   "cau": "Lịch đặt khi chỉ còn dưới 1 ngày thì có gửi tin nhắc không? Tin gửi vào giờ nào?"
+  },
+  {
+   "story": "US5",
+   "loai": "loi",
+   "cau": "Tin nhắc gửi không được thì xử lý thế nào?"
+  },
+  {
+   "story": "US6",
+   "loai": "bien",
+   "cau": "Khi bác sĩ nghỉ, có được chuyển bệnh nhân sang bác sĩ khác không, và giờ của bác sĩ nghỉ có bị khoá đặt online không?"
+  },
+  {
+   "story": "US6",
+   "loai": "loi",
+   "cau": "Lễ tân gọi không được bệnh nhân thì xử lý lịch đó thế nào?"
+  },
+  {
+   "story": "US7",
+   "loai": "bien",
+   "cau": "Bị chặn đến bao giờ thì được đặt online lại, và số lần không đến tính theo bệnh nhân hay theo người đặt hộ?"
+  },
+  {
+   "story": "US7",
+   "loai": "loi",
+   "cau": "Ai ghi nhận là bệnh nhân không đến, và ghi nhầm thì ai được sửa?"
+  }
+ ],
+ "khong_ap_dung": [],
+ "bi_chuyen": 0,
+ "chua_xet": [],
+ "khach_da_noi": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F9",
+  "F10"
+ ],
+ "giay": 129
+}

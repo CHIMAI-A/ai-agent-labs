@@ -1,0 +1,7 @@
+{"run_id":"f95407fd","t_ms":1,"event":"bat_dau","luc":"2027-01-01T04:40:06.309Z","ten":"tro-ly","dau_vao":"cham-2"}
+{"run_id":"f95407fd","t_ms":23547,"event":"llm","vai":"cham","attempt":1,"ok":true,"ms":23544,"tokens_used":2154,"usd_used":0.005028}
+{"run_id":"f95407fd","t_ms":33802,"event":"llm","vai":"cham","attempt":1,"ok":true,"ms":33798,"tokens_used":4188,"usd_used":0.009976}
+{"run_id":"f95407fd","t_ms":41845,"event":"llm","vai":"cham","attempt":1,"ok":true,"ms":41840,"tokens_used":6535,"usd_used":0.01535}
+{"run_id":"f95407fd","t_ms":46069,"event":"llm","vai":"cham","attempt":1,"ok":true,"ms":46064,"tokens_used":8522,"usd_used":0.020004}
+{"run_id":"f95407fd","t_ms":53312,"event":"llm","vai":"cham","attempt":1,"ok":true,"ms":53306,"tokens_used":10560,"usd_used":0.024984}
+{"run_id":"f95407fd","t_ms":59953,"event":"llm","vai":"cham","attempt":1,"ok":true,"ms":59946,"tokens_used":12704,"usd_used":0.03}

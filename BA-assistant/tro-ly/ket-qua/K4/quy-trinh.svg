@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3060" height="790" viewBox="0 0 3060 790" font-family="Arial" font-size="12">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker><marker id="open" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#fff" stroke="#333"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="40" y="40" width="2940" height="540" fill="none" stroke="#333"/>
+<text x="55.0" y="314.0" text-anchor="middle" transform="rotate(-90 55.0 310.0)">Nhà trọ</text>
+<rect x="70" y="40" width="2910" height="180" fill="none" stroke="#333"/>
+<text x="85.0" y="134.0" text-anchor="middle" transform="rotate(-90 85.0 130.0)">Chủ trọ</text>
+<rect x="70" y="220" width="2910" height="180" fill="none" stroke="#333"/>
+<text x="85.0" y="314.0" text-anchor="middle" transform="rotate(-90 85.0 310.0)">Ứng dụng</text>
+<rect x="70" y="400" width="2910" height="180" fill="none" stroke="#333"/>
+<text x="85.0" y="494.0" text-anchor="middle" transform="rotate(-90 85.0 490.0)">Em chủ trọ (dãy 2)</text>
+<circle cx="180.0" cy="130.0" r="18.0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="180.0" y="134.0" text-anchor="middle" font-size="16">⏱</text>
+<rect x="300" y="90" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="350.0" y="127.0" text-anchor="middle">Ghi số điện</text><text x="350.0" y="141.0" text-anchor="middle">từng phòng</text>
+<rect x="470" y="270" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="520.0" y="307.0" text-anchor="middle">Tính tiền từng</text><text x="520.0" y="321.0" text-anchor="middle">phòng</text>
+<rect x="640" y="90" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="690.0" y="127.0" text-anchor="middle">Nhắn tiền phòng</text><text x="690.0" y="141.0" text-anchor="middle">cho người thuê</text>
+<polygon points="860.0,285 885,310.0 860.0,335 835,310.0" fill="#fff" stroke="#333"/>
+<text x="860.0" y="314.0" text-anchor="middle" font-size="20">×</text>
+<rect x="980" y="90" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="1030.0" y="127.0" text-anchor="middle">Nhắc người đóng</text><text x="1030.0" y="141.0" text-anchor="middle">trễ</text>
+<polygon points="1200.0,285 1225,310.0 1200.0,335 1175,310.0" fill="#fff" stroke="#333"/>
+<text x="1200.0" y="314.0" text-anchor="middle" font-size="20">×</text>
+<rect x="1320" y="270" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="1370.0" y="307.0" text-anchor="middle">Cộng tiền phạt</text><text x="1370.0" y="321.0" text-anchor="middle">50.000 đồng</text>
+<polygon points="1540.0,285 1565,310.0 1540.0,335 1515,310.0" fill="#fff" stroke="#333"/>
+<text x="1540.0" y="314.0" text-anchor="middle" font-size="20">×</text>
+<polygon points="1710.0,285 1735,310.0 1710.0,335 1685,310.0" fill="#fff" stroke="#333"/>
+<text x="1710.0" y="314.0" text-anchor="middle" font-size="20">×</text>
+<polygon points="1880.0,105 1905,130.0 1880.0,155 1855,130.0" fill="#fff" stroke="#333"/>
+<text x="1880.0" y="134.0" text-anchor="middle" font-size="20">×</text>
+<rect x="2000" y="90" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="2050.0" y="127.0" text-anchor="middle">Dò phòng của</text><text x="2050.0" y="141.0" text-anchor="middle">khoản chuyển</text>
+<polygon points="2220.0,105 2245,130.0 2220.0,155 2195,130.0" fill="#fff" stroke="#333"/>
+<text x="2220.0" y="134.0" text-anchor="middle" font-size="20">×</text>
+<rect x="2340" y="450" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="2390.0" y="487.0" text-anchor="middle">Thu tiền mặt và</text><text x="2390.0" y="501.0" text-anchor="middle">ghi khoản thu</text>
+<polygon points="2560.0,285 2585,310.0 2560.0,335 2535,310.0" fill="#fff" stroke="#333"/>
+<text x="2560.0" y="314.0" text-anchor="middle" font-size="20">×</text>
+<rect x="2680" y="270" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="2730.0" y="307.0" text-anchor="middle">Ghi phòng đã</text><text x="2730.0" y="321.0" text-anchor="middle">đóng tiền</text>
+<circle cx="2900.0" cy="310.0" r="18.0" fill="#fff" stroke="#333" stroke-width="3"/>
+<rect x="40" y="640" width="2940" height="70" fill="none" stroke="#333"/>
+<text x="55.0" y="679.0" text-anchor="middle" transform="rotate(-90 55.0 675.0)">Người thuê</text>
+<polyline points="198,130 300,130" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="400,130 520,130 520,270" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="570,310 690,310 690,170" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="740,130 860,130 860,285" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="860,335 860,384 1540,384 1540,335" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="885,310 1030,310 1030,170" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1080,130 1200,130 1200,285" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1225,310 1320,310" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1200,335 1200,362 1540,362 1540,335" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1420,310 1515,310" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1565,310 1685,310" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1710,285 1710,130 1855,130" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1710,335 1710,490 2340,490" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1880,155 1880,182 2220,182 2220,155" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1905,130 2000,130" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2100,130 2195,130" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2245,130 2560,130 2560,285" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2440,490 2560,490 2560,335" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2585,310 2680,310" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2780,310 2882,310" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="740,130 760,130 760,640" fill="none" stroke="#333" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="1080,130 1100,130 1100,640" fill="none" stroke="#333" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="2390,640 2390,530" fill="none" stroke="#333" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="180.0" y="163.0" text-anchor="middle" font-size="11">Đến kỳ tính</text><text x="180.0" y="177.0" text-anchor="middle" font-size="11">tiền</text>
+<text x="798.0" y="307.0" text-anchor="middle" font-size="11">Đóng trong</text><text x="798.0" y="321.0" text-anchor="middle" font-size="11">hạn?</text>
+<text x="1138.0" y="307.0" text-anchor="middle" font-size="11">Đến mức bị</text><text x="1138.0" y="321.0" text-anchor="middle" font-size="11">phạt?</text>
+<text x="1540.0" y="278.0" text-anchor="middle" font-size="11">Hết xét phạt?</text>
+<text x="1781.0" y="307.0" text-anchor="middle" font-size="11">Trả bằng cách</text><text x="1781.0" y="321.0" text-anchor="middle" font-size="11">nào?</text>
+<text x="1880.0" y="84.0" text-anchor="middle" font-size="11">Có ghi số</text><text x="1880.0" y="98.0" text-anchor="middle" font-size="11">phòng?</text>
+<text x="2220.0" y="98.0" text-anchor="middle" font-size="11">Đã biết phòng?</text>
+<text x="2489.0" y="314.0" text-anchor="middle" font-size="11">Đã nhận tiền?</text>
+<text x="2900.0" y="343.0" text-anchor="middle" font-size="11">Tiền phòng đã</text><text x="2900.0" y="357.0" text-anchor="middle" font-size="11">được ghi nhận</text>
+<text x="891.0" y="363.0" text-anchor="middle" font-size="11">Đúng hạn</text>
+<text x="957.0" y="303.0" text-anchor="middle" font-size="11">Trễ</text>
+<text x="1272.0" y="289.0" text-anchor="middle" font-size="11">Quá ngày 10,</text><text x="1272.0" y="303.0" text-anchor="middle" font-size="11">phòng thường</text>
+<text x="1151.0" y="347.0" text-anchor="middle" font-size="11">Chưa, hoặc</text><text x="1151.0" y="361.0" text-anchor="middle" font-size="11">công nhân đóng</text><text x="1151.0" y="375.0" text-anchor="middle" font-size="11">đến ngày 17</text>
+<text x="1753.0" y="211.0" text-anchor="middle" font-size="11">Chuyển khoản</text>
+<text x="1759.0" y="378.0" text-anchor="middle" font-size="11">Tiền mặt ở dãy</text><text x="1759.0" y="392.0" text-anchor="middle" font-size="11">2</text>
+<text x="1893.0" y="172.0" text-anchor="middle" font-size="11">Có</text>
+<text x="1952.0" y="123.0" text-anchor="middle" font-size="11">Thiếu</text>
+<text x="2402.0" y="123.0" text-anchor="middle" font-size="11">Đã rõ</text>
+<text x="806.0" y="389.0" text-anchor="middle" font-size="11">Số tiền phòng</text>
+<text x="1131.0" y="287.0" text-anchor="middle" font-size="11">Lời nhắc</text>
+<text x="2421.0" y="611.0" text-anchor="middle" font-size="11">Tiền mặt</text>
+</svg>

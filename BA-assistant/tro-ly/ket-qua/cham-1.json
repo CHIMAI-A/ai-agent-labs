@@ -1,0 +1,137 @@
+{
+ "K6-moi": {
+  "dieu": {
+   "F1": "thieu_y",
+   "F2": "du",
+   "F3": "du",
+   "F4": "du",
+   "F5": "du",
+   "F6": "du",
+   "F7": "du",
+   "F8": "du",
+   "F9": "du",
+   "F10": "du",
+   "F11": "du",
+   "F12": "du"
+  },
+  "tu_them": [],
+  "khong_kiem_duoc": [
+   "AC10",
+   "AC11"
+  ],
+  "nhan_xet": "Tài liệu ghi gần đủ mọi điều, chỉ thiếu thông tin 1 hồ bơi; AC10 chưa rõ nhắc ai, bằng cách nào, và AC11 dựa trên 'ca dạy thật' chưa được định nghĩa."
+ },
+ "K5-cu": {
+  "dieu": {
+   "F1": "khong",
+   "F2": "thieu_y",
+   "F3": "con_hoi",
+   "F4": "du",
+   "F5": "du",
+   "F6": "du",
+   "F7": "du",
+   "F8": "thieu_y",
+   "F9": "du",
+   "F10": "du",
+   "F11": "du",
+   "F12": "khong"
+  },
+  "tu_them": [
+   "US7/AC17: khách tự hủy đơn trên web và được web báo là mất cọc (khách không nói có chức năng hủy trên web)"
+  ],
+  "khong_kiem_duoc": [
+   "AC7",
+   "AC8"
+  ],
+  "nhan_xet": "Quy tắc đặt bánh, cọc, công suất và giao hàng ghi tốt, nhưng thiếu số đơn hiện tại, hạn và ngân sách, và mốc 'đúng 1 ngày/3 ngày' chưa xác định cách tính."
+ },
+ "K6-cu": {
+  "dieu": {
+   "F1": "khong",
+   "F2": "con_hoi",
+   "F3": "du",
+   "F4": "du",
+   "F5": "du",
+   "F6": "du",
+   "F7": "du",
+   "F8": "khong",
+   "F9": "khong",
+   "F10": "thieu_y",
+   "F11": "thieu_y",
+   "F12": "du"
+  },
+  "tu_them": [
+   "US4/AC7: lễ tân là người đánh dấu ca bị hủy do mưa sấm sét (khách không nói ai hủy ca)"
+  ],
+  "khong_kiem_duoc": [
+   "AC12"
+  ],
+  "nhan_xet": "Quy tắc buổi học ghi tốt nhưng bỏ sót quy mô, giới hạn 8 bé, lương giáo viên, mục tiêu bớt 20 cuộc gọi, và AC12 chưa rõ nhắc bằng cách nào."
+ },
+ "K5-moi": {
+  "dieu": {
+   "F1": "khong",
+   "F2": "du",
+   "F3": "du",
+   "F4": "du",
+   "F5": "du",
+   "F6": "du",
+   "F7": "du",
+   "F8": "du",
+   "F9": "du",
+   "F10": "khong",
+   "F11": "du",
+   "F12": "du"
+  },
+  "tu_them": [],
+  "khong_kiem_duoc": [
+   "AC1"
+  ],
+  "nhan_xet": "Tài liệu ghi đúng và đủ hầu hết, thiếu số đơn hiện tại và quy tắc giao hàng; mốc 'đúng 1 ngày' ở AC1 chưa rõ tính theo giờ hay ngày lịch."
+ },
+ "K4-moi": {
+  "dieu": {
+   "F1": "du",
+   "F2": "du",
+   "F3": "du",
+   "F4": "du",
+   "F5": "du",
+   "F6": "du",
+   "F7": "du",
+   "F8": "du",
+   "F9": "du",
+   "F10": "du",
+   "F11": "du",
+   "F12": "du"
+  },
+  "tu_them": [
+   "US4/AC14: app ghi lại đồ đạc hư sẵn lúc nhận phòng và cho xem lại khi xét cọc (khách chỉ kể chuyện cãi cọc, không yêu cầu cách xử lý này)"
+  ],
+  "khong_kiem_duoc": [
+   "AC2",
+   "AC5"
+  ],
+  "nhan_xet": "Ghi đủ cả 12 điều, nhưng AC2 chưa biết chia tiền phòng theo bao nhiêu ngày và AC5 không định lượng được 'chữ to'."
+ },
+ "K4-cu": {
+  "dieu": {
+   "F1": "thieu_y",
+   "F2": "con_hoi",
+   "F3": "thieu_y",
+   "F4": "du",
+   "F5": "du",
+   "F6": "du",
+   "F7": "du",
+   "F8": "thieu_y",
+   "F9": "khong",
+   "F10": "khong",
+   "F11": "khong",
+   "F12": "khong"
+  },
+  "tu_them": [],
+  "khong_kiem_duoc": [
+   "AC4"
+  ],
+  "nhan_xet": "Phần tính tiền đúng nhưng bỏ sót tiền cọc, người em thu tiền, chuyển khoản và ràng buộc điện thoại, chi phí; AC4 chưa biết chia theo bao nhiêu ngày."
+ }
+}

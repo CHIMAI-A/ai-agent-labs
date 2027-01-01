@@ -1,0 +1,696 @@
+{
+ "yeu_cau": "Tôi muốn thêm mã giảm giá cho website.",
+ "y_dinh": "Solution Bias (khách nêu sẵn giải pháp, chưa nói vấn đề)",
+ "hieu_la": "Bạn muốn mã giảm giá kéo khách quay lại mua lần hai. Quy tắc chính đã rõ, còn cách phát mã và cách tính khi đơn lẫn hàng hoặc trả hàng thì chưa chốt.",
+ "so_luot_hoi": 4,
+ "hoi_thoai": [
+  "Khách: Tôi muốn thêm mã giảm giá cho website.",
+  "BA: Bạn muốn mã giảm giá giải quyết chuyện gì? Ví dụ: kéo khách mới, khiến khách cũ quay lại, đẩy hàng tồn hay giảm việc bỏ giỏ hàng; hiện con số đó đang là bao nhiêu và bạn mong đạt bao nhiêu? Hiện giờ bạn giảm giá cho khách bằng cách nào? Ví dụ: sửa giá trực tiếp, trừ tiền thủ công khi khách nhắn tin, hay chưa từng giảm; ai làm việc đó và hay vướng ở đâu? Mã giảm giá dành cho ai? Ví dụ: mọi khách, chỉ khách mới, chỉ khách thân thiết; khách chưa đăng nhập có dùng được không, và nhân viên có được nhập mã hộ khách không?",
+  "Khách: Cái khó của tôi là phần lớn khách chỉ mua một lần rồi không quay lại. Giờ trong 3 tháng chỉ khoảng 10% khách mua lần hai, tôi muốn lên 20%.\nHiện khách nhắn tin xin thì nhân viên tự giảm tay, hay tính nhầm tiền.\nMã thì chỉ dành cho khách đã có ít nhất một đơn giao thành công. Còn chuyện khách chưa đăng nhập hay nhân viên nhập mã hộ thì tôi chưa nghĩ tới.",
+  "BA: Mã giảm theo quy tắc nào? Ví dụ: giảm theo phần trăm hay số tiền, có mức tối đa hoặc đơn tối thiểu không, dùng được trong bao lâu, mỗi khách dùng mấy lần? Khi dùng mã bị trục trặc thì bạn muốn xử lý ra sao? Ví dụ: khách nhập sai, mã hết hạn, một người lập nhiều tài khoản để lấy mã, hai mã cùng nhập một đơn? Đơn đã dùng mã mà bị huỷ hoặc trả hàng thì sao? Ví dụ: mã có được cấp lại không, trả một phần thì hoàn tiền tính thế nào?",
+  "Khách: Mã giảm 10%, tối đa 50.000 đồng, đơn phải từ 300.000 đồng không tính phí giao hàng. Mã dùng trong 30 ngày từ ngày khách nhận, mỗi mã dùng một lần.\nNhập sai hay hết hạn thì nói rõ lý do, khách vẫn đặt được đơn với giá gốc. Mỗi đơn chỉ một mã, hàng đang giảm giá sẵn thì không được áp mã. Còn chuyện lập nhiều tài khoản để lấy mã thì tôi chưa nghĩ tới.\nKhách huỷ đơn thì trả lại mã nếu còn hạn. Trả một phần hàng thì hoàn theo số tiền khách thật sự đã trả cho món đó.",
+  "BA: Ai được làm gì với mã? Ví dụ: ai tạo và đổi mức giảm, có cần người duyệt không, nhân viên có còn được tự giảm tay hay cấp thêm mã cho khách không? Khách và nhân viên cần được báo gì? Ví dụ: khách nhận mã qua đâu, có nhắc trước khi mã hết hạn không, có báo khi mã được trả lại không? Có giới hạn nào phải theo không? Ví dụ: ngân sách giảm giá mỗi tháng, thời điểm cần chạy, quy định về khuyến mãi mà bạn phải tuân thủ?",
+  "Khách: Chỉ chủ shop được tạo và tắt mã, nhân viên chỉ được xem. Có cần người duyệt, hay nhân viên còn được tự giảm tay không thì tôi chưa nghĩ tới.\nKhách nhận mã qua đâu, có nhắc sắp hết hạn hay báo khi trả lại mã thì tôi cũng chưa nghĩ tới.\nNgân sách, thời điểm chạy hay quy định khuyến mãi thì chuyện đó tôi chưa nghĩ tới.",
+  "BA: Khi nào khách được phát mã, và được phát mấy lần? Ví dụ: chỉ một mã sau đơn giao thành công đầu tiên, hay sau mỗi đơn giao thành công; đang có mã chưa dùng thì có phát thêm không? Đơn có cả hàng đang giảm giá và hàng giá thường thì mã có áp cho phần giá thường không? Mức 300.000 đồng và 10% tính trên phần nào? Khi khách trả hàng thì tính tiền giảm thế nào? Ví dụ: tiền giảm chia cho từng món ra sao, phần giữ lại dưới 300.000 đồng có thu lại tiền đã giảm không, trả hết hàng thì có được trả lại mã không?",
+  "Khách: Khi nào phát mã, phát mấy lần, đang còn mã chưa dùng thì có phát thêm không thì tôi chưa nghĩ tới.\nHàng đang giảm giá sẵn thì không được áp mã. Còn đơn lẫn cả hai loại thì mức 300.000 đồng và 10% tính trên phần nào, tôi chưa nghĩ tới.\nTrả một phần hàng thì hoàn theo số tiền khách thật sự đã trả cho món đó. Chia tiền giảm cho từng món, có thu lại khi phần giữ lại dưới 300.000 đồng, hay trả hết thì có trả lại mã không thì tôi chưa nghĩ tới."
+ ],
+ "loi_khach": [
+  "Tôi muốn thêm mã giảm giá cho website.",
+  "Cái khó của tôi là phần lớn khách chỉ mua một lần rồi không quay lại. Giờ trong 3 tháng chỉ khoảng 10% khách mua lần hai, tôi muốn lên 20%.\nHiện khách nhắn tin xin thì nhân viên tự giảm tay, hay tính nhầm tiền.\nMã thì chỉ dành cho khách đã có ít nhất một đơn giao thành công. Còn chuyện khách chưa đăng nhập hay nhân viên nhập mã hộ thì tôi chưa nghĩ tới.",
+  "Mã giảm 10%, tối đa 50.000 đồng, đơn phải từ 300.000 đồng không tính phí giao hàng. Mã dùng trong 30 ngày từ ngày khách nhận, mỗi mã dùng một lần.\nNhập sai hay hết hạn thì nói rõ lý do, khách vẫn đặt được đơn với giá gốc. Mỗi đơn chỉ một mã, hàng đang giảm giá sẵn thì không được áp mã. Còn chuyện lập nhiều tài khoản để lấy mã thì tôi chưa nghĩ tới.\nKhách huỷ đơn thì trả lại mã nếu còn hạn. Trả một phần hàng thì hoàn theo số tiền khách thật sự đã trả cho món đó.",
+  "Chỉ chủ shop được tạo và tắt mã, nhân viên chỉ được xem. Có cần người duyệt, hay nhân viên còn được tự giảm tay không thì tôi chưa nghĩ tới.\nKhách nhận mã qua đâu, có nhắc sắp hết hạn hay báo khi trả lại mã thì tôi cũng chưa nghĩ tới.\nNgân sách, thời điểm chạy hay quy định khuyến mãi thì chuyện đó tôi chưa nghĩ tới.",
+  "Khi nào phát mã, phát mấy lần, đang còn mã chưa dùng thì có phát thêm không thì tôi chưa nghĩ tới.\nHàng đang giảm giá sẵn thì không được áp mã. Còn đơn lẫn cả hai loại thì mức 300.000 đồng và 10% tính trên phần nào, tôi chưa nghĩ tới.\nTrả một phần hàng thì hoàn theo số tiền khách thật sự đã trả cho món đó. Chia tiền giảm cho từng món, có thu lại khi phần giữ lại dưới 300.000 đồng, hay trả hết thì có trả lại mã không thì tôi chưa nghĩ tới."
+ ],
+ "da_biet": [
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Muốn thêm tính năng mã giảm giá cho website.",
+   "trich": "Tôi muốn thêm mã giảm giá cho website."
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Vấn đề: phần lớn khách chỉ mua một lần rồi không quay lại.",
+   "trich": "phần lớn khách chỉ mua một lần rồi không quay lại"
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Hiện trong 3 tháng chỉ khoảng 10% khách mua lần hai, mong muốn 20%.",
+   "trich": "trong 3 tháng chỉ khoảng 10% khách mua lần hai, tôi muốn lên 20%"
+  },
+  {
+   "tang": "chuyen_doi",
+   "noi_dung": "Hiện khách nhắn tin xin thì nhân viên tự giảm tay và hay tính nhầm tiền.",
+   "trich": "khách nhắn tin xin thì nhân viên tự giảm tay, hay tính nhầm tiền"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Mã chỉ dành cho khách đã có ít nhất một đơn giao thành công.",
+   "trich": "Mã thì chỉ dành cho khách đã có ít nhất một đơn giao thành công."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Mã giảm 10%, tối đa 50.000 đồng; đơn phải từ 300.000 đồng không tính phí giao hàng.",
+   "trich": "Mã giảm 10%, tối đa 50.000 đồng, đơn phải từ 300.000 đồng không tính phí giao hàng."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Mã dùng trong 30 ngày từ ngày khách nhận, mỗi mã dùng một lần.",
+   "trich": "Mã dùng trong 30 ngày từ ngày khách nhận, mỗi mã dùng một lần."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Mã sai hoặc hết hạn thì báo rõ lý do, khách vẫn đặt được đơn giá gốc.",
+   "trich": "Nhập sai hay hết hạn thì nói rõ lý do, khách vẫn đặt được đơn với giá gốc."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Mỗi đơn một mã; hàng đang giảm giá sẵn không được áp mã.",
+   "trich": "Mỗi đơn chỉ một mã, hàng đang giảm giá sẵn thì không được áp mã."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Khách huỷ đơn thì trả lại mã nếu còn hạn.",
+   "trich": "Khách huỷ đơn thì trả lại mã nếu còn hạn."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Trả một phần hàng thì hoàn theo số tiền khách thật sự đã trả cho món đó.",
+   "trich": "Trả một phần hàng thì hoàn theo số tiền khách thật sự đã trả cho món đó."
+  },
+  {
+   "tang": "nguoi_lien_quan",
+   "noi_dung": "Chỉ chủ shop được tạo và tắt mã; nhân viên chỉ được xem.",
+   "trich": "Chỉ chủ shop được tạo và tắt mã, nhân viên chỉ được xem."
+  }
+ ],
+ "gia_dinh": [
+  "Nhân viên không được cấp thêm mã cho khách, vì chỉ chủ shop được tạo mã.",
+  "Giảm giá là lý do đủ để khách quay lại mua lần hai."
+ ],
+ "user_stories": [
+  {
+   "id": "US1",
+   "tieu_de": "Dùng mã giảm giá khi đặt đơn",
+   "la": "khách đã có ít nhất một đơn giao thành công",
+   "muon": "áp mã giảm giá vào đơn mới",
+   "de": "được giảm tiền khi mua tiếp, giúp shop có thêm khách quay lại và bớt tính nhầm do giảm tay",
+   "invest": {
+    "I": true,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": false,
+    "T": true
+   },
+   "invest_ghi_chu": "E: chưa rõ khi nào phát mã, phát mấy lần và cách tính khi đơn lẫn hàng đang giảm giá. S: nhiều quy tắc, nếu đội làm thấy quá lớn thì tách phần tính tiền và phần kiểm tra mã."
+  },
+  {
+   "id": "US2",
+   "tieu_de": "Xử lý mã và tiền khi huỷ đơn hoặc trả hàng",
+   "la": "khách đã đặt đơn có dùng mã giảm giá",
+   "muon": "được trả lại mã khi huỷ đơn và được hoàn đúng số tiền khi trả hàng",
+   "de": "không mất quyền lợi và không bị hoàn sai tiền",
+   "invest": {
+    "I": false,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "I: cần US1 có trước. E: chưa rõ cách chia tiền giảm cho từng món."
+  },
+  {
+   "id": "US3",
+   "tieu_de": "Quản lý quyền tạo và tắt mã",
+   "la": "chủ shop",
+   "muon": "là người duy nhất được tạo và tắt mã, còn nhân viên chỉ được xem",
+   "de": "mức giảm được kiểm soát, không bị đổi tuỳ tiện",
+   "invest": {
+    "I": true,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "E: chưa rõ có cần người duyệt và tắt mã thì mã đã phát ra xử lý thế nào."
+  }
+ ],
+ "acceptance_criteria": [
+  {
+   "id": "AC1",
+   "story": "US1",
+   "loai": "thuong",
+   "ten": "Áp mã hợp lệ",
+   "given": "Khách đã có ít nhất một đơn giao thành công, có mã còn hạn, chưa dùng; đơn từ 300.000 đồng không tính phí giao hàng và không có hàng đang giảm giá",
+   "when": "Khách áp mã vào đơn",
+   "then": "Đơn được giảm 10%, số tiền giảm không quá 50.000 đồng",
+   "trich": "Mã giảm 10%, tối đa 50.000 đồng, đơn phải từ 300.000 đồng không tính phí giao hàng.",
+   "noi_dung": "Nếu Khách đã có ít nhất một đơn giao thành công, có mã còn hạn, chưa dùng; đơn từ 300.000 đồng không tính phí giao hàng và không có hàng đang giảm giá, khi Khách áp mã vào đơn, thì Đơn được giảm 10%, số tiền giảm không quá 50.000 đồng"
+  },
+  {
+   "id": "AC2",
+   "story": "US1",
+   "loai": "bien",
+   "ten": "Chạm mức giảm tối đa",
+   "given": "Mã hợp lệ và 10% giá trị đơn lớn hơn 50.000 đồng",
+   "when": "Khách áp mã",
+   "then": "Đơn chỉ được giảm 50.000 đồng",
+   "trich": "tối đa 50.000 đồng",
+   "noi_dung": "Nếu Mã hợp lệ và 10% giá trị đơn lớn hơn 50.000 đồng, khi Khách áp mã, thì Đơn chỉ được giảm 50.000 đồng"
+  },
+  {
+   "id": "AC3",
+   "story": "US1",
+   "loai": "bien",
+   "ten": "Mức đơn tối thiểu không tính phí giao hàng",
+   "given": "Tiền hàng dưới 300.000 đồng, dù cộng phí giao hàng thì đạt 300.000 đồng",
+   "when": "Khách áp mã",
+   "then": "Mã không được áp dụng",
+   "trich": "đơn phải từ 300.000 đồng không tính phí giao hàng",
+   "noi_dung": "Nếu Tiền hàng dưới 300.000 đồng, dù cộng phí giao hàng thì đạt 300.000 đồng, khi Khách áp mã, thì Mã không được áp dụng"
+  },
+  {
+   "id": "AC4",
+   "story": "US1",
+   "loai": "loi",
+   "ten": "Mã nhập sai hoặc hết hạn",
+   "given": "Khách nhập mã sai, hoặc mã đã quá 30 ngày từ ngày khách nhận",
+   "when": "Khách áp mã",
+   "then": "Hệ thống nói rõ lý do và khách vẫn đặt được đơn với giá gốc",
+   "trich": "Nhập sai hay hết hạn thì nói rõ lý do, khách vẫn đặt được đơn với giá gốc.",
+   "noi_dung": "Nếu Khách nhập mã sai, hoặc mã đã quá 30 ngày từ ngày khách nhận, khi Khách áp mã, thì Hệ thống nói rõ lý do và khách vẫn đặt được đơn với giá gốc"
+  },
+  {
+   "id": "AC5",
+   "story": "US1",
+   "loai": "loi",
+   "ten": "Mã đã dùng",
+   "given": "Mã đã được dùng cho một đơn trước đó",
+   "when": "Khách áp lại mã này",
+   "then": "Mã không được áp dụng",
+   "trich": "mỗi mã dùng một lần",
+   "noi_dung": "Nếu Mã đã được dùng cho một đơn trước đó, khi Khách áp lại mã này, thì Mã không được áp dụng"
+  },
+  {
+   "id": "AC6",
+   "story": "US1",
+   "loai": "loi",
+   "ten": "Khách chưa có đơn giao thành công",
+   "given": "Khách chưa có đơn nào giao thành công",
+   "when": "Khách áp mã",
+   "then": "Mã không được áp dụng",
+   "trich": "Mã thì chỉ dành cho khách đã có ít nhất một đơn giao thành công.",
+   "noi_dung": "Nếu Khách chưa có đơn nào giao thành công, khi Khách áp mã, thì Mã không được áp dụng"
+  },
+  {
+   "id": "AC7",
+   "story": "US1",
+   "loai": "bien",
+   "ten": "Chỉ một mã mỗi đơn",
+   "given": "Đơn đã áp một mã",
+   "when": "Khách áp thêm mã khác",
+   "then": "Đơn không được có quá một mã",
+   "trich": "Mỗi đơn chỉ một mã",
+   "noi_dung": "Nếu Đơn đã áp một mã, khi Khách áp thêm mã khác, thì Đơn không được có quá một mã"
+  },
+  {
+   "id": "AC8",
+   "story": "US1",
+   "loai": "bien",
+   "ten": "Hàng đang giảm giá sẵn",
+   "given": "Trong đơn có hàng đang giảm giá sẵn",
+   "when": "Khách áp mã",
+   "then": "Mã không được tính giảm cho hàng đang giảm giá sẵn",
+   "trich": "Hàng đang giảm giá sẵn thì không được áp mã.",
+   "noi_dung": "Nếu Trong đơn có hàng đang giảm giá sẵn, khi Khách áp mã, thì Mã không được tính giảm cho hàng đang giảm giá sẵn"
+  },
+  {
+   "id": "AC9",
+   "story": "US2",
+   "loai": "thuong",
+   "ten": "Huỷ đơn khi mã còn hạn",
+   "given": "Đơn đã dùng mã và mã còn hạn",
+   "when": "Khách huỷ đơn",
+   "then": "Mã được trả lại cho khách",
+   "trich": "Khách huỷ đơn thì trả lại mã nếu còn hạn.",
+   "noi_dung": "Nếu Đơn đã dùng mã và mã còn hạn, khi Khách huỷ đơn, thì Mã được trả lại cho khách"
+  },
+  {
+   "id": "AC10",
+   "story": "US2",
+   "loai": "bien",
+   "ten": "Huỷ đơn khi mã đã hết hạn",
+   "given": "Đơn đã dùng mã và mã đã hết hạn",
+   "when": "Khách huỷ đơn",
+   "then": "Mã không được trả lại",
+   "trich": "trả lại mã nếu còn hạn",
+   "noi_dung": "Nếu Đơn đã dùng mã và mã đã hết hạn, khi Khách huỷ đơn, thì Mã không được trả lại"
+  },
+  {
+   "id": "AC11",
+   "story": "US2",
+   "loai": "bien",
+   "ten": "Trả một phần hàng",
+   "given": "Đơn đã dùng mã",
+   "when": "Khách trả một món trong đơn",
+   "then": "Số tiền hoàn bằng số tiền khách thật sự đã trả cho món đó",
+   "trich": "Trả một phần hàng thì hoàn theo số tiền khách thật sự đã trả cho món đó.",
+   "noi_dung": "Nếu Đơn đã dùng mã, khi Khách trả một món trong đơn, thì Số tiền hoàn bằng số tiền khách thật sự đã trả cho món đó"
+  },
+  {
+   "id": "AC12",
+   "story": "US3",
+   "loai": "thuong",
+   "ten": "Chủ shop tạo hoặc tắt mã",
+   "given": "Người dùng là chủ shop",
+   "when": "Chủ shop tạo hoặc tắt một mã",
+   "then": "Mã được tạo hoặc tắt",
+   "trich": "Chỉ chủ shop được tạo và tắt mã",
+   "noi_dung": "Nếu Người dùng là chủ shop, khi Chủ shop tạo hoặc tắt một mã, thì Mã được tạo hoặc tắt"
+  },
+  {
+   "id": "AC13",
+   "story": "US3",
+   "loai": "loi",
+   "ten": "Nhân viên không được tạo hay tắt mã",
+   "given": "Người dùng là nhân viên",
+   "when": "Nhân viên thử tạo hoặc tắt mã",
+   "then": "Thao tác không được thực hiện, nhân viên chỉ xem được mã",
+   "trich": "Chỉ chủ shop được tạo và tắt mã, nhân viên chỉ được xem.",
+   "noi_dung": "Nếu Người dùng là nhân viên, khi Nhân viên thử tạo hoặc tắt mã, thì Thao tác không được thực hiện, nhân viên chỉ xem được mã"
+  }
+ ],
+ "cau_hoi": [
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Đơn lẫn hàng đang giảm giá và hàng giá thường thì mức 300.000 đồng và 10% tính trên phần nào?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Khi nào khách được phát mã, phát mấy lần, qua đâu; đang còn mã chưa dùng thì có phát thêm không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Hạn 30 ngày tính thế nào: ngày thứ 30 còn dùng được không, hết hạn vào giờ nào?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "loi",
+   "cau": "Khi đơn chưa đủ 300.000 đồng, mã đã dùng hoặc khách không đủ điều kiện, có cần nói rõ lý do và cho đặt đơn giá gốc giống mã sai không?",
+   "quan_trong": false
+  },
+  {
+   "story": "US1",
+   "loai": "loi",
+   "cau": "Một người lập nhiều tài khoản để lấy mã thì xử lý thế nào?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Khách chưa đăng nhập có dùng được mã không, và nhân viên có được nhập mã hộ khách không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "bien",
+   "cau": "Tiền giảm chia cho từng món thế nào, và phần giữ lại dưới 300.000 đồng thì có thu lại tiền đã giảm không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "bien",
+   "cau": "Khách trả hết hàng thì mã có được trả lại không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "loi",
+   "cau": "Nếu hoàn tiền không thành công thì ai xử lý và khách được báo thế nào?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "thuong",
+   "cau": "Có báo cho khách khi mã được trả lại không, và có nhắc khi mã sắp hết hạn không?",
+   "quan_trong": false
+  },
+  {
+   "story": "US3",
+   "loai": "bien",
+   "cau": "Chủ shop tắt mã thì mã khách đã nhận, và đơn đang đặt có dùng mã đó, xử lý thế nào?",
+   "quan_trong": true
+  },
+  {
+   "story": "US3",
+   "loai": "thuong",
+   "cau": "Tạo mã có cần người duyệt không, và nhân viên còn được tự giảm tay cho khách không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Có ngân sách giảm giá, thời điểm cần chạy hay quy định khuyến mãi nào phải theo không?",
+   "quan_trong": true
+  }
+ ],
+ "khong_ap_dung": [],
+ "bi_chuyen": 0,
+ "con_loi": [],
+ "quy_trinh": {
+  "spec": {
+   "process_name": "Dùng mã giảm giá, huỷ đơn và trả hàng",
+   "pools": [
+    {
+     "id": "khach",
+     "name": "Khách"
+    },
+    {
+     "id": "shop",
+     "name": "Shop",
+     "lanes": [
+      {
+       "id": "chu",
+       "name": "Chủ shop"
+      },
+      {
+       "id": "web",
+       "name": "Website"
+      }
+     ],
+     "nodes": [
+      {
+       "id": "s1",
+       "type": "startEvent",
+       "name": "Đơn có mã nhận được",
+       "event": "message",
+       "lane": "web"
+      },
+      {
+       "id": "t1",
+       "type": "businessRuleTask",
+       "name": "Kiểm tra điều kiện mã",
+       "lane": "web"
+      },
+      {
+       "id": "g1",
+       "type": "exclusiveGateway",
+       "name": "Mã áp dụng được?",
+       "lane": "web"
+      },
+      {
+       "id": "t2",
+       "type": "serviceTask",
+       "name": "Giảm 10%, tối đa 50.000 đồng",
+       "lane": "web"
+      },
+      {
+       "id": "t3",
+       "type": "serviceTask",
+       "name": "Báo lý do, giữ giá gốc",
+       "lane": "web"
+      },
+      {
+       "id": "g2",
+       "type": "exclusiveGateway",
+       "name": "Gộp nhánh giá",
+       "lane": "web"
+      },
+      {
+       "id": "t4",
+       "type": "serviceTask",
+       "name": "Ghi nhận đơn hàng",
+       "lane": "web"
+      },
+      {
+       "id": "e1",
+       "type": "endEvent",
+       "name": "Đơn đã đặt",
+       "lane": "web"
+      },
+      {
+       "id": "s2",
+       "type": "startEvent",
+       "name": "Yêu cầu huỷ đơn nhận được",
+       "event": "message",
+       "lane": "web"
+      },
+      {
+       "id": "g3",
+       "type": "exclusiveGateway",
+       "name": "Mã còn hạn?",
+       "lane": "web"
+      },
+      {
+       "id": "t5",
+       "type": "serviceTask",
+       "name": "Trả lại mã cho khách",
+       "lane": "web"
+      },
+      {
+       "id": "g4",
+       "type": "exclusiveGateway",
+       "name": "Gộp nhánh huỷ",
+       "lane": "web"
+      },
+      {
+       "id": "e2",
+       "type": "endEvent",
+       "name": "Đơn đã huỷ",
+       "lane": "web"
+      },
+      {
+       "id": "s3",
+       "type": "startEvent",
+       "name": "Hàng trả một phần nhận được",
+       "event": "message",
+       "lane": "web"
+      },
+      {
+       "id": "t6",
+       "type": "task",
+       "name": "Hoàn số tiền khách đã trả cho món",
+       "lane": "web"
+      },
+      {
+       "id": "e3",
+       "type": "endEvent",
+       "name": "Tiền đã hoàn",
+       "lane": "web"
+      },
+      {
+       "id": "s4",
+       "type": "startEvent",
+       "name": "Nhu cầu tạo hoặc tắt mã phát sinh",
+       "lane": "chu"
+      },
+      {
+       "id": "t7",
+       "type": "userTask",
+       "name": "Tạo hoặc tắt mã giảm giá",
+       "lane": "chu"
+      },
+      {
+       "id": "e4",
+       "type": "endEvent",
+       "name": "Mã đã cập nhật",
+       "lane": "chu"
+      }
+     ]
+    }
+   ],
+   "flows": [
+    {
+     "source": "s1",
+     "target": "t1"
+    },
+    {
+     "source": "t1",
+     "target": "g1"
+    },
+    {
+     "source": "g1",
+     "target": "t2",
+     "name": "có"
+    },
+    {
+     "source": "g1",
+     "target": "t3",
+     "name": "không"
+    },
+    {
+     "source": "t2",
+     "target": "g2"
+    },
+    {
+     "source": "t3",
+     "target": "g2"
+    },
+    {
+     "source": "g2",
+     "target": "t4"
+    },
+    {
+     "source": "t4",
+     "target": "e1"
+    },
+    {
+     "source": "s2",
+     "target": "g3"
+    },
+    {
+     "source": "g3",
+     "target": "t5",
+     "name": "còn"
+    },
+    {
+     "source": "g3",
+     "target": "g4",
+     "name": "hết"
+    },
+    {
+     "source": "t5",
+     "target": "g4"
+    },
+    {
+     "source": "g4",
+     "target": "e2"
+    },
+    {
+     "source": "s3",
+     "target": "t6"
+    },
+    {
+     "source": "t6",
+     "target": "e3"
+    },
+    {
+     "source": "s4",
+     "target": "t7"
+    },
+    {
+     "source": "t7",
+     "target": "e4"
+    }
+   ],
+   "message_flows": [
+    {
+     "source": "khach",
+     "target": "s1",
+     "name": "Đơn kèm mã"
+    },
+    {
+     "source": "t3",
+     "target": "khach",
+     "name": "Lý do mã không dùng được"
+    },
+    {
+     "source": "khach",
+     "target": "s2",
+     "name": "Huỷ đơn"
+    },
+    {
+     "source": "khach",
+     "target": "s3",
+     "name": "Trả một phần hàng"
+    }
+   ],
+   "can_cu": [
+    {
+     "id": "t1",
+     "trich": "Mã thì chỉ dành cho khách đã có ít nhất một đơn giao thành công."
+    },
+    {
+     "id": "t2",
+     "trich": "Mã giảm 10%, tối đa 50.000 đồng"
+    },
+    {
+     "id": "t3",
+     "trich": "Nhập sai hay hết hạn thì nói rõ lý do, khách vẫn đặt được đơn với giá gốc."
+    },
+    {
+     "id": "t4",
+     "trich": "khách vẫn đặt được đơn với giá gốc"
+    },
+    {
+     "id": "t5",
+     "trich": "Khách huỷ đơn thì trả lại mã nếu còn hạn."
+    },
+    {
+     "id": "t6",
+     "trich": "Trả một phần hàng thì hoàn theo số tiền khách thật sự đã trả cho món đó."
+    },
+    {
+     "id": "t7",
+     "trich": "Chỉ chủ shop được tạo và tắt mã"
+    }
+   ]
+  },
+  "khong_can_cu": [],
+  "lo_hong": [
+   {
+    "cho": "Tạo hoặc tắt mã giảm giá",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Chủ shop tạo mã, khách đã đủ điều kiện nhưng quy trình không có bước phát mã cho khách.",
+    "hau_qua": "Khách không có mã để dùng, không đạt được mục tiêu kéo khách quay lại.",
+    "de_xuat": "Thêm bước phát mã khi đã chốt được thời điểm và số lần phát.",
+    "cau_hoi": "Khi nào phát mã, phát mấy lần, khách nhận qua đâu?"
+   },
+   {
+    "cho": "Hoàn số tiền khách đã trả cho món",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Khách trả một món, phần giữ lại thấp hơn 300.000 đồng.",
+    "hau_qua": "Chưa rõ tiền giảm chia cho từng món thế nào nên dễ hoàn sai, hoặc khách hưởng giảm giá khi không còn đủ điều kiện.",
+    "de_xuat": "Chốt cách chia tiền giảm và cách xử lý khi phần giữ lại không đủ mức.",
+    "cau_hoi": "Tiền giảm chia cho từng món thế nào, và có thu lại khi phần giữ lại dưới 300.000 đồng không?"
+   },
+   {
+    "cho": "Kiểm tra điều kiện mã",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Đơn có cả hàng đang giảm giá sẵn và hàng giá thường.",
+    "hau_qua": "Tính giảm sai hoặc từ chối mã oan.",
+    "de_xuat": "Chốt phần tiền dùng để xét mức tối thiểu và tính 10%.",
+    "cau_hoi": "Đơn lẫn hai loại thì 300.000 đồng và 10% tính trên phần nào?"
+   },
+   {
+    "cho": "Kiểm tra điều kiện mã",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Một người lập nhiều tài khoản để lấy nhiều mã.",
+    "hau_qua": "Shop mất tiền giảm nhiều lần cho cùng một người.",
+    "de_xuat": "Chọn cách nhận ra tài khoản trùng và cách xử lý.",
+    "cau_hoi": "Bạn có muốn chặn không, và dựa vào đâu để biết là cùng một người?"
+   },
+   {
+    "cho": "Tạo hoặc tắt mã giảm giá",
+    "muc": "nen_xem",
+    "tinh_huong": "Chủ shop tắt mã khi khách đang giữ mã hoặc đơn đang dùng mã.",
+    "hau_qua": "Khách tranh cãi vì mã còn hạn mà không dùng được.",
+    "de_xuat": "Chốt hiệu lực của mã đã phát khi bị tắt.",
+    "cau_hoi": "Tắt mã thì mã đã phát và đơn đã đặt xử lý thế nào?"
+   }
+  ]
+ },
+ "khach_da_noi": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F9",
+  "F10",
+  "F11",
+  "F12"
+ ],
+ "giay": 407
+}

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2720" height="610" viewBox="0 0 2720 610" font-family="Arial" font-size="12">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker><marker id="open" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#fff" stroke="#333"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="40" y="40" width="2600" height="360" fill="none" stroke="#333"/>
+<text x="55.0" y="224.0" text-anchor="middle" transform="rotate(-90 55.0 220.0)">Trung tâm</text>
+<rect x="70" y="40" width="2570" height="180" fill="none" stroke="#333"/>
+<text x="85.0" y="134.0" text-anchor="middle" transform="rotate(-90 85.0 130.0)">Lễ tân</text>
+<rect x="70" y="220" width="2570" height="180" fill="none" stroke="#333"/>
+<text x="85.0" y="314.0" text-anchor="middle" transform="rotate(-90 85.0 310.0)">Phần mềm</text>
+<circle cx="180.0" cy="130.0" r="18.0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="180.0" y="134.0" text-anchor="middle" font-size="16">⏱</text>
+<polygon points="350.0,105 375,130.0 350.0,155 325,130.0" fill="#fff" stroke="#333"/>
+<text x="350.0" y="134.0" text-anchor="middle" font-size="20">×</text>
+<circle cx="520.0" cy="130.0" r="18.0" fill="#fff" stroke="#333" stroke-width="3"/>
+<polygon points="690.0,105 715,130.0 690.0,155 665,130.0" fill="#fff" stroke="#333"/>
+<text x="690.0" y="134.0" text-anchor="middle" font-size="20">×</text>
+<rect x="810" y="90" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="860.0" y="134.0" text-anchor="middle">Quét mã của bé</text>
+<rect x="980" y="270" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="1030.0" y="307.0" text-anchor="middle">Ghi có mặt và</text><text x="1030.0" y="321.0" text-anchor="middle">trừ buổi</text>
+<polygon points="1200.0,285 1225,310.0 1200.0,335 1175,310.0" fill="#fff" stroke="#333"/>
+<text x="1200.0" y="314.0" text-anchor="middle" font-size="20">×</text>
+<rect x="1320" y="270" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="1370.0" y="307.0" text-anchor="middle">Nhắc đăng ký</text><text x="1370.0" y="321.0" text-anchor="middle">khóa tiếp</text>
+<polygon points="1540.0,285 1565,310.0 1540.0,335 1515,310.0" fill="#fff" stroke="#333"/>
+<text x="1540.0" y="314.0" text-anchor="middle" font-size="20">×</text>
+<rect x="1660" y="270" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="1710.0" y="307.0" text-anchor="middle">Đếm ca dạy của</text><text x="1710.0" y="321.0" text-anchor="middle">giáo viên</text>
+<circle cx="1880.0" cy="310.0" r="18.0" fill="#fff" stroke="#333" stroke-width="3"/>
+<polygon points="2050.0,285 2075,310.0 2050.0,335 2025,310.0" fill="#fff" stroke="#333"/>
+<text x="2050.0" y="314.0" text-anchor="middle" font-size="20">×</text>
+<rect x="2170" y="270" width="100" height="80" rx="10" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="2220.0" y="307.0" text-anchor="middle">Ghi buổi được</text><text x="2220.0" y="321.0" text-anchor="middle">học bù</text>
+<circle cx="2390.0" cy="310.0" r="18.0" fill="#fff" stroke="#333" stroke-width="3"/>
+<circle cx="2560.0" cy="310.0" r="18.0" fill="#fff" stroke="#333" stroke-width="3"/>
+<rect x="40" y="460" width="2600" height="70" fill="none" stroke="#333"/>
+<text x="55.0" y="499.0" text-anchor="middle" transform="rotate(-90 55.0 495.0)">Phụ huynh</text>
+<polyline points="198,130 325,130" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="375,130 502,130" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="350,155 350,175 690,175 690,155" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="715,130 810,130" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="690,105 690,78 2050,78 2050,285" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="910,130 1030,130 1030,270" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1080,310 1175,310" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1225,310 1320,310" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1200,335 1200,362 1540,362 1540,335" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1420,310 1515,310" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1565,310 1660,310" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="1760,310 1862,310" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2075,310 2170,310" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2050,335 2050,362 2560,362 2560,328" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="2270,310 2372,310" fill="none" stroke="#333" marker-end="url(#arrow)"/>
+<polyline points="860,460 860,170" fill="none" stroke="#333" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="1370,350 1370,440 1440,440 1440,460" fill="none" stroke="#333" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="180.0" y="163.0" text-anchor="middle" font-size="11">Đến ca học</text>
+<text x="350.0" y="84.0" text-anchor="middle" font-size="11">Mưa có sấm</text><text x="350.0" y="98.0" text-anchor="middle" font-size="11">sét?</text>
+<text x="520.0" y="91.0" text-anchor="middle" font-size="11">Ca hủy, không</text><text x="520.0" y="105.0" text-anchor="middle" font-size="11">trừ buổi</text>
+<text x="628.0" y="134.0" text-anchor="middle" font-size="11">Bé có đến?</text>
+<text x="1200.0" y="278.0" text-anchor="middle" font-size="11">Còn 2 buổi?</text>
+<text x="1540.0" y="264.0" text-anchor="middle" font-size="11">Xong ghi nhận</text><text x="1540.0" y="278.0" text-anchor="middle" font-size="11">buổi?</text>
+<text x="1880.0" y="343.0" text-anchor="middle" font-size="11">Số buổi và số</text><text x="1880.0" y="357.0" text-anchor="middle" font-size="11">ca đã cập nhật</text>
+<text x="1985.0" y="300.0" text-anchor="middle" font-size="11">Báo trước 4</text><text x="1985.0" y="314.0" text-anchor="middle" font-size="11">tiếng, còn</text><text x="1985.0" y="328.0" text-anchor="middle" font-size="11">lượt bù?</text>
+<text x="2390.0" y="343.0" text-anchor="middle" font-size="11">Đã ghi học bù</text>
+<text x="2560.0" y="271.0" text-anchor="middle" font-size="11">Không được học</text><text x="2560.0" y="285.0" text-anchor="middle" font-size="11">bù</text>
+<text x="438.0" y="123.0" text-anchor="middle" font-size="11">Có</text>
+<text x="372.0" y="169.0" text-anchor="middle" font-size="11">Không</text>
+<text x="762.0" y="123.0" text-anchor="middle" font-size="11">Có</text>
+<text x="709.0" y="95.0" text-anchor="middle" font-size="11">Nghỉ</text>
+<text x="1272.0" y="303.0" text-anchor="middle" font-size="11">Còn 2</text>
+<text x="1219.0" y="352.0" text-anchor="middle" font-size="11">Khác</text>
+<text x="2122.0" y="303.0" text-anchor="middle" font-size="11">Đúng</text>
+<text x="2072.0" y="352.0" text-anchor="middle" font-size="11">Không</text>
+<text x="906.0" y="319.0" text-anchor="middle" font-size="11">Đưa mã của bé</text>
+<text x="1407.0" y="374.0" text-anchor="middle" font-size="11">Nhắc còn 2</text><text x="1407.0" y="388.0" text-anchor="middle" font-size="11">buổi</text>
+</svg>

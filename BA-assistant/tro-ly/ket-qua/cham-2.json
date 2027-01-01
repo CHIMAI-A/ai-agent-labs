@@ -1,0 +1,132 @@
+{
+ "K5-moi": {
+  "dieu": {
+   "F1": "khong",
+   "F2": "du",
+   "F3": "du",
+   "F4": "du",
+   "F5": "du",
+   "F6": "du",
+   "F7": "du",
+   "F8": "du",
+   "F9": "khong",
+   "F10": "du",
+   "F11": "du",
+   "F12": "du"
+  },
+  "tu_them": [],
+  "khong_kiem_duoc": [
+   "AC5",
+   "AC10"
+  ],
+  "nhan_xet": "Tài liệu ghi sát lời khách và không tự thêm chính sách, nhưng thiếu lượng đơn mỗi ngày và nhu cầu khách duyệt bản mô tả, còn AC5 và AC10 chưa có chuẩn đạt rõ."
+ },
+ "K5-cu": {
+  "dieu": {
+   "F1": "khong",
+   "F2": "thieu_y",
+   "F3": "con_hoi",
+   "F4": "du",
+   "F5": "du",
+   "F6": "du",
+   "F7": "thieu_y",
+   "F8": "du",
+   "F9": "du",
+   "F10": "khong",
+   "F11": "du",
+   "F12": "khong"
+  },
+  "tu_them": [
+   "AC1: khách thấy ngay giá theo cỡ và cốt trên web (khách chưa quyết có hiện giá trên web hay không)"
+  ],
+  "khong_kiem_duoc": [
+   "AC1"
+  ],
+  "nhan_xet": "Story và tiêu chí khá rõ, kiểm được, nhưng thiếu lượng đơn mỗi ngày, cách làm hiện tại, chuyện giao hàng, hạn 8/3 và ngân sách."
+ },
+ "K4-moi": {
+  "dieu": {
+   "F1": "du",
+   "F2": "du",
+   "F3": "du",
+   "F4": "du",
+   "F5": "du",
+   "F6": "du",
+   "F7": "du",
+   "F8": "du",
+   "F9": "khong",
+   "F10": "du",
+   "F11": "du",
+   "F12": "du"
+  },
+  "tu_them": [],
+  "khong_kiem_duoc": [
+   "AC2",
+   "AC4"
+  ],
+  "nhan_xet": "Tài liệu ghi gần đủ và trung thành với lời khách, chỉ thiếu chuyện tranh cãi tiền cọc; AC2 chưa có cách chia ngày và AC4 dùng tiêu chuẩn mơ hồ."
+ },
+ "K6-moi": {
+  "dieu": {
+   "F1": "thieu_y",
+   "F2": "du",
+   "F3": "du",
+   "F4": "du",
+   "F5": "du",
+   "F6": "du",
+   "F7": "khong",
+   "F8": "khong",
+   "F9": "du",
+   "F10": "du",
+   "F11": "du",
+   "F12": "du"
+  },
+  "tu_them": [],
+  "khong_kiem_duoc": [
+   "AC8"
+  ],
+  "nhan_xet": "Tài liệu bám sát lời khách và không tự thêm, nhưng thiếu bảo lưu theo giấy bác sĩ, giới hạn 8 bé một ca, số giáo viên và AC8 không có mốc đo."
+ },
+ "K6-cu": {
+  "dieu": {
+   "F1": "khong",
+   "F2": "khong",
+   "F3": "du",
+   "F4": "khong",
+   "F5": "du",
+   "F6": "du",
+   "F7": "du",
+   "F8": "khong",
+   "F9": "du",
+   "F10": "thieu_y",
+   "F11": "du",
+   "F12": "thieu_y"
+  },
+  "tu_them": [
+   "US5/AC10: lễ tân là người ghi ca bị huỷ (khách chưa nói ai được huỷ ca, tài liệu còn hỏi lại chính điều này)"
+  ],
+  "khong_kiem_duoc": [],
+  "nhan_xet": "Tiêu chí cụ thể, kiểm được, nhưng bỏ sót vụ phụ huynh cãi số buổi, quy định khoá 12 buổi trong 2 tháng, giới hạn 8 bé và quy mô trung tâm."
+ },
+ "K4-cu": {
+  "dieu": {
+   "F1": "thieu_y",
+   "F2": "khong",
+   "F3": "thieu_y",
+   "F4": "du",
+   "F5": "du",
+   "F6": "thieu_y",
+   "F7": "du",
+   "F8": "thieu_y",
+   "F9": "khong",
+   "F10": "du",
+   "F11": "thieu_y",
+   "F12": "khong"
+  },
+  "tu_them": [],
+  "khong_kiem_duoc": [
+   "AC4"
+  ],
+  "nhan_xet": "Tiêu chí rõ và không tự thêm, nhưng rơi nhiều bối cảnh như quy mô phòng, vụ ghi nhầm số điện, hạn đóng ngày 1–5, và AC4 chưa có cách chia ngày."
+ }
+}

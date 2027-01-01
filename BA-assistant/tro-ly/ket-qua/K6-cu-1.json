@@ -1,0 +1,226 @@
+{
+ "ly_do_dung": "cham_gioi_han_vong",
+ "so_luot_hoi": 4,
+ "loi_khach": [
+  "Anh muốn có phần mềm điểm danh bằng quét mã cho học viên.",
+  "Cái không ổn thật ra là phụ huynh hay cãi con còn buổi học, mà sổ của giáo viên thì ghi đã hết. Hiện giáo viên điểm danh trên giấy, cuối tuần lễ tân mới nhập vào bảng tính. Con số thì anh muốn phụ huynh tự xem được con còn mấy buổi, để lễ tân bớt khoảng 20 cuộc gọi mỗi ngày. Với lại giờ chỉ khoảng 60% học viên đăng ký tiếp khóa sau, anh muốn lên 75% bằng cách nhắc khi còn 2 buổi.",
+  "Một khóa 12 buổi, học trong tối đa 2 tháng, quá hạn thì mất mấy buổi còn lại. Nghỉ có báo trước 4 tiếng thì được học bù, mỗi khóa tối đa 3 buổi. Trời mưa có sấm sét thì hủy ca, buổi đó không bị trừ. Bé nào có giấy bác sĩ thì được bảo lưu khóa tối đa 3 tháng. Về quét mã: trẻ con không có điện thoại mà tay hay ướt, nên mã phải do lễ tân hoặc phụ huynh cầm. Phụ huynh thì tự xem được con còn mấy buổi, còn 2 buổi thì nhắc. Nhắc qua đâu, thu học phí, rồi điểm danh nhầm thì ai sửa, mấy cái đó anh chưa nghĩ tới.",
+  "Nhắc bằng tin tự động hay để lễ tân gọi, học phí làm luôn hay để ngoài, ai được sửa, đối chiếu bằng gì, mấy chuyện đó anh chưa nghĩ tới. Dùng thử thì anh xem lễ tân có bớt được khoảng 20 cuộc gọi mỗi ngày không, vì phụ huynh tự xem được con còn mấy buổi. Với tỷ lệ đăng ký tiếp có từ 60% lên 75% không.",
+  "Phụ huynh hay cãi là con còn buổi, trong khi sổ giáo viên ghi hết rồi. Còn lần gần nhất giải quyết ra sao, ai quyết, có cho bù thêm không, với chuyện lễ tân tự sửa hay phải duyệt, thì anh chưa nghĩ tới."
+ ],
+ "da_biet": [
+  {
+   "noi_dung": "Giáo viên điểm danh, lễ tân nhập bảng tính"
+  },
+  {
+   "noi_dung": "Tăng tỷ lệ đăng ký tiếp khóa sau từ khoảng 60% lên 75% bằng cách nhắc khi còn 2 buổi"
+  },
+  {
+   "noi_dung": "Có giấy bác sĩ được bảo lưu khóa tối đa 3 tháng"
+  },
+  {
+   "noi_dung": "Phụ huynh tự xem số buổi còn lại, nhắc khi còn 2 buổi"
+  },
+  {
+   "noi_dung": "Tỷ lệ đăng ký tiếp tăng từ 60% lên 75%"
+  }
+ ],
+ "user_stories": [
+  {
+   "id": "US1",
+   "noi_dung": "Là lễ tân, tôi muốn điểm danh học viên bằng cách quét mã, để việc đi học được ghi ngay mà không phải chờ nhập từ giấy vào cuối tuần."
+  },
+  {
+   "id": "US2",
+   "noi_dung": "Là phụ huynh, tôi muốn tự xem con còn mấy buổi, để biết số buổi mà không phải gọi lễ tân."
+  },
+  {
+   "id": "US3",
+   "noi_dung": "Là phụ huynh có con nghỉ và đã báo trước, tôi muốn con được ghi quyền học bù, để con không mất buổi vì nghỉ có báo."
+  },
+  {
+   "id": "US4",
+   "noi_dung": "Là lễ tân, tôi muốn đánh dấu ca bị hủy do mưa có sấm sét, để học viên của ca đó không bị mất buổi."
+  },
+  {
+   "id": "US5",
+   "noi_dung": "Là phụ huynh có con có giấy bác sĩ, tôi muốn khóa học được bảo lưu, để con không mất buổi trong thời gian phải nghỉ."
+  },
+  {
+   "id": "US6",
+   "noi_dung": "Là chủ trung tâm, tôi muốn phần mềm đóng khóa đã quá hạn 2 tháng, để số buổi còn lại đúng quy định và không phải tranh cãi."
+  },
+  {
+   "id": "US7",
+   "noi_dung": "Là phụ huynh, tôi muốn được nhắc khi con còn 2 buổi, để kịp quyết định đăng ký khóa tiếp theo."
+  }
+ ],
+ "acceptance_criteria": [
+  {
+   "id": "AC1",
+   "story": "US1",
+   "loai": "thuong",
+   "noi_dung": "Khi lễ tân quét mã của học viên, nếu học viên còn buổi trong khóa, thì buổi học được ghi có ngày giờ và số buổi còn lại giảm 1.",
+   "trich": "mã phải do lễ tân hoặc phụ huynh cầm"
+  },
+  {
+   "id": "AC2",
+   "story": "US2",
+   "loai": "thuong",
+   "noi_dung": "Khi phụ huynh mở thông tin của con, nếu khóa 12 buổi đã bị trừ một số buổi, thì phụ huynh thấy đúng số buổi còn lại.",
+   "trich": "phụ huynh tự xem được con còn mấy buổi"
+  },
+  {
+   "id": "AC3",
+   "story": "US3",
+   "loai": "thuong",
+   "noi_dung": "Khi phụ huynh báo nghỉ trước giờ học hơn 4 tiếng, nếu khóa chưa dùng đủ 3 buổi học bù, thì học viên được ghi một quyền học bù.",
+   "trich": "Nghỉ có báo trước 4 tiếng thì được học bù, mỗi khóa tối đa 3 buổi"
+  },
+  {
+   "id": "AC4",
+   "story": "US3",
+   "loai": "bien",
+   "noi_dung": "Khi phụ huynh báo nghỉ trước giờ học đúng 4 tiếng, nếu khóa chưa dùng đủ 3 buổi học bù, thì học viên được ghi một quyền học bù.",
+   "trich": "Nghỉ có báo trước 4 tiếng thì được học bù"
+  },
+  {
+   "id": "AC5",
+   "story": "US3",
+   "loai": "bien",
+   "noi_dung": "Khi phụ huynh báo nghỉ đúng hạn, nếu khóa đã đủ 3 buổi học bù, thì không ghi thêm quyền học bù.",
+   "trich": "mỗi khóa tối đa 3 buổi"
+  },
+  {
+   "id": "AC6",
+   "story": "US3",
+   "loai": "loi",
+   "noi_dung": "Khi phụ huynh báo nghỉ, nếu còn chưa đủ 4 tiếng tới giờ học, thì không ghi quyền học bù.",
+   "trich": "Nghỉ có báo trước 4 tiếng thì được học bù"
+  },
+  {
+   "id": "AC7",
+   "story": "US4",
+   "loai": "thuong",
+   "noi_dung": "Khi lễ tân đánh dấu một ca bị hủy do mưa có sấm sét, nếu học viên thuộc ca đó, thì số buổi còn lại của học viên không đổi.",
+   "trich": "Trời mưa có sấm sét thì hủy ca, buổi đó không bị trừ"
+  },
+  {
+   "id": "AC8",
+   "story": "US5",
+   "loai": "thuong",
+   "noi_dung": "Khi khóa được ghi bảo lưu, nếu học viên có giấy bác sĩ, thì số buổi còn lại được giữ nguyên trong thời gian bảo lưu.",
+   "trich": "Bé nào có giấy bác sĩ thì được bảo lưu khóa"
+  },
+  {
+   "id": "AC9",
+   "story": "US5",
+   "loai": "bien",
+   "noi_dung": "Khi ghi thời gian bảo lưu, nếu thời gian đúng 3 tháng, thì phần mềm chấp nhận.",
+   "trich": "được bảo lưu khóa tối đa 3 tháng"
+  },
+  {
+   "id": "AC10",
+   "story": "US5",
+   "loai": "loi",
+   "noi_dung": "Khi ghi thời gian bảo lưu, nếu thời gian dài hơn 3 tháng, thì phần mềm không chấp nhận.",
+   "trich": "được bảo lưu khóa tối đa 3 tháng"
+  },
+  {
+   "id": "AC11",
+   "story": "US6",
+   "loai": "thuong",
+   "noi_dung": "Khi khóa đã quá thời gian học tối đa 2 tháng, nếu còn buổi chưa học và không được bảo lưu, thì số buổi còn lại về 0.",
+   "trich": "học trong tối đa 2 tháng, quá hạn thì mất mấy buổi còn lại"
+  },
+  {
+   "id": "AC12",
+   "story": "US7",
+   "loai": "thuong",
+   "noi_dung": "Khi một buổi vừa bị trừ, nếu số buổi còn lại bằng 2, thì phụ huynh của học viên đó được nhắc.",
+   "trich": "còn 2 buổi thì nhắc"
+  }
+ ],
+ "cau_hoi": [
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Quét cùng một mã hai lần trong một ca, hoặc quên quét thì xử lý sao? Học bù quét thì có trừ buổi không?"
+  },
+  {
+   "story": "US1",
+   "loai": "loi",
+   "cau": "Mã không đọc được, khóa đã hết buổi hoặc hết hạn thì làm gì? Điểm danh nhầm thì ai được sửa, có cần duyệt không?"
+  },
+  {
+   "story": "US2",
+   "loai": "bien",
+   "cau": "Con còn 0 buổi, hết hạn hoặc đang bảo lưu thì phụ huynh thấy thông tin gì? Có cần xem lịch sử từng buổi để đối chiếu không?"
+  },
+  {
+   "story": "US2",
+   "loai": "loi",
+   "cau": "Phụ huynh đăng nhập bằng cách nào, người không phải phụ huynh của bé có bị chặn không? Phụ huynh không đồng ý số buổi thì ai quyết, có cho bù thêm không?"
+  },
+  {
+   "story": "US3",
+   "loai": "bien",
+   "cau": "Buổi nghỉ có báo và nghỉ không báo bị trừ lúc nào? Buổi học bù phải học trong hạn nào? Ai ghi nhận báo nghỉ?"
+  },
+  {
+   "story": "US4",
+   "loai": "bien",
+   "cau": "Nếu đã quét mã rồi ca mới bị hủy thì có hoàn lại buổi không? Ca hủy có làm kéo dài hạn 2 tháng không?"
+  },
+  {
+   "story": "US4",
+   "loai": "loi",
+   "cau": "Ai được quyền hủy ca, đánh dấu nhầm thì sửa thế nào? Trung tâm hủy ca vì lý do khác thì có trừ buổi không?"
+  },
+  {
+   "story": "US5",
+   "loai": "bien",
+   "cau": "Thời gian bảo lưu có cộng thêm vào hạn 2 tháng không? Một khóa được bảo lưu mấy lần?"
+  },
+  {
+   "story": "US6",
+   "loai": "bien",
+   "cau": "Hạn 2 tháng tính từ ngày đăng ký hay buổi học đầu? Đúng ngày hết hạn còn được học không?"
+  },
+  {
+   "story": "US6",
+   "loai": "loi",
+   "cau": "Trường hợp nào được gia hạn dù đã quá 2 tháng và ai được mở lại?"
+  },
+  {
+   "story": "US7",
+   "loai": "bien",
+   "cau": "Đã nhắc rồi mà số buổi tăng rồi lại về 2 thì có nhắc nữa không? Khóa sắp hết hạn nhưng còn nhiều hơn 2 buổi có cần nhắc không?"
+  },
+  {
+   "story": "US7",
+   "loai": "loi",
+   "cau": "Nhắc bằng tin tự động hay để lễ tân gọi, qua đâu? Không liên lạc được phụ huynh thì làm gì?"
+  },
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Phụ huynh cũng cầm mã: phụ huynh đưa mã cho lễ tân quét hay tự quét được? Học phí có làm trong phần mềm không?"
+  }
+ ],
+ "khong_ap_dung": [],
+ "bi_chuyen": 0,
+ "chua_xet": [],
+ "khach_da_noi": [
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F10",
+  "F11",
+  "F12"
+ ],
+ "giay": 161
+}

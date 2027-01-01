@@ -1,0 +1,13 @@
+{"run_id":"893b047e","t_ms":0,"event":"bat_dau","luc":"2027-01-01T04:21:47.964Z","ten":"tro-ly","dau_vao":"khach-moi-1"}
+{"run_id":"893b047e","t_ms":15895,"event":"llm","vai":"khach","attempt":1,"ok":true,"ms":4422,"tokens_used":558,"usd_used":0.001756}
+{"run_id":"893b047e","t_ms":22332,"event":"llm","vai":"khach","attempt":1,"ok":true,"ms":5831,"tokens_used":1141,"usd_used":0.003746}
+{"run_id":"893b047e","t_ms":27964,"event":"llm","vai":"khach","attempt":1,"ok":true,"ms":6034,"tokens_used":1814,"usd_used":0.0065}
+{"run_id":"893b047e","t_ms":33598,"event":"llm","vai":"khach","attempt":1,"ok":true,"ms":4829,"tokens_used":2540,"usd_used":0.008824}
+{"run_id":"893b047e","t_ms":40435,"event":"llm","vai":"khach","attempt":1,"ok":true,"ms":3617,"tokens_used":3252,"usd_used":0.010736}
+{"run_id":"893b047e","t_ms":50485,"event":"llm","vai":"khach","attempt":1,"ok":true,"ms":4223,"tokens_used":4046,"usd_used":0.012972}
+{"run_id":"893b047e","t_ms":204254,"event":"llm","vai":"khach","attempt":1,"ok":true,"ms":5022,"tokens_used":4938,"usd_used":0.015564}
+{"run_id":"893b047e","t_ms":206865,"event":"llm","vai":"khach","attempt":1,"ok":true,"ms":3214,"tokens_used":5758,"usd_used":0.01758}
+{"run_id":"893b047e","t_ms":210687,"event":"llm","vai":"khach","attempt":1,"ok":true,"ms":3218,"tokens_used":6662,"usd_used":0.019804}
+{"run_id":"893b047e","t_ms":217730,"event":"llm","vai":"khach","attempt":1,"ok":true,"ms":4626,"tokens_used":7693,"usd_used":0.022538}
+{"run_id":"893b047e","t_ms":221146,"event":"llm","vai":"khach","attempt":1,"ok":true,"ms":3415,"tokens_used":8626,"usd_used":0.02486}
+{"run_id":"893b047e","t_ms":226784,"event":"llm","vai":"khach","attempt":1,"ok":true,"ms":3825,"tokens_used":9679,"usd_used":0.027566}

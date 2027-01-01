@@ -1,0 +1,169 @@
+{
+ "ly_do_dung": "cham_gioi_han_vong",
+ "so_luot_hoi": 4,
+ "loi_khach": [
+  "Tôi muốn có cái app tính tiền trọ, chứ cuối tháng tính tay mệt quá.",
+  "Tôi là chủ trọ, tự tính lấy. Tôi có 2 dãy, tổng cộng 32 phòng, đang ở kín khoảng 29 phòng. Giờ tôi ghi chỉ số điện nước vào sổ, rồi bấm máy tính và nhắn tiền phòng cho từng người, mất gần 2 ngày. Tôi muốn chốt tiền cả 2 dãy xong trong 1 buổi tối, tối đa 2 tiếng. Tính nhầm thì có: tháng trước tôi ghi nhầm số điện của 3 phòng, khách cãi và một người dọn đi luôn, đó là lý do chính tôi muốn làm cái app.",
+  "Điện 3.500 đồng một số, nước 100.000 đồng một người một tháng, rác với wifi gộp 80.000 đồng một phòng, cộng thêm tiền phòng. Tiền đóng từ ngày 1 đến ngày 5, trễ thì tôi nhắc, quá ngày 10 phạt 50.000 đồng. Riêng khoảng 6 phòng công nhân lãnh lương ngày 15 thì tôi cho đóng trễ đến ngày 17, không phạt. Khách vào giữa tháng thì tiền phòng tính theo số ngày ở, còn điện tính theo số lúc nhận phòng. Còn app làm tới đâu, khách thuê có vào không, rồi ghi sai hay khách không chịu số điện thì xử lý sao, mấy chuyện đó tôi chưa nghĩ tới.",
+  "Chọn mức nào, khách có cần vào app xem không, báo nhầm rồi thì sửa kiểu gì, lấy gì đối chiếu, mấy chuyện đó tôi chưa nghĩ tới. Còn dùng thử thì tôi xem việc chốt tiền cả 2 dãy có xong trong 1 buổi tối, tối đa 2 tiếng không.",
+  "Việc mất công là ghi chỉ số vào sổ rồi bấm máy tính, nhắn tiền phòng cho từng người; còn app làm thay tới đâu, tôi giữ lại việc gì thì tôi chưa nghĩ tới. Hôm nhầm số điện 3 phòng thì khách cãi, một người dọn đi luôn. Lần sau xử lý sao, hay lỡ tính dư thì trả tiền mặt hay trừ tháng sau, tôi cũng chưa nghĩ tới."
+ ],
+ "da_biet": [
+  {
+   "noi_dung": "Phần mất công: ghi chỉ số vào sổ, bấm máy tính, nhắn tiền phòng cho từng người"
+  },
+  {
+   "noi_dung": "Chủ trọ tự tính"
+  },
+  {
+   "noi_dung": "Khách vào giữa tháng: tiền phòng theo số ngày ở, điện theo số lúc nhận phòng"
+  },
+  {
+   "noi_dung": "Dùng thử: chốt tiền cả 2 dãy xong trong 1 buổi tối, tối đa 2 tiếng"
+  }
+ ],
+ "user_stories": [
+  {
+   "id": "US1",
+   "noi_dung": "Là chủ trọ, tôi muốn nhập chỉ số điện của từng phòng vào app, để không phải chép sổ rồi bấm máy tính lại."
+  },
+  {
+   "id": "US2",
+   "noi_dung": "Là chủ trọ, tôi muốn app tính tổng tiền tháng của từng phòng, để chốt tiền cả 2 dãy trong một buổi tối mà không cộng nhầm."
+  },
+  {
+   "id": "US3",
+   "noi_dung": "Là chủ trọ có khách vào giữa tháng, tôi muốn app tính riêng tiền tháng đầu của phòng đó, để khách chỉ trả phần họ thực ở và dùng."
+  },
+  {
+   "id": "US4",
+   "noi_dung": "Là chủ trọ, tôi muốn app tính tiền phạt trễ theo hạn của từng phòng, để không phải tự nhớ phòng nào được đóng trễ và phòng nào bị phạt."
+  }
+ ],
+ "acceptance_criteria": [
+  {
+   "id": "AC1",
+   "story": "US1",
+   "loai": "thuong",
+   "noi_dung": "Khi chủ trọ lưu chỉ số điện của một phòng, nếu mở lại phòng đó, thì thấy đúng chỉ số vừa nhập.",
+   "trich": "Giờ tôi ghi chỉ số điện nước vào sổ"
+  },
+  {
+   "id": "AC2",
+   "story": "US2",
+   "loai": "thuong",
+   "noi_dung": "Khi app tính tiền một phòng ở trọn tháng, nếu đã có tiền phòng, số điện dùng và số người, thì tổng bằng tiền phòng + số điện × 3.500 đồng + số người × 100.000 đồng + 80.000 đồng.",
+   "trich": "Điện 3.500 đồng một số, nước 100.000 đồng một người một tháng, rác với wifi gộp 80.000 đồng một phòng, cộng thêm tiền phòng"
+  },
+  {
+   "id": "AC3",
+   "story": "US2",
+   "loai": "bien",
+   "noi_dung": "Khi chủ trọ chốt tiền cả 2 dãy, nếu có đủ 32 phòng cần tính, thì toàn bộ việc chốt xong trong tối đa 2 tiếng.",
+   "trich": "Tôi muốn chốt tiền cả 2 dãy xong trong 1 buổi tối, tối đa 2 tiếng"
+  },
+  {
+   "id": "AC4",
+   "story": "US3",
+   "loai": "thuong",
+   "noi_dung": "Khi app tính tiền cho khách vào giữa tháng, nếu đã có ngày vào ở, thì tiền phòng được tính theo số ngày ở.",
+   "trich": "Khách vào giữa tháng thì tiền phòng tính theo số ngày ở"
+  },
+  {
+   "id": "AC5",
+   "story": "US3",
+   "loai": "thuong",
+   "noi_dung": "Khi app tính tiền điện cho khách vào giữa tháng, nếu đã có chỉ số lúc nhận phòng, thì số điện tính tiền được đếm từ chỉ số đó.",
+   "trich": "điện tính theo số lúc nhận phòng"
+  },
+  {
+   "id": "AC6",
+   "story": "US4",
+   "loai": "thuong",
+   "noi_dung": "Khi một phòng thường đóng tiền trong khoảng ngày 1 đến ngày 5, nếu chủ trọ ghi nhận đã đóng, thì phòng đó không bị cộng tiền phạt.",
+   "trich": "Tiền đóng từ ngày 1 đến ngày 5"
+  },
+  {
+   "id": "AC7",
+   "story": "US4",
+   "loai": "bien",
+   "noi_dung": "Khi một phòng thường đóng đúng ngày 10, nếu chủ trọ ghi nhận ngày đóng đó, thì không có tiền phạt.",
+   "trich": "quá ngày 10 phạt 50.000 đồng"
+  },
+  {
+   "id": "AC8",
+   "story": "US4",
+   "loai": "bien",
+   "noi_dung": "Khi đã qua ngày 10, nếu phòng thường vẫn chưa đóng, thì phòng đó bị cộng 50.000 đồng tiền phạt.",
+   "trich": "quá ngày 10 phạt 50.000 đồng"
+  },
+  {
+   "id": "AC9",
+   "story": "US4",
+   "loai": "bien",
+   "noi_dung": "Khi phòng công nhân lãnh lương ngày 15 đóng đúng ngày 17, nếu chủ trọ ghi nhận ngày đóng đó, thì không có tiền phạt.",
+   "trich": "6 phòng công nhân lãnh lương ngày 15 thì tôi cho đóng trễ đến ngày 17, không phạt"
+  }
+ ],
+ "cau_hoi": [
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Phòng chưa ở, đồng hồ thay mới hoặc chỉ số mới bằng chỉ số cũ thì xử lý sao? Nước tính theo người thì có cần ghi chỉ số nước không?"
+  },
+  {
+   "story": "US1",
+   "loai": "loi",
+   "cau": "Để tránh nhầm như tháng trước, khi chỉ số mới nhỏ hơn chỉ số cũ, cao bất thường hoặc bỏ trống thì app làm gì? Có cần chụp ảnh đồng hồ để đối chiếu không?"
+  },
+  {
+   "story": "US2",
+   "loai": "loi",
+   "cau": "Phòng thiếu chỉ số hoặc số người thì app xử lý sao? Phát hiện ghi sai sau khi đã báo tiền hoặc khách đã đóng thì sửa thế nào, trả tiền mặt hay trừ tháng sau, khách không chịu số điện thì đối chiếu bằng gì?"
+  },
+  {
+   "story": "US2",
+   "loai": "thuong",
+   "cau": "App có cần soạn hoặc gửi tin báo tiền cho từng phòng không, gửi qua đâu? Khách thuê có cần vào app xem không?"
+  },
+  {
+   "story": "US3",
+   "loai": "bien",
+   "cau": "Tiền phòng một ngày chia theo 30 ngày hay theo số ngày của tháng, ngày vào có tính không? Nước, rác và wifi của tháng vào ở tính trọn hay theo ngày?"
+  },
+  {
+   "story": "US3",
+   "loai": "loi",
+   "cau": "Quên ghi chỉ số lúc nhận phòng thì tính điện thế nào?"
+  },
+  {
+   "story": "US4",
+   "loai": "loi",
+   "cau": "Phòng công nhân đóng sau ngày 17 có bị phạt 50.000 đồng không? Ghi nhầm là đã đóng thì sửa sao?"
+  },
+  {
+   "story": "US4",
+   "loai": "bien",
+   "cau": "Tiền phạt 50.000 đồng chỉ một lần hay tính thêm theo ngày? Khách đóng một phần thì có bị phạt không?"
+  },
+  {
+   "story": "US4",
+   "loai": "thuong",
+   "cau": "App có cần theo dõi ai đã đóng và nhắc người trễ không, hay anh/chị tự nhắc như hiện nay?"
+  }
+ ],
+ "khong_ap_dung": [],
+ "bi_chuyen": 0,
+ "chua_xet": [],
+ "khach_da_noi": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8"
+ ],
+ "giay": 141
+}

@@ -1,0 +1,220 @@
+{
+ "process_name": "Điểm danh và theo dõi số buổi",
+ "pools": [
+  {
+   "id": "tt",
+   "name": "Trung tâm",
+   "lanes": [
+    {
+     "id": "letan",
+     "name": "Lễ tân"
+    },
+    {
+     "id": "pm",
+     "name": "Phần mềm"
+    }
+   ],
+   "nodes": [
+    {
+     "id": "s1",
+     "type": "startEvent",
+     "name": "Đến ca học",
+     "lane": "letan",
+     "event": "timer"
+    },
+    {
+     "id": "g1",
+     "type": "exclusiveGateway",
+     "name": "Mưa có sấm sét?",
+     "lane": "letan"
+    },
+    {
+     "id": "e1",
+     "type": "endEvent",
+     "name": "Ca hủy, không trừ buổi",
+     "lane": "letan"
+    },
+    {
+     "id": "g2",
+     "type": "exclusiveGateway",
+     "name": "Bé có đến?",
+     "lane": "letan"
+    },
+    {
+     "id": "t1",
+     "type": "userTask",
+     "name": "Quét mã của bé",
+     "lane": "letan"
+    },
+    {
+     "id": "t2",
+     "type": "serviceTask",
+     "name": "Ghi có mặt và trừ buổi",
+     "lane": "pm"
+    },
+    {
+     "id": "g3",
+     "type": "exclusiveGateway",
+     "name": "Còn 2 buổi?",
+     "lane": "pm"
+    },
+    {
+     "id": "t3",
+     "type": "sendTask",
+     "name": "Nhắc đăng ký khóa tiếp",
+     "lane": "pm"
+    },
+    {
+     "id": "g4",
+     "type": "exclusiveGateway",
+     "name": "Xong ghi nhận buổi?",
+     "lane": "pm"
+    },
+    {
+     "id": "t4",
+     "type": "serviceTask",
+     "name": "Đếm ca dạy của giáo viên",
+     "lane": "pm"
+    },
+    {
+     "id": "e2",
+     "type": "endEvent",
+     "name": "Số buổi và số ca đã cập nhật",
+     "lane": "pm"
+    },
+    {
+     "id": "g5",
+     "type": "exclusiveGateway",
+     "name": "Báo trước 4 tiếng, còn lượt bù?",
+     "lane": "pm"
+    },
+    {
+     "id": "t5",
+     "type": "serviceTask",
+     "name": "Ghi buổi được học bù",
+     "lane": "pm"
+    },
+    {
+     "id": "e3",
+     "type": "endEvent",
+     "name": "Đã ghi học bù",
+     "lane": "pm"
+    },
+    {
+     "id": "e4",
+     "type": "endEvent",
+     "name": "Không được học bù",
+     "lane": "pm"
+    }
+   ]
+  },
+  {
+   "id": "ph",
+   "name": "Phụ huynh"
+  }
+ ],
+ "flows": [
+  {
+   "source": "s1",
+   "target": "g1"
+  },
+  {
+   "source": "g1",
+   "target": "e1",
+   "name": "Có"
+  },
+  {
+   "source": "g1",
+   "target": "g2",
+   "name": "Không"
+  },
+  {
+   "source": "g2",
+   "target": "t1",
+   "name": "Có"
+  },
+  {
+   "source": "g2",
+   "target": "g5",
+   "name": "Nghỉ"
+  },
+  {
+   "source": "t1",
+   "target": "t2"
+  },
+  {
+   "source": "t2",
+   "target": "g3"
+  },
+  {
+   "source": "g3",
+   "target": "t3",
+   "name": "Còn 2"
+  },
+  {
+   "source": "g3",
+   "target": "g4",
+   "name": "Khác"
+  },
+  {
+   "source": "t3",
+   "target": "g4"
+  },
+  {
+   "source": "g4",
+   "target": "t4"
+  },
+  {
+   "source": "t4",
+   "target": "e2"
+  },
+  {
+   "source": "g5",
+   "target": "t5",
+   "name": "Đúng"
+  },
+  {
+   "source": "g5",
+   "target": "e4",
+   "name": "Không"
+  },
+  {
+   "source": "t5",
+   "target": "e3"
+  }
+ ],
+ "message_flows": [
+  {
+   "source": "ph",
+   "target": "t1",
+   "name": "Đưa mã của bé"
+  },
+  {
+   "source": "t3",
+   "target": "ph",
+   "name": "Nhắc còn 2 buổi"
+  }
+ ],
+ "can_cu": [
+  {
+   "id": "t1",
+   "trich": "quét mã thì phải lễ tân hoặc phụ huynh cầm"
+  },
+  {
+   "id": "t2",
+   "trich": "Một khóa có 12 buổi"
+  },
+  {
+   "id": "t3",
+   "trich": "Anh cũng muốn nhắc khi còn 2 buổi"
+  },
+  {
+   "id": "t4",
+   "trich": "Lương thì tính theo số ca dạy thật, 150.000 đồng một ca."
+  },
+  {
+   "id": "t5",
+   "trich": "Nghỉ có báo trước 4 tiếng thì được học bù, mỗi khóa tối đa 3 buổi."
+  }
+ ]
+}

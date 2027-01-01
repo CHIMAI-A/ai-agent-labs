@@ -1,0 +1,718 @@
+{
+ "yeu_cau": "Tôi muốn có cái app tính tiền trọ, chứ cuối tháng tính tay mệt quá.",
+ "y_dinh": "Operational Pain (có kèm giải pháp nêu sẵn: app)",
+ "hieu_la": "Ngoài tính tiền, bạn còn mất công dò tiền chuyển khoản vì gần một nửa khách trả kiểu này và hay ghi thiếu số phòng. Dãy thứ hai thì em bạn thu tiền mặt.",
+ "so_luot_hoi": 4,
+ "hoi_thoai": [
+  "Khách: Tôi muốn có cái app tính tiền trọ, chứ cuối tháng tính tay mệt quá.",
+  "BA: Cuối tháng vừa rồi bạn tính tiền trọ thế nào, từ đầu đến cuối? Ví dụ: ai đi ghi số điện nước, ghi vào đâu, tính và gửi cho người thuê ra sao, bước nào mệt hoặc hay nhầm nhất? Nếu việc này ổn hơn thì bạn mong thay đổi gì? Ví dụ: hiện mất bao lâu và muốn còn bao lâu, có hay tính sai không, có bị sót người chưa đóng tiền không, khoảng bao nhiêu phòng? Ai sẽ dùng công cụ này? Ví dụ: chỉ mình bạn, có người nhà hay quản lý làm hộ không, người thuê có cần vào xem tiền của họ không?",
+  "Khách: 1. Tôi ghi số điện nước vào sổ, rồi bấm máy tính và nhắn tiền phòng cho từng người, mất gần 2 ngày. Chuyện nhầm thì mới tháng trước đây, tôi ghi sai số điện của 3 phòng, khách cãi và một người dọn đi luôn.\n2. Lý do chính là vụ ghi nhầm đó. Còn thời gian thì tôi muốn chốt tiền cả 2 dãy xong trong 1 buổi tối, tối đa 2 tiếng. Tôi có 2 dãy, tổng cộng 32 phòng, đang ở kín khoảng 29 phòng. Chuyện sót người chưa đóng thì tôi chưa nghĩ tới.\n3. Có tôi, với em tôi trông dãy thứ hai và thu tiền mặt ở đó. Nhưng tôi không muốn em tôi sửa được giá hay xóa khoản đã thu. Còn người thuê vào xem thì tôi chưa nghĩ tới.",
+  "BA: Tiền một phòng mỗi tháng được tính theo quy tắc nào? Ví dụ: gồm những khoản gì, điện nước tính theo số hay theo đầu người, người vào hoặc dọn giữa tháng tính sao, hạn đóng và đóng trễ hay đóng thiếu thì thế nào? Khi số điện nước bị sai hoặc thiếu thì bạn muốn xử lý thế nào? Ví dụ: số mới nhỏ hơn số cũ, dùng cao bất thường, phòng khóa cửa không ghi được, khách không đồng ý với con số? Khi đã báo tiền rồi mà phát hiện phải sửa thì bạn làm thế nào? Ví dụ: ai được sửa, có cần giữ lại số cũ không, khách đã đóng dư hoặc thiếu thì bù ra sao, em bạn ghi thu nhầm thì ai hủy?",
+  "Khách: 1. Điện 3.500 đồng một số, nước 100.000 đồng một người một tháng, rác với wifi gộp 80.000 đồng một phòng. Khách vào giữa tháng thì tiền phòng tính theo số ngày ở, điện tính theo số lúc nhận phòng. Đóng từ ngày 1 đến ngày 5, trễ thì tôi nhắc, quá ngày 10 phạt 50.000 đồng. Riêng khoảng 6 phòng công nhân lãnh lương ngày 15 thì tôi cho đóng đến ngày 17, không phạt. Còn dọn đi giữa tháng hay đóng thiếu thì tôi chưa nghĩ tới.\n2. Mấy trường hợp đó tôi chưa nghĩ tới.\n3. Em tôi thì tôi không muốn sửa được giá hay xóa khoản đã thu. Còn lại sửa thế nào, bù dư thiếu ra sao thì tôi chưa nghĩ tới.",
+  "BA: Ngoài chuyện không sửa giá và không xóa khoản đã thu, em bạn được làm và xem những gì? Ví dụ: có được ghi số điện nước, gửi tiền phòng, miễn phạt, xem tiền của dãy bạn không? Ai cần được báo gì và lúc nào? Ví dụ: người thuê nhận bảng tiền bằng tin nhắn kiểu nào, có muốn nhắc trước hạn hoặc khi trễ không, khi em bạn thu tiền mặt thì bạn có cần biết ngay không? Có gì giới hạn việc làm app không? Ví dụ: bạn và em dùng điện thoại loại nào hay máy tính, chỗ ghi số có mạng không, chi phí chấp nhận được, khi nào cần dùng?",
+  "Khách: 1. Em tôi trông dãy thứ hai và thu tiền mặt ở đó. Không được sửa giá, không được xóa khoản đã thu. Còn được xem hay làm thêm gì khác thì tôi chưa nghĩ tới.\n2. Giờ tôi nhắn tiền phòng cho từng người, ai trễ hạn thì tôi nhắc. Còn nhắc trước hạn hay em thu tiền thì báo tôi ngay không thì tôi chưa nghĩ tới.\n3. Tôi chỉ dùng điện thoại, mắt kém nên chữ phải to. Tôi chịu trả tối đa 200.000 đồng một tháng thôi. Mạng mẽo với khi nào cần dùng thì tôi chưa nghĩ tới.",
+  "BA: Người thuê đóng tiền cho bạn bằng cách nào (tiền mặt, chuyển khoản), nhất là ở dãy thứ nhất? Ai đánh dấu là đã đóng, và lúc đánh dấu cần ghi những gì? Tiền thuê mỗi phòng là bao nhiêu? Các phòng hay hai dãy có giá khác nhau không, và lâu lâu có đổi giá không? Hiện bạn nhắn tiền phòng qua đâu, trong tin có những gì? Bạn muốn app tự gửi hay chỉ soạn sẵn để bạn xem rồi bấm gửi, và có cần ghi rõ số điện cũ, số mới không?",
+  "Khách: 1. Gần một nửa khách chuyển khoản, mà hay ghi nội dung thiếu số phòng nên tôi phải dò từng cái. Còn dãy thứ hai thì em tôi thu tiền mặt. Ai đánh dấu đã đóng, ghi những gì thì tôi chưa nghĩ tới.\n2. Tiền thuê phòng bao nhiêu, có khác nhau hay đổi giá không thì chuyện đó tôi chưa nghĩ tới.\n3. Tôi đang nhắn cho từng người. Qua đâu, trong tin ghi gì, app tự gửi hay tôi bấm gửi thì tôi chưa nghĩ tới."
+ ],
+ "loi_khach": [
+  "Tôi muốn có cái app tính tiền trọ, chứ cuối tháng tính tay mệt quá.",
+  "1. Tôi ghi số điện nước vào sổ, rồi bấm máy tính và nhắn tiền phòng cho từng người, mất gần 2 ngày. Chuyện nhầm thì mới tháng trước đây, tôi ghi sai số điện của 3 phòng, khách cãi và một người dọn đi luôn.\n2. Lý do chính là vụ ghi nhầm đó. Còn thời gian thì tôi muốn chốt tiền cả 2 dãy xong trong 1 buổi tối, tối đa 2 tiếng. Tôi có 2 dãy, tổng cộng 32 phòng, đang ở kín khoảng 29 phòng. Chuyện sót người chưa đóng thì tôi chưa nghĩ tới.\n3. Có tôi, với em tôi trông dãy thứ hai và thu tiền mặt ở đó. Nhưng tôi không muốn em tôi sửa được giá hay xóa khoản đã thu. Còn người thuê vào xem thì tôi chưa nghĩ tới.",
+  "1. Điện 3.500 đồng một số, nước 100.000 đồng một người một tháng, rác với wifi gộp 80.000 đồng một phòng. Khách vào giữa tháng thì tiền phòng tính theo số ngày ở, điện tính theo số lúc nhận phòng. Đóng từ ngày 1 đến ngày 5, trễ thì tôi nhắc, quá ngày 10 phạt 50.000 đồng. Riêng khoảng 6 phòng công nhân lãnh lương ngày 15 thì tôi cho đóng đến ngày 17, không phạt. Còn dọn đi giữa tháng hay đóng thiếu thì tôi chưa nghĩ tới.\n2. Mấy trường hợp đó tôi chưa nghĩ tới.\n3. Em tôi thì tôi không muốn sửa được giá hay xóa khoản đã thu. Còn lại sửa thế nào, bù dư thiếu ra sao thì tôi chưa nghĩ tới.",
+  "1. Em tôi trông dãy thứ hai và thu tiền mặt ở đó. Không được sửa giá, không được xóa khoản đã thu. Còn được xem hay làm thêm gì khác thì tôi chưa nghĩ tới.\n2. Giờ tôi nhắn tiền phòng cho từng người, ai trễ hạn thì tôi nhắc. Còn nhắc trước hạn hay em thu tiền thì báo tôi ngay không thì tôi chưa nghĩ tới.\n3. Tôi chỉ dùng điện thoại, mắt kém nên chữ phải to. Tôi chịu trả tối đa 200.000 đồng một tháng thôi. Mạng mẽo với khi nào cần dùng thì tôi chưa nghĩ tới.",
+  "1. Gần một nửa khách chuyển khoản, mà hay ghi nội dung thiếu số phòng nên tôi phải dò từng cái. Còn dãy thứ hai thì em tôi thu tiền mặt. Ai đánh dấu đã đóng, ghi những gì thì tôi chưa nghĩ tới.\n2. Tiền thuê phòng bao nhiêu, có khác nhau hay đổi giá không thì chuyện đó tôi chưa nghĩ tới.\n3. Tôi đang nhắn cho từng người. Qua đâu, trong tin ghi gì, app tự gửi hay tôi bấm gửi thì tôi chưa nghĩ tới."
+ ],
+ "da_biet": [
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Vấn đề: cuối tháng tính tiền trọ bằng tay rất mệt.",
+   "trich": "cuối tháng tính tay mệt quá"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Khách muốn có app để tính tiền trọ (giải pháp đề xuất, chưa rõ chức năng cụ thể).",
+   "trich": "Tôi muốn có cái app tính tiền trọ"
+  },
+  {
+   "tang": "chuyen_doi",
+   "noi_dung": "Hiện ghi số điện nước vào sổ, bấm máy tính rồi nhắn tiền phòng cho từng người.",
+   "trich": "Tôi ghi số điện nước vào sổ, rồi bấm máy tính và nhắn tiền phòng cho từng người"
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Hiện mất gần 2 ngày để làm xong.",
+   "trich": "mất gần 2 ngày"
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Tháng trước ghi sai số điện 3 phòng, khách cãi và một người dọn đi.",
+   "trich": "tôi ghi sai số điện của 3 phòng, khách cãi và một người dọn đi luôn"
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Lý do chính muốn đổi là tránh ghi nhầm như vụ vừa rồi.",
+   "trich": "Lý do chính là vụ ghi nhầm đó"
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Mong chốt tiền cả 2 dãy trong 1 buổi tối, tối đa 2 tiếng.",
+   "trich": "tôi muốn chốt tiền cả 2 dãy xong trong 1 buổi tối, tối đa 2 tiếng"
+  },
+  {
+   "tang": "chat_luong",
+   "noi_dung": "Quy mô 2 dãy, 32 phòng, đang ở khoảng 29 phòng.",
+   "trich": "Tôi có 2 dãy, tổng cộng 32 phòng, đang ở kín khoảng 29 phòng"
+  },
+  {
+   "tang": "nguoi_lien_quan",
+   "noi_dung": "Người dùng gồm chủ trọ và em, người em trông dãy thứ hai và thu tiền mặt ở đó.",
+   "trich": "Có tôi, với em tôi trông dãy thứ hai và thu tiền mặt ở đó"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Người em không được sửa giá hay xóa khoản đã thu.",
+   "trich": "tôi không muốn em tôi sửa được giá hay xóa khoản đã thu"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Giá điện 3.500 đồng một số.",
+   "trich": "Điện 3.500 đồng một số"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Giá nước 100.000 đồng một người một tháng.",
+   "trich": "nước 100.000 đồng một người một tháng"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Rác và wifi gộp 80.000 đồng một phòng.",
+   "trich": "rác với wifi gộp 80.000 đồng một phòng"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Khách vào giữa tháng: tiền phòng tính theo số ngày ở, điện tính theo số lúc nhận phòng.",
+   "trich": "Khách vào giữa tháng thì tiền phòng tính theo số ngày ở, điện tính theo số lúc nhận phòng"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Đóng từ ngày 1 đến ngày 5, trễ thì nhắc, quá ngày 10 phạt 50.000 đồng.",
+   "trich": "Đóng từ ngày 1 đến ngày 5, trễ thì tôi nhắc, quá ngày 10 phạt 50.000 đồng"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Khoảng 6 phòng công nhân lãnh lương ngày 15 được đóng đến ngày 17, không phạt.",
+   "trich": "khoảng 6 phòng công nhân lãnh lương ngày 15 thì tôi cho đóng đến ngày 17, không phạt"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Gần một nửa khách chuyển khoản, hay ghi thiếu số phòng nên phải dò từng khoản.",
+   "trich": "Gần một nửa khách chuyển khoản, mà hay ghi nội dung thiếu số phòng nên tôi phải dò từng cái"
+  }
+ ],
+ "gia_dinh": [
+  "Bạn muốn app giúp bớt công dò xem khoản chuyển khoản là của phòng nào.",
+  "Tiền chuyển khoản vào tài khoản của bạn.",
+  "Mỗi phòng có công tơ điện riêng."
+ ],
+ "user_stories": [
+  {
+   "id": "US1",
+   "tieu_de": "Chốt tiền phòng hàng tháng",
+   "la": "chủ trọ quản lý 2 dãy, 32 phòng",
+   "muon": "nhập số điện nước và để app tính tiền từng phòng",
+   "de": "chốt xong trong một buổi tối, không ghi nhầm làm khách cãi và dọn đi",
+   "invest": {
+    "I": true,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "E: chưa rõ tiền phòng mỗi phòng, cách chia theo ngày và cách xử lý số điện sai."
+  },
+  {
+   "id": "US2",
+   "tieu_de": "Báo tiền, theo dõi đã đóng và phạt trễ",
+   "la": "chủ trọ thu tiền hàng tháng",
+   "muon": "báo tiền cho từng người thuê, biết phòng nào đã đóng, phòng nào trễ và phải phạt",
+   "de": "thu đúng hạn, phạt đúng quy tắc và không mất công dò từng khoản chuyển khoản",
+   "invest": {
+    "I": false,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "I: cần số tiền đã tính ở US1. E: chưa rõ cách ghi đã đóng, cách xử lý đóng thiếu và cách gửi tin."
+  },
+  {
+   "id": "US3",
+   "tieu_de": "Em trông dãy hai thu tiền với quyền giới hạn",
+   "la": "người em trông dãy thứ hai và thu tiền mặt",
+   "muon": "làm việc thu tiền của dãy hai trên app",
+   "de": "việc thu được ghi lại mà giá và khoản đã thu không bị thay đổi",
+   "invest": {
+    "I": false,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "I: cần dữ liệu phòng và tiền ở US1. E: chưa rõ em được xem, làm thêm gì và cách sửa khi ghi nhầm."
+  }
+ ],
+ "acceptance_criteria": [
+  {
+   "id": "AC1",
+   "story": "US1",
+   "loai": "thuong",
+   "ten": "Tính đủ các khoản của một phòng",
+   "given": "Phòng đã có tiền phòng, số người và số điện",
+   "when": "Chủ trọ chốt tiền tháng",
+   "then": "Tổng tiền gồm tiền phòng, điện 3.500 đồng một số, nước 100.000 đồng một người và 80.000 đồng rác, wifi",
+   "trich": "Điện 3.500 đồng một số, nước 100.000 đồng một người một tháng, rác với wifi gộp 80.000 đồng một phòng",
+   "noi_dung": "Nếu Phòng đã có tiền phòng, số người và số điện, khi Chủ trọ chốt tiền tháng, thì Tổng tiền gồm tiền phòng, điện 3.500 đồng một số, nước 100.000 đồng một người và 80.000 đồng rác, wifi"
+  },
+  {
+   "id": "AC2",
+   "story": "US1",
+   "loai": "bien",
+   "ten": "Khách vào giữa tháng",
+   "given": "Khách nhận phòng giữa tháng và đã ghi số điện lúc nhận phòng",
+   "when": "Chốt tiền tháng đó",
+   "then": "Tiền phòng tính theo số ngày ở và tiền điện tính từ số lúc nhận phòng",
+   "trich": "Khách vào giữa tháng thì tiền phòng tính theo số ngày ở, điện tính theo số lúc nhận phòng",
+   "noi_dung": "Nếu Khách nhận phòng giữa tháng và đã ghi số điện lúc nhận phòng, khi Chốt tiền tháng đó, thì Tiền phòng tính theo số ngày ở và tiền điện tính từ số lúc nhận phòng"
+  },
+  {
+   "id": "AC3",
+   "story": "US1",
+   "loai": "thuong",
+   "ten": "Chốt cả 2 dãy trong một buổi tối",
+   "given": "Có 2 dãy 32 phòng, khoảng 29 phòng đang ở, đã có số điện nước",
+   "when": "Chủ trọ chốt tiền cả 2 dãy",
+   "then": "Làm xong tất cả phòng đang ở trong tối đa 2 tiếng",
+   "trich": "tôi muốn chốt tiền cả 2 dãy xong trong 1 buổi tối, tối đa 2 tiếng",
+   "noi_dung": "Nếu Có 2 dãy 32 phòng, khoảng 29 phòng đang ở, đã có số điện nước, khi Chủ trọ chốt tiền cả 2 dãy, thì Làm xong tất cả phòng đang ở trong tối đa 2 tiếng"
+  },
+  {
+   "id": "AC4",
+   "story": "US1",
+   "loai": "thuong",
+   "ten": "Dùng trên điện thoại, chữ to",
+   "given": "Chủ trọ mắt kém và chỉ dùng điện thoại",
+   "when": "Nhập số và xem tiền phòng",
+   "then": "Làm được toàn bộ trên điện thoại với chữ to, dễ đọc",
+   "trich": "Tôi chỉ dùng điện thoại, mắt kém nên chữ phải to",
+   "noi_dung": "Nếu Chủ trọ mắt kém và chỉ dùng điện thoại, khi Nhập số và xem tiền phòng, thì Làm được toàn bộ trên điện thoại với chữ to, dễ đọc"
+  },
+  {
+   "id": "AC5",
+   "story": "US1",
+   "loai": "bien",
+   "ten": "Chi phí dùng hàng tháng",
+   "given": "Chủ trọ dùng app hàng tháng",
+   "when": "Tính tổng phí phải trả cho app trong một tháng",
+   "then": "Tổng phí không quá 200.000 đồng",
+   "trich": "Tôi chịu trả tối đa 200.000 đồng một tháng thôi",
+   "noi_dung": "Nếu Chủ trọ dùng app hàng tháng, khi Tính tổng phí phải trả cho app trong một tháng, thì Tổng phí không quá 200.000 đồng"
+  },
+  {
+   "id": "AC6",
+   "story": "US2",
+   "loai": "thuong",
+   "ten": "Báo tiền cho từng người",
+   "given": "Tiền tháng của các phòng đã được chốt",
+   "when": "Chủ trọ báo tiền",
+   "then": "Mỗi người thuê nhận tin nhắn số tiền của phòng mình",
+   "trich": "Tôi đang nhắn cho từng người",
+   "noi_dung": "Nếu Tiền tháng của các phòng đã được chốt, khi Chủ trọ báo tiền, thì Mỗi người thuê nhận tin nhắn số tiền của phòng mình"
+  },
+  {
+   "id": "AC7",
+   "story": "US2",
+   "loai": "bien",
+   "ten": "Trễ hạn thì nhắc, quá ngày 10 thì phạt",
+   "given": "Phòng thường chưa đóng sau hạn từ ngày 1 đến ngày 5",
+   "when": "Chủ trọ xem phòng trễ hạn, và khi đã quá ngày 10",
+   "then": "Phòng được đánh dấu trễ để nhắc, quá ngày 10 thì cộng phạt 50.000 đồng",
+   "trich": "Đóng từ ngày 1 đến ngày 5, trễ thì tôi nhắc, quá ngày 10 phạt 50.000 đồng",
+   "noi_dung": "Nếu Phòng thường chưa đóng sau hạn từ ngày 1 đến ngày 5, khi Chủ trọ xem phòng trễ hạn, và khi đã quá ngày 10, thì Phòng được đánh dấu trễ để nhắc, quá ngày 10 thì cộng phạt 50.000 đồng"
+  },
+  {
+   "id": "AC8",
+   "story": "US2",
+   "loai": "bien",
+   "ten": "Phòng công nhân đóng đến ngày 17",
+   "given": "Phòng thuộc nhóm khoảng 6 phòng công nhân lãnh lương ngày 15",
+   "when": "Đã quá ngày 10 nhưng chưa quá ngày 17",
+   "then": "Phòng không bị phạt",
+   "trich": "khoảng 6 phòng công nhân lãnh lương ngày 15 thì tôi cho đóng đến ngày 17, không phạt",
+   "noi_dung": "Nếu Phòng thuộc nhóm khoảng 6 phòng công nhân lãnh lương ngày 15, khi Đã quá ngày 10 nhưng chưa quá ngày 17, thì Phòng không bị phạt"
+  },
+  {
+   "id": "AC12",
+   "story": "US2",
+   "loai": "bien",
+   "ten": "Chuyển khoản không ghi số phòng",
+   "given": "Có khoản chuyển khoản ghi nội dung thiếu số phòng",
+   "when": "Chủ trọ dò khoản đó",
+   "then": "Chủ trọ gắn được khoản tiền vào đúng phòng và phòng đó được ghi là đã nhận tiền",
+   "trich": "Gần một nửa khách chuyển khoản, mà hay ghi nội dung thiếu số phòng nên tôi phải dò từng cái",
+   "noi_dung": "Nếu Có khoản chuyển khoản ghi nội dung thiếu số phòng, khi Chủ trọ dò khoản đó, thì Chủ trọ gắn được khoản tiền vào đúng phòng và phòng đó được ghi là đã nhận tiền"
+  },
+  {
+   "id": "AC9",
+   "story": "US3",
+   "loai": "thuong",
+   "ten": "Em thu tiền mặt ở dãy hai",
+   "given": "Người thuê dãy hai trả tiền mặt",
+   "when": "Em ghi khoản đã thu",
+   "then": "Khoản thu được lưu cho đúng phòng",
+   "trich": "em tôi trông dãy thứ hai và thu tiền mặt ở đó",
+   "noi_dung": "Nếu Người thuê dãy hai trả tiền mặt, khi Em ghi khoản đã thu, thì Khoản thu được lưu cho đúng phòng"
+  },
+  {
+   "id": "AC10",
+   "story": "US3",
+   "loai": "loi",
+   "ten": "Em không sửa được giá",
+   "given": "Em đang dùng app",
+   "when": "Em tìm cách sửa giá",
+   "then": "App không cho sửa và giá giữ nguyên",
+   "trich": "tôi không muốn em tôi sửa được giá hay xóa khoản đã thu",
+   "noi_dung": "Nếu Em đang dùng app, khi Em tìm cách sửa giá, thì App không cho sửa và giá giữ nguyên"
+  },
+  {
+   "id": "AC11",
+   "story": "US3",
+   "loai": "loi",
+   "ten": "Em không xóa được khoản đã thu",
+   "given": "Đã có khoản thu được ghi",
+   "when": "Em tìm cách xóa khoản đó",
+   "then": "App không cho xóa và khoản thu còn nguyên",
+   "trich": "Không được sửa giá, không được xóa khoản đã thu",
+   "noi_dung": "Nếu Đã có khoản thu được ghi, khi Em tìm cách xóa khoản đó, thì App không cho xóa và khoản thu còn nguyên"
+  }
+ ],
+ "cau_hoi": [
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Tiền phòng mỗi phòng là bao nhiêu, các phòng giống hay khác giá nhau, có khi nào đổi giá không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "loi",
+   "cau": "Số điện mới nhỏ hơn số cũ, cao bất thường, hoặc bỏ trống thì app nên chặn, cảnh báo hay cho qua?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "loi",
+   "cau": "Đã báo tiền rồi mới thấy sai thì ai được sửa, có giữ số cũ không, đóng dư hoặc thiếu bù ra sao?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Khách vào giữa tháng thì chia tiền phòng cho 30 ngày hay số ngày thật của tháng, nước và rác, wifi tính đủ hay chia theo ngày?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Khách dọn đi giữa tháng thì tính tiền thế nào?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "loi",
+   "cau": "Khách đóng thiếu thì phần còn lại tính sao, có bị phạt không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "bien",
+   "cau": "Phòng công nhân đóng sau ngày 17 thì có phạt 50.000 đồng không, tính từ ngày nào?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "bien",
+   "cau": "Tiền phạt 50.000 đồng chỉ tính một lần, đúng không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "thuong",
+   "cau": "Tin báo tiền gửi qua đâu, ghi những gì, app tự gửi hay bạn bấm gửi? Có cần nhắc trước hạn không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "thuong",
+   "cau": "Ai đánh dấu phòng đã đóng và cần ghi những gì?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "bien",
+   "cau": "Khoản chuyển khoản thiếu số phòng thì dựa vào đâu để biết của phòng nào, và bạn muốn app tự gợi ý hay bạn tự chọn phòng?",
+   "quan_trong": true
+  },
+  {
+   "story": "US3",
+   "loai": "thuong",
+   "cau": "Em được ghi số điện nước, gửi tiền phòng, miễn phạt, xem dãy của bạn không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US3",
+   "loai": "loi",
+   "cau": "Em ghi thu nhầm thì ai được sửa và sửa bằng cách nào?",
+   "quan_trong": true
+  },
+  {
+   "story": "US3",
+   "loai": "bien",
+   "cau": "Em thu tiền thì bạn có cần được báo ngay không?",
+   "quan_trong": false
+  },
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Chỗ ghi số điện nước có mạng không, và khi nào bạn cần dùng app?",
+   "quan_trong": true
+  }
+ ],
+ "khong_ap_dung": [],
+ "bi_chuyen": 0,
+ "con_loi": [],
+ "quy_trinh": {
+  "spec": {
+   "process_name": "Chốt và thu tiền phòng trọ hàng tháng",
+   "pools": [
+    {
+     "id": "nhatro",
+     "name": "Nhà trọ",
+     "lanes": [
+      {
+       "id": "chu",
+       "name": "Chủ trọ"
+      },
+      {
+       "id": "app",
+       "name": "App"
+      },
+      {
+       "id": "em",
+       "name": "Em trông dãy thứ hai"
+      }
+     ],
+     "nodes": [
+      {
+       "id": "s1",
+       "type": "startEvent",
+       "name": "Kỳ tính tiền đã đến",
+       "lane": "chu"
+      },
+      {
+       "id": "t1",
+       "type": "userTask",
+       "name": "Ghi số điện nước vào app",
+       "lane": "chu"
+      },
+      {
+       "id": "t2",
+       "type": "serviceTask",
+       "name": "Tính tiền từng phòng",
+       "lane": "app"
+      },
+      {
+       "id": "t3",
+       "type": "userTask",
+       "name": "Báo tiền phòng cho từng người thuê",
+       "lane": "chu"
+      },
+      {
+       "id": "g1",
+       "type": "exclusiveGateway",
+       "name": "Phòng công nhân đóng đến ngày 17?",
+       "lane": "app"
+      },
+      {
+       "id": "g2",
+       "type": "exclusiveGateway",
+       "name": "Đã đóng trong hạn ngày 1 đến 5?",
+       "lane": "app"
+      },
+      {
+       "id": "t4",
+       "type": "userTask",
+       "name": "Nhắc người thuê trễ hạn",
+       "lane": "chu"
+      },
+      {
+       "id": "g3",
+       "type": "exclusiveGateway",
+       "name": "Quá ngày 10 vẫn chưa đóng?",
+       "lane": "app"
+      },
+      {
+       "id": "t5",
+       "type": "serviceTask",
+       "name": "Cộng phạt 50.000 đồng",
+       "lane": "app"
+      },
+      {
+       "id": "g4",
+       "type": "exclusiveGateway",
+       "name": "Gộp các nhánh hạn đóng",
+       "lane": "app"
+      },
+      {
+       "id": "g7",
+       "type": "exclusiveGateway",
+       "name": "Người thuê chuyển khoản?",
+       "lane": "app"
+      },
+      {
+       "id": "t7",
+       "type": "userTask",
+       "name": "Dò khoản chuyển khoản vào đúng phòng",
+       "lane": "chu"
+      },
+      {
+       "id": "g5",
+       "type": "exclusiveGateway",
+       "name": "Phòng ở dãy thứ hai?",
+       "lane": "app"
+      },
+      {
+       "id": "t6",
+       "type": "userTask",
+       "name": "Thu tiền mặt và ghi khoản đã thu",
+       "lane": "em"
+      },
+      {
+       "id": "g6",
+       "type": "exclusiveGateway",
+       "name": "Gộp nhánh thu tiền",
+       "lane": "app"
+      },
+      {
+       "id": "e1",
+       "type": "endEvent",
+       "name": "Tiền phòng đã được xử lý",
+       "lane": "app"
+      }
+     ]
+    },
+    {
+     "id": "thue",
+     "name": "Người thuê"
+    }
+   ],
+   "flows": [
+    {
+     "source": "s1",
+     "target": "t1"
+    },
+    {
+     "source": "t1",
+     "target": "t2"
+    },
+    {
+     "source": "t2",
+     "target": "t3"
+    },
+    {
+     "source": "t3",
+     "target": "g1"
+    },
+    {
+     "source": "g1",
+     "target": "g4",
+     "name": "Có, không phạt"
+    },
+    {
+     "source": "g1",
+     "target": "g2",
+     "name": "Không"
+    },
+    {
+     "source": "g2",
+     "target": "g4",
+     "name": "Đã đóng"
+    },
+    {
+     "source": "g2",
+     "target": "t4",
+     "name": "Chưa đóng"
+    },
+    {
+     "source": "t4",
+     "target": "g3"
+    },
+    {
+     "source": "g3",
+     "target": "t5",
+     "name": "Có"
+    },
+    {
+     "source": "g3",
+     "target": "g4",
+     "name": "Không"
+    },
+    {
+     "source": "t5",
+     "target": "g4"
+    },
+    {
+     "source": "g4",
+     "target": "g7"
+    },
+    {
+     "source": "g7",
+     "target": "t7",
+     "name": "Có"
+    },
+    {
+     "source": "g7",
+     "target": "g5",
+     "name": "Không"
+    },
+    {
+     "source": "t7",
+     "target": "g6"
+    },
+    {
+     "source": "g5",
+     "target": "t6",
+     "name": "Có"
+    },
+    {
+     "source": "g5",
+     "target": "g6",
+     "name": "Không"
+    },
+    {
+     "source": "t6",
+     "target": "g6"
+    },
+    {
+     "source": "g6",
+     "target": "e1"
+    }
+   ],
+   "message_flows": [
+    {
+     "source": "t3",
+     "target": "thue",
+     "name": "Số tiền phòng"
+    },
+    {
+     "source": "t4",
+     "target": "thue",
+     "name": "Lời nhắc đóng tiền"
+    },
+    {
+     "source": "thue",
+     "target": "t7",
+     "name": "Tiền chuyển khoản"
+    }
+   ],
+   "can_cu": [
+    {
+     "id": "t1",
+     "trich": "Tôi ghi số điện nước vào sổ"
+    },
+    {
+     "id": "t2",
+     "trich": "Điện 3.500 đồng một số, nước 100.000 đồng một người một tháng, rác với wifi gộp 80.000 đồng một phòng"
+    },
+    {
+     "id": "t3",
+     "trich": "Tôi đang nhắn cho từng người"
+    },
+    {
+     "id": "t4",
+     "trich": "ai trễ hạn thì tôi nhắc"
+    },
+    {
+     "id": "t5",
+     "trich": "quá ngày 10 phạt 50.000 đồng"
+    },
+    {
+     "id": "t7",
+     "trich": "Gần một nửa khách chuyển khoản, mà hay ghi nội dung thiếu số phòng nên tôi phải dò từng cái"
+    },
+    {
+     "id": "t6",
+     "trich": "dãy thứ hai thì em tôi thu tiền mặt"
+    }
+   ]
+  },
+  "khong_can_cu": [],
+  "lo_hong": [
+   {
+    "cho": "Ghi số điện nước vào app",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Chủ trọ gõ nhầm số điện, hoặc phòng khoá cửa không ghi được, mà app vẫn tính tiếp.",
+    "hau_qua": "Báo sai tiền, khách cãi và có thể dọn đi như vụ tháng trước.",
+    "de_xuat": "Thêm bước kiểm số trước khi tính: đánh dấu số lạ hoặc còn trống để xem lại.",
+    "cau_hoi": "Khi số mới nhỏ hơn số cũ, cao bất thường hoặc chưa ghi được, bạn muốn app chặn hay chỉ cảnh báo?"
+   },
+   {
+    "cho": "Dò khoản chuyển khoản vào đúng phòng",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Người thuê đã chuyển khoản nhưng bước dò nằm sau bước xét trễ hạn.",
+    "hau_qua": "Người đã đóng vẫn có thể bị nhắc hoặc bị phạt 50.000 đồng, dễ cãi nhau.",
+    "de_xuat": "Đưa bước dò chuyển khoản và ghi đã đóng lên trước khi xét trễ hạn, giữ danh sách khoản chưa biết của phòng nào.",
+    "cau_hoi": "Bạn muốn dò chuyển khoản lúc nào, và khoản chưa tìm ra phòng thì xử lý sao?"
+   },
+   {
+    "cho": "Phòng công nhân đóng đến ngày 17?",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Phòng công nhân qua ngày 17 vẫn chưa đóng.",
+    "hau_qua": "Sơ đồ không kiểm đã đóng, không nhắc, nên có thể sót tiền.",
+    "de_xuat": "Cho nhánh này cũng kiểm đã đóng chưa sau ngày 17.",
+    "cau_hoi": "Phòng công nhân quá ngày 17 chưa đóng thì bạn nhắc hay phạt, phạt từ ngày nào?"
+   },
+   {
+    "cho": "Phòng ở dãy thứ hai?",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Người thuê dãy thứ nhất không chuyển khoản mà đưa tiền mặt.",
+    "hau_qua": "Không có bước ghi khoản thu, app không biết đã đóng.",
+    "de_xuat": "Thêm bước cho chủ trọ ghi khoản tiền mặt của dãy thứ nhất.",
+    "cau_hoi": "Dãy thứ nhất có ai đóng tiền mặt không, và ai ghi vào app?"
+   },
+   {
+    "cho": "Báo tiền phòng cho từng người thuê",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Đã báo tiền rồi mới phát hiện số điện sai, hoặc người thuê chỉ đóng một phần.",
+    "hau_qua": "Không có đường sửa hay theo dõi còn thiếu, dễ thu sai tiền.",
+    "de_xuat": "Thêm đường sửa số, tính lại, báo lại có lưu số cũ, và ghi số còn nợ.",
+    "cau_hoi": "Ai được sửa số đã báo, và tiền đóng dư hoặc thiếu thì bù thế nào?"
+   }
+  ]
+ },
+ "khach_da_noi": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F10",
+  "F11",
+  "F12"
+ ],
+ "giay": 354
+}

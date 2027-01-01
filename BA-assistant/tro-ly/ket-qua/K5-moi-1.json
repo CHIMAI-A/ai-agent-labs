@@ -1,0 +1,726 @@
+{
+ "yeu_cau": "Chị cần làm cái web cho khách tự đặt bánh, đỡ phải trả lời tin nhắn.",
+ "y_dinh": "Solution Bias (chị nêu sẵn giải pháp là web đặt bánh), có yếu tố Operational Pain (phải trả lời tin nhắn nhiều)",
+ "hieu_la": "Chị muốn có web đặt bánh trước mùa 8 tháng 3, chi phí không quá 15 triệu, để khách tự đặt đúng quy tắc và bớt sai, sót đơn.",
+ "so_luot_hoi": 4,
+ "hoi_thoai": [
+  "Khách: Chị cần làm cái web cho khách tự đặt bánh, đỡ phải trả lời tin nhắn.",
+  "BA: Tin nhắn đang làm chị khổ nhất ở chỗ nào? Ví dụ: mỗi ngày bao nhiêu tin, khách hỏi đi hỏi lại giá và mẫu, hay bị sót đơn, nhầm đơn? Chị mong bớt được tới mức nào? Hiện một đơn bánh đi từ lúc khách nhắn đến lúc giao thế nào? Ví dụ: khách nhắn ở đâu, ai trả lời, chị ghi đơn vào đâu, thu cọc hay trả tiền lúc nào? Ai sẽ dùng web này? Ví dụ: khách đặt có cần đăng nhập không, ngoài chị còn ai xem và xử lý đơn, có khi nào chị đặt hộ khách quen không?",
+  "Khách: Khổ nhất là sai với sót đơn. Tháng rồi chị làm sai chữ trên bánh 2 lần, quên mất 1 đơn, phải đền tiền rồi còn bị chê trên mạng. Chị mong 10 đơn thì được 7 đơn khách tự đặt trên web, chị khỏi phải nhắn qua lại. Giờ khách nhắn qua mạng xã hội hoặc gọi điện, chị chép đơn lên tấm bảng trắng trong bếp. Tiền thì khách phải cọc 50% chị mới làm, hủy trước giờ nhận dưới 24 tiếng là mất cọc. Còn khách có cần đăng nhập hay ai vào xem đơn thì chuyện đó chị chưa nghĩ tới.",
+  "BA: Chị nhận đơn theo quy tắc nào? Ví dụ: phải đặt trước bao lâu, mỗi ngày làm tối đa mấy bánh, loại nào được ghi chữ hay đặt theo mẫu riêng, giá tính theo cỡ và trang trí ra sao? Khi đơn gặp trục trặc thì chị muốn xử lý thế nào? Ví dụ: khách đặt mà chưa chuyển cọc, khách không đến nhận, chữ trên bánh khách gõ sai, hay chị hết nguyên liệu không làm được? Khách muốn đổi đơn thì chị cho đổi ra sao? Ví dụ: đổi chữ, mẫu, cỡ hay giờ nhận được tới lúc nào, tiền chênh tính sao, hủy sớm hơn 24 tiếng thì cọc trả lại thế nào?",
+  "Khách: Bánh thường phải đặt trước ít nhất 1 ngày, bánh tạo hình 3D thì trước 3 ngày. Bếp chị có 2 thợ, một ngày làm nhiều nhất 45 bánh, quá là phải ngưng nhận. Giá tính theo cỡ và cốt bánh, còn trang trí theo hình mẫu khách gửi thì chị phải xem ảnh mới báo giá được. Khách phải cọc 50% chị mới làm, riêng khách quen lâu năm thì chị không bắt cọc. Hủy dưới 24 tiếng trước giờ nhận là mất cọc. Hay bị phàn nàn là bánh nhận về không giống ảnh mẫu, nên chị muốn khách bấm đồng ý bản mô tả trước khi làm. Còn khách không đến nhận, hết nguyên liệu, đổi đơn hay hủy sớm thì cọc trả sao thì chị chưa nghĩ tới.",
+  "BA: Ai được làm gì với đơn? Ví dụ: ai được báo giá và nhận đơn, 2 thợ có được xem hay sửa đơn không, thợ có thấy giá và số điện thoại khách không, ai quyết định khách nào là khách quen được miễn cọc? Ai cần được báo, lúc nào, bằng cách nào? Ví dụ: chị biết có đơn mới ra sao, khách được báo khi có giá, khi đã nhận cọc, trước giờ nhận, thợ cần danh sách bánh trong ngày lúc nào? Có giới hạn nào cần theo không? Ví dụ: chị định chi bao nhiêu, cần dùng trước dịp nào, trong bếp xem đơn bằng điện thoại hay màn hình gì, đơn gấp trong ngày có nhận không?",
+  "Khách: Báo giá thì chị làm, mẫu khách gửi phải xem ảnh chị mới báo được. Khách quen lâu năm thì chị không bắt cọc. Chị muốn xong trước mùa 8 tháng 3, chi phí không quá 15 triệu. Đơn gấp thì bánh thường cũng phải đặt trước ít nhất 1 ngày, bánh 3D là 3 ngày. Còn thợ được xem hay sửa gì, báo cho chị, cho khách, cho thợ lúc nào bằng cách nào, trong bếp xem bằng máy gì thì chị chưa nghĩ tới.",
+  "BA: Giới hạn 45 bánh một ngày chị đếm thế nào? Ví dụ: tính theo ngày khách nhận hay ngày làm, đơn qua điện thoại và tin nhắn có nhập chung vào web không, đơn đang chờ báo giá có được giữ chỗ không? Khách chuyển cọc cho chị thế nào? Ví dụ: chuyển khoản hay tiền mặt, ai xác nhận đã nhận, phải cọc trong bao lâu và quá hạn thì có bỏ đơn không? Sau khi chị báo giá và gửi bản mô tả, nếu khách không đồng ý, muốn sửa lại hoặc không trả lời thì sao? Ví dụ: chị chờ bao lâu, được sửa rồi gửi lại không, hay hủy đơn?",
+  "Khách: Chị chỉ biết là một ngày làm nhiều nhất 45 bánh, còn đếm theo ngày nào, giữ chỗ ra sao thì chị chưa nghĩ tới. Cọc thì 50% chị mới làm, nhưng chuyển bằng cách nào, ai xác nhận, cọc trong bao lâu thì chị cũng chưa nghĩ tới. Khách không đồng ý hay không trả lời bản mô tả thì xử lý sao, chuyện đó chị chưa nghĩ tới."
+ ],
+ "loi_khach": [
+  "Chị cần làm cái web cho khách tự đặt bánh, đỡ phải trả lời tin nhắn.",
+  "Khổ nhất là sai với sót đơn. Tháng rồi chị làm sai chữ trên bánh 2 lần, quên mất 1 đơn, phải đền tiền rồi còn bị chê trên mạng. Chị mong 10 đơn thì được 7 đơn khách tự đặt trên web, chị khỏi phải nhắn qua lại. Giờ khách nhắn qua mạng xã hội hoặc gọi điện, chị chép đơn lên tấm bảng trắng trong bếp. Tiền thì khách phải cọc 50% chị mới làm, hủy trước giờ nhận dưới 24 tiếng là mất cọc. Còn khách có cần đăng nhập hay ai vào xem đơn thì chuyện đó chị chưa nghĩ tới.",
+  "Bánh thường phải đặt trước ít nhất 1 ngày, bánh tạo hình 3D thì trước 3 ngày. Bếp chị có 2 thợ, một ngày làm nhiều nhất 45 bánh, quá là phải ngưng nhận. Giá tính theo cỡ và cốt bánh, còn trang trí theo hình mẫu khách gửi thì chị phải xem ảnh mới báo giá được. Khách phải cọc 50% chị mới làm, riêng khách quen lâu năm thì chị không bắt cọc. Hủy dưới 24 tiếng trước giờ nhận là mất cọc. Hay bị phàn nàn là bánh nhận về không giống ảnh mẫu, nên chị muốn khách bấm đồng ý bản mô tả trước khi làm. Còn khách không đến nhận, hết nguyên liệu, đổi đơn hay hủy sớm thì cọc trả sao thì chị chưa nghĩ tới.",
+  "Báo giá thì chị làm, mẫu khách gửi phải xem ảnh chị mới báo được. Khách quen lâu năm thì chị không bắt cọc. Chị muốn xong trước mùa 8 tháng 3, chi phí không quá 15 triệu. Đơn gấp thì bánh thường cũng phải đặt trước ít nhất 1 ngày, bánh 3D là 3 ngày. Còn thợ được xem hay sửa gì, báo cho chị, cho khách, cho thợ lúc nào bằng cách nào, trong bếp xem bằng máy gì thì chị chưa nghĩ tới.",
+  "Chị chỉ biết là một ngày làm nhiều nhất 45 bánh, còn đếm theo ngày nào, giữ chỗ ra sao thì chị chưa nghĩ tới. Cọc thì 50% chị mới làm, nhưng chuyển bằng cách nào, ai xác nhận, cọc trong bao lâu thì chị cũng chưa nghĩ tới. Khách không đồng ý hay không trả lời bản mô tả thì xử lý sao, chuyện đó chị chưa nghĩ tới."
+ ],
+ "da_biet": [
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Muốn giảm việc trả lời tin nhắn của khách đặt bánh.",
+   "trich": "đỡ phải trả lời tin nhắn"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Khách hàng tự đặt bánh trên web (giải pháp chị đề xuất, cần kiểm chứng).",
+   "trich": "làm cái web cho khách tự đặt bánh"
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Vấn đề lớn nhất là làm sai và sót đơn.",
+   "trich": "Khổ nhất là sai với sót đơn."
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Tháng rồi làm sai chữ trên bánh 2 lần, quên 1 đơn, phải đền tiền và bị chê trên mạng.",
+   "trich": "Tháng rồi chị làm sai chữ trên bánh 2 lần, quên mất 1 đơn, phải đền tiền rồi còn bị chê trên mạng."
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Mong 7 trên 10 đơn được khách tự đặt trên web, không cần nhắn qua lại.",
+   "trich": "Chị mong 10 đơn thì được 7 đơn khách tự đặt trên web, chị khỏi phải nhắn qua lại."
+  },
+  {
+   "tang": "chuyen_doi",
+   "noi_dung": "Hiện khách nhắn qua mạng xã hội hoặc gọi điện, chị chép đơn lên bảng trắng trong bếp.",
+   "trich": "Giờ khách nhắn qua mạng xã hội hoặc gọi điện, chị chép đơn lên tấm bảng trắng trong bếp."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Khách phải cọc 50% thì mới làm bánh.",
+   "trich": "khách phải cọc 50% chị mới làm"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Hủy trước giờ nhận dưới 24 tiếng thì mất cọc.",
+   "trich": "hủy trước giờ nhận dưới 24 tiếng là mất cọc"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Bánh thường đặt trước ít nhất 1 ngày, bánh tạo hình 3D trước 3 ngày.",
+   "trich": "Bánh thường phải đặt trước ít nhất 1 ngày, bánh tạo hình 3D thì trước 3 ngày."
+  },
+  {
+   "tang": "chat_luong",
+   "noi_dung": "Bếp có 2 thợ, làm nhiều nhất 45 bánh một ngày, quá thì ngưng nhận.",
+   "trich": "Bếp chị có 2 thợ, một ngày làm nhiều nhất 45 bánh, quá là phải ngưng nhận."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Giá tính theo cỡ và cốt bánh.",
+   "trich": "Giá tính theo cỡ và cốt bánh"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Trang trí theo hình mẫu khách gửi thì phải xem ảnh mới báo giá.",
+   "trich": "trang trí theo hình mẫu khách gửi thì chị phải xem ảnh mới báo giá được"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Khách quen lâu năm không phải cọc.",
+   "trich": "riêng khách quen lâu năm thì chị không bắt cọc"
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Hay bị phàn nàn là bánh nhận về không giống ảnh mẫu.",
+   "trich": "Hay bị phàn nàn là bánh nhận về không giống ảnh mẫu"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Khách bấm đồng ý bản mô tả trước khi làm bánh.",
+   "trich": "chị muốn khách bấm đồng ý bản mô tả trước khi làm"
+  },
+  {
+   "tang": "chuyen_doi",
+   "noi_dung": "Muốn xong trước mùa 8 tháng 3.",
+   "trich": "Chị muốn xong trước mùa 8 tháng 3"
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Chi phí không quá 15 triệu.",
+   "trich": "chi phí không quá 15 triệu"
+  },
+  {
+   "tang": "nguoi_lien_quan",
+   "noi_dung": "Việc báo giá do chị làm.",
+   "trich": "Báo giá thì chị làm"
+  }
+ ],
+ "gia_dinh": [
+  "15 triệu là chi phí làm web, chưa rõ có gồm phí duy trì hằng tháng.",
+  "Đơn qua điện thoại và mạng xã hội vẫn còn sau khi có web."
+ ],
+ "user_stories": [
+  {
+   "id": "US1",
+   "tieu_de": "Khách tự đặt bánh trên web",
+   "la": "khách muốn đặt bánh của tiệm",
+   "muon": "chọn bánh và giờ nhận rồi gửi đơn trên web",
+   "de": "đơn được ghi đúng, không sót, và chị bớt phải nhắn qua lại (mong 7 trên 10 đơn đặt trên web)",
+   "invest": {
+    "I": true,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "E: chưa rõ khách có cần đăng nhập và cách báo tin."
+  },
+  {
+   "id": "US2",
+   "tieu_de": "Báo giá và duyệt bản mô tả",
+   "la": "chủ tiệm bánh",
+   "muon": "xem ảnh mẫu, báo giá và để khách đồng ý bản mô tả trước khi làm",
+   "de": "bớt làm sai và bớt bị phàn nàn bánh không giống ảnh mẫu",
+   "invest": {
+    "I": false,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "I: cần đơn từ US1. E: chưa rõ cách báo giá cho khách."
+  },
+  {
+   "id": "US3",
+   "tieu_de": "Đặt cọc và hủy đơn",
+   "la": "chủ tiệm bánh",
+   "muon": "chỉ làm bánh khi đơn đã đủ điều kiện cọc và xử lý hủy muộn theo quy tắc",
+   "de": "không mất tiền vì đơn bỏ ngang",
+   "invest": {
+    "I": false,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "I: cần giá từ US1 hoặc US2. E: chưa rõ cách nhận cọc."
+  }
+ ],
+ "acceptance_criteria": [
+  {
+   "id": "AC1",
+   "story": "US1",
+   "loai": "thuong",
+   "ten": "Đặt bánh thường đúng hạn",
+   "given": "Ngày nhận còn nhận đơn được",
+   "when": "Khách đặt bánh thường trước giờ nhận ít nhất 1 ngày",
+   "then": "Web nhận đơn, kể cả đơn gấp đúng mức 1 ngày",
+   "trich": "Đơn gấp thì bánh thường cũng phải đặt trước ít nhất 1 ngày, bánh 3D là 3 ngày.",
+   "noi_dung": "Nếu Ngày nhận còn nhận đơn được, khi Khách đặt bánh thường trước giờ nhận ít nhất 1 ngày, thì Web nhận đơn, kể cả đơn gấp đúng mức 1 ngày"
+  },
+  {
+   "id": "AC2",
+   "story": "US1",
+   "loai": "loi",
+   "ten": "Đặt quá sát ngày nhận",
+   "given": "Khách đang đặt bánh",
+   "when": "Khách chọn bánh thường cách dưới 1 ngày hoặc bánh 3D cách dưới 3 ngày",
+   "then": "Web không nhận đơn với giờ nhận đó",
+   "trich": "Bánh thường phải đặt trước ít nhất 1 ngày, bánh tạo hình 3D thì trước 3 ngày.",
+   "noi_dung": "Nếu Khách đang đặt bánh, khi Khách chọn bánh thường cách dưới 1 ngày hoặc bánh 3D cách dưới 3 ngày, thì Web không nhận đơn với giờ nhận đó"
+  },
+  {
+   "id": "AC3",
+   "story": "US1",
+   "loai": "bien",
+   "ten": "Đủ số bánh trong ngày",
+   "given": "Một ngày đã đủ 45 bánh",
+   "when": "Khách đặt thêm bánh cho ngày đó",
+   "then": "Web ngưng nhận cho ngày đó",
+   "trich": "một ngày làm nhiều nhất 45 bánh, quá là phải ngưng nhận",
+   "noi_dung": "Nếu Một ngày đã đủ 45 bánh, khi Khách đặt thêm bánh cho ngày đó, thì Web ngưng nhận cho ngày đó"
+  },
+  {
+   "id": "AC4",
+   "story": "US1",
+   "loai": "thuong",
+   "ten": "Giá theo cỡ và cốt bánh",
+   "given": "Khách đang chọn bánh không theo hình mẫu riêng",
+   "when": "Khách chọn cỡ và cốt bánh",
+   "then": "Giá được tính theo cỡ và cốt bánh đã chọn",
+   "trich": "Giá tính theo cỡ và cốt bánh",
+   "noi_dung": "Nếu Khách đang chọn bánh không theo hình mẫu riêng, khi Khách chọn cỡ và cốt bánh, thì Giá được tính theo cỡ và cốt bánh đã chọn"
+  },
+  {
+   "id": "AC5",
+   "story": "US1",
+   "loai": "bien",
+   "ten": "Thời hạn và chi phí làm web",
+   "given": "Chị đặt làm web đặt bánh",
+   "when": "Web được bàn giao",
+   "then": "Web xong trước mùa 8 tháng 3 với chi phí không quá 15 triệu",
+   "trich": "Chị muốn xong trước mùa 8 tháng 3, chi phí không quá 15 triệu.",
+   "noi_dung": "Nếu Chị đặt làm web đặt bánh, khi Web được bàn giao, thì Web xong trước mùa 8 tháng 3 với chi phí không quá 15 triệu"
+  },
+  {
+   "id": "AC6",
+   "story": "US2",
+   "loai": "thuong",
+   "ten": "Báo giá theo ảnh mẫu",
+   "given": "Đơn có ảnh hình mẫu khách gửi",
+   "when": "Chị xem ảnh và nhập giá",
+   "then": "Đơn có giá do chị báo",
+   "trich": "Báo giá thì chị làm, mẫu khách gửi phải xem ảnh chị mới báo được.",
+   "noi_dung": "Nếu Đơn có ảnh hình mẫu khách gửi, khi Chị xem ảnh và nhập giá, thì Đơn có giá do chị báo"
+  },
+  {
+   "id": "AC7",
+   "story": "US2",
+   "loai": "thuong",
+   "ten": "Khách đồng ý bản mô tả",
+   "given": "Đơn đã có bản mô tả bánh",
+   "when": "Khách bấm đồng ý",
+   "then": "Đơn được ghi là đã đồng ý và được phép làm khi đủ điều kiện cọc",
+   "trich": "chị muốn khách bấm đồng ý bản mô tả trước khi làm",
+   "noi_dung": "Nếu Đơn đã có bản mô tả bánh, khi Khách bấm đồng ý, thì Đơn được ghi là đã đồng ý và được phép làm khi đủ điều kiện cọc"
+  },
+  {
+   "id": "AC8",
+   "story": "US2",
+   "loai": "loi",
+   "ten": "Chưa đồng ý thì chưa làm",
+   "given": "Khách chưa bấm đồng ý bản mô tả",
+   "when": "Xem đơn để làm bánh",
+   "then": "Đơn chưa được đưa vào làm",
+   "trich": "chị muốn khách bấm đồng ý bản mô tả trước khi làm",
+   "noi_dung": "Nếu Khách chưa bấm đồng ý bản mô tả, khi Xem đơn để làm bánh, thì Đơn chưa được đưa vào làm"
+  },
+  {
+   "id": "AC9",
+   "story": "US3",
+   "loai": "thuong",
+   "ten": "Cọc 50% rồi mới làm",
+   "given": "Đơn của khách thường đã có giá",
+   "when": "Khách cọc 50%",
+   "then": "Đơn được ghi đã cọc và được làm",
+   "trich": "Cọc thì 50% chị mới làm",
+   "noi_dung": "Nếu Đơn của khách thường đã có giá, khi Khách cọc 50%, thì Đơn được ghi đã cọc và được làm"
+  },
+  {
+   "id": "AC10",
+   "story": "US3",
+   "loai": "loi",
+   "ten": "Chưa cọc thì không làm",
+   "given": "Đơn của khách thường chưa cọc",
+   "when": "Xem đơn để làm bánh",
+   "then": "Đơn chưa được làm",
+   "trich": "khách phải cọc 50% chị mới làm",
+   "noi_dung": "Nếu Đơn của khách thường chưa cọc, khi Xem đơn để làm bánh, thì Đơn chưa được làm"
+  },
+  {
+   "id": "AC11",
+   "story": "US3",
+   "loai": "bien",
+   "ten": "Khách quen được miễn cọc",
+   "given": "Đơn của khách quen lâu năm",
+   "when": "Chị nhận đơn",
+   "then": "Đơn được làm mà không bắt cọc",
+   "trich": "Khách quen lâu năm thì chị không bắt cọc.",
+   "noi_dung": "Nếu Đơn của khách quen lâu năm, khi Chị nhận đơn, thì Đơn được làm mà không bắt cọc"
+  },
+  {
+   "id": "AC12",
+   "story": "US3",
+   "loai": "bien",
+   "ten": "Hủy muộn",
+   "given": "Đơn đã cọc",
+   "when": "Khách hủy khi còn dưới 24 tiếng trước giờ nhận",
+   "then": "Khách mất cọc",
+   "trich": "Hủy dưới 24 tiếng trước giờ nhận là mất cọc.",
+   "noi_dung": "Nếu Đơn đã cọc, khi Khách hủy khi còn dưới 24 tiếng trước giờ nhận, thì Khách mất cọc"
+  }
+ ],
+ "cau_hoi": [
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Chị cần xem đơn thế nào để không sót, ví dụ danh sách bánh theo ngày nhận? Báo cho chị khi có đơn mới bằng cách nào?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "loi",
+   "cau": "Khách gõ sai chữ ghi trên bánh thì chị muốn chặn hay cho sửa bằng cách nào?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "45 bánh tính theo ngày nhận hay ngày làm? Đơn nhận qua điện thoại, tin nhắn có tính chung vào 45 bánh không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Khách đặt trên web có cần đăng nhập không, và cần để lại thông tin gì?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "loi",
+   "cau": "Khách không đồng ý giá hoặc bản mô tả, hoặc không trả lời, thì đơn xử lý thế nào và giữ chỗ bao lâu?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "bien",
+   "cau": "Khách muốn đổi chữ, mẫu, cỡ hay giờ nhận sau khi đã đồng ý thì cho đổi tới lúc nào, có phải đồng ý lại và tính tiền chênh không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "bien",
+   "cau": "Bánh theo mẫu chờ báo giá có được giữ chỗ trong 45 bánh của ngày không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US3",
+   "loai": "thuong",
+   "cau": "Khách chuyển cọc bằng cách nào, phải cọc trong bao lâu, và ai xác nhận đã nhận tiền?",
+   "quan_trong": true
+  },
+  {
+   "story": "US3",
+   "loai": "bien",
+   "cau": "Khách hủy sớm hơn 24 tiếng thì cọc trả lại thế nào? Khách quen không cọc mà hủy muộn thì sao?",
+   "quan_trong": true
+  },
+  {
+   "story": "US3",
+   "loai": "loi",
+   "cau": "Khách không đến nhận, hoặc chị hết nguyên liệu không làm được, thì tiền cọc và phần còn lại xử lý ra sao?",
+   "quan_trong": true
+  },
+  {
+   "story": "US3",
+   "loai": "bien",
+   "cau": "Ai quyết định và đánh dấu khách nào là khách quen lâu năm?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "thuong",
+   "cau": "2 thợ được xem hay sửa gì trên đơn, và trong bếp xem bằng máy gì?",
+   "quan_trong": true
+  }
+ ],
+ "khong_ap_dung": [],
+ "bi_chuyen": 0,
+ "con_loi": [],
+ "quy_trinh": {
+  "spec": {
+   "process_name": "Đặt bánh trên web",
+   "pools": [
+    {
+     "id": "tiem",
+     "name": "Tiệm bánh",
+     "lanes": [
+      {
+       "id": "web",
+       "name": "Web đặt bánh"
+      },
+      {
+       "id": "chu",
+       "name": "Chủ tiệm"
+      },
+      {
+       "id": "tho",
+       "name": "Thợ làm bánh"
+      }
+     ],
+     "nodes": [
+      {
+       "id": "s1",
+       "type": "startEvent",
+       "name": "Đã nhận đơn đặt bánh",
+       "lane": "web",
+       "event": "message"
+      },
+      {
+       "id": "g1",
+       "type": "exclusiveGateway",
+       "name": "Đủ thời gian đặt trước?",
+       "lane": "web"
+      },
+      {
+       "id": "g2",
+       "type": "exclusiveGateway",
+       "name": "Ngày nhận còn trong 45 bánh?",
+       "lane": "web"
+      },
+      {
+       "id": "e1",
+       "type": "endEvent",
+       "name": "Đơn không được nhận",
+       "lane": "web"
+      },
+      {
+       "id": "g3",
+       "type": "exclusiveGateway",
+       "name": "Trang trí theo hình mẫu?",
+       "lane": "web"
+      },
+      {
+       "id": "t1",
+       "type": "serviceTask",
+       "name": "Tính giá theo cỡ và cốt bánh",
+       "lane": "web"
+      },
+      {
+       "id": "t2",
+       "type": "userTask",
+       "name": "Xem ảnh mẫu và báo giá",
+       "lane": "chu"
+      },
+      {
+       "id": "g4",
+       "type": "exclusiveGateway",
+       "name": "Đã có giá?",
+       "lane": "web"
+      },
+      {
+       "id": "t3",
+       "type": "receiveTask",
+       "name": "Chờ khách đồng ý bản mô tả",
+       "lane": "web"
+      },
+      {
+       "id": "g5",
+       "type": "exclusiveGateway",
+       "name": "Khách quen lâu năm?",
+       "lane": "chu"
+      },
+      {
+       "id": "t4",
+       "type": "receiveTask",
+       "name": "Nhận cọc 50%",
+       "lane": "chu"
+      },
+      {
+       "id": "g6",
+       "type": "exclusiveGateway",
+       "name": "Được làm bánh?",
+       "lane": "chu"
+      },
+      {
+       "id": "t5",
+       "type": "manualTask",
+       "name": "Làm bánh",
+       "lane": "tho"
+      },
+      {
+       "id": "e2",
+       "type": "endEvent",
+       "name": "Bánh đã làm xong",
+       "lane": "tho"
+      },
+      {
+       "id": "b1",
+       "type": "boundaryEvent",
+       "name": "Khách hủy đơn",
+       "lane": "tho",
+       "event": "message",
+       "attachedTo": "t5",
+       "interrupting": true
+      },
+      {
+       "id": "g7",
+       "type": "exclusiveGateway",
+       "name": "Dưới 24 tiếng trước giờ nhận?",
+       "lane": "chu"
+      },
+      {
+       "id": "t6",
+       "type": "task",
+       "name": "Giữ tiền cọc",
+       "lane": "chu"
+      },
+      {
+       "id": "e3",
+       "type": "endEvent",
+       "name": "Đơn hủy muộn, mất cọc",
+       "lane": "chu"
+      },
+      {
+       "id": "e4",
+       "type": "endEvent",
+       "name": "Đơn đã hủy",
+       "lane": "chu"
+      }
+     ]
+    },
+    {
+     "id": "khach",
+     "name": "Khách đặt bánh"
+    }
+   ],
+   "flows": [
+    {
+     "source": "s1",
+     "target": "g1"
+    },
+    {
+     "source": "g1",
+     "target": "g2",
+     "name": "Đủ"
+    },
+    {
+     "source": "g1",
+     "target": "e1",
+     "name": "Không đủ"
+    },
+    {
+     "source": "g2",
+     "target": "g3",
+     "name": "Còn"
+    },
+    {
+     "source": "g2",
+     "target": "e1",
+     "name": "Đã đủ 45"
+    },
+    {
+     "source": "g3",
+     "target": "t1",
+     "name": "Không"
+    },
+    {
+     "source": "g3",
+     "target": "t2",
+     "name": "Có"
+    },
+    {
+     "source": "t1",
+     "target": "g4"
+    },
+    {
+     "source": "t2",
+     "target": "g4"
+    },
+    {
+     "source": "g4",
+     "target": "t3"
+    },
+    {
+     "source": "t3",
+     "target": "g5"
+    },
+    {
+     "source": "g5",
+     "target": "g6",
+     "name": "Phải, miễn cọc"
+    },
+    {
+     "source": "g5",
+     "target": "t4",
+     "name": "Không"
+    },
+    {
+     "source": "t4",
+     "target": "g6"
+    },
+    {
+     "source": "g6",
+     "target": "t5"
+    },
+    {
+     "source": "t5",
+     "target": "e2"
+    },
+    {
+     "source": "b1",
+     "target": "g7"
+    },
+    {
+     "source": "g7",
+     "target": "t6",
+     "name": "Dưới 24 tiếng"
+    },
+    {
+     "source": "g7",
+     "target": "e4",
+     "name": "Sớm hơn"
+    },
+    {
+     "source": "t6",
+     "target": "e3"
+    }
+   ],
+   "message_flows": [
+    {
+     "source": "khach",
+     "target": "s1",
+     "name": "Đơn đặt bánh"
+    },
+    {
+     "source": "khach",
+     "target": "t3",
+     "name": "Bấm đồng ý"
+    },
+    {
+     "source": "khach",
+     "target": "t4",
+     "name": "Tiền cọc"
+    },
+    {
+     "source": "khach",
+     "target": "b1",
+     "name": "Yêu cầu hủy"
+    }
+   ],
+   "can_cu": [
+    {
+     "id": "t1",
+     "trich": "Giá tính theo cỡ và cốt bánh"
+    },
+    {
+     "id": "t2",
+     "trich": "Báo giá thì chị làm, mẫu khách gửi phải xem ảnh chị mới báo được."
+    },
+    {
+     "id": "t3",
+     "trich": "chị muốn khách bấm đồng ý bản mô tả trước khi làm"
+    },
+    {
+     "id": "t4",
+     "trich": "Khách phải cọc 50% chị mới làm"
+    },
+    {
+     "id": "t5",
+     "trich": "Bếp chị có 2 thợ"
+    },
+    {
+     "id": "t6",
+     "trich": "Hủy dưới 24 tiếng trước giờ nhận là mất cọc."
+    }
+   ]
+  },
+  "khong_can_cu": [],
+  "lo_hong": [
+   {
+    "cho": "Chờ khách đồng ý bản mô tả",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Khách không đồng ý hoặc không trả lời.",
+    "hau_qua": "Đơn đứng mãi, chị không biết có nên giữ chỗ hay làm.",
+    "de_xuat": "Đặt hạn trả lời và đường sửa rồi gửi lại, nếu chị đồng ý.",
+    "cau_hoi": "Khi chị nghĩ xong: chờ khách bao lâu, quá hạn thì hủy đơn hay nhắc lại?"
+   },
+   {
+    "cho": "Nhận cọc 50%",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Khách đã đồng ý nhưng không chuyển cọc.",
+    "hau_qua": "Đơn treo và có thể chiếm chỗ trong 45 bánh của ngày.",
+    "de_xuat": "Đặt hạn cọc và người xác nhận đã nhận tiền.",
+    "cau_hoi": "Ai xác nhận tiền cọc và khách phải cọc trong bao lâu?"
+   },
+   {
+    "cho": "Làm bánh",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Khách hủy khi bánh chưa bắt đầu làm, ví dụ đang chờ cọc.",
+    "hau_qua": "Sơ đồ chỉ nhận hủy lúc đang làm, nên đơn đã hủy vẫn có thể được làm.",
+    "de_xuat": "Cho hủy ở mọi bước sau khi gửi đơn.",
+    "cau_hoi": "Khách hủy sớm hơn 24 tiếng thì cọc trả lại thế nào?"
+   },
+   {
+    "cho": "Bánh đã làm xong",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Khách không đến nhận bánh.",
+    "hau_qua": "Không rõ phần tiền còn lại và tiền cọc, chị dễ bị thiệt.",
+    "de_xuat": "Thêm bước giao bánh, thu phần còn lại và nhánh khách không đến.",
+    "cau_hoi": "Khách trả phần còn lại lúc nào, không đến nhận thì xử lý sao?"
+   },
+   {
+    "cho": "Xem ảnh mẫu và báo giá",
+    "muc": "nen_xem",
+    "tinh_huong": "Có đơn cần báo giá mà chị chưa thấy, nhất là đơn đặt trước 1 ngày.",
+    "hau_qua": "Báo giá trễ, khách không kịp chốt, dễ sót đơn.",
+    "de_xuat": "Báo cho chị khi có đơn cần báo giá.",
+    "cau_hoi": "Chị muốn được báo bằng cách nào và báo giá trong bao lâu?"
+   }
+  ]
+ },
+ "khach_da_noi": [
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F9",
+  "F11",
+  "F12"
+ ],
+ "giay": 365
+}

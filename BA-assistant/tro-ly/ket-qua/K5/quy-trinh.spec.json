@@ -1,0 +1,287 @@
+{
+ "process_name": "Đặt bánh trên web",
+ "pools": [
+  {
+   "id": "tiem",
+   "name": "Tiệm bánh",
+   "lanes": [
+    {
+     "id": "web",
+     "name": "Web đặt bánh"
+    },
+    {
+     "id": "chu",
+     "name": "Chủ tiệm"
+    },
+    {
+     "id": "tho",
+     "name": "Thợ làm bánh"
+    }
+   ],
+   "nodes": [
+    {
+     "id": "s1",
+     "type": "startEvent",
+     "name": "Đã nhận đơn đặt bánh",
+     "lane": "web",
+     "event": "message"
+    },
+    {
+     "id": "g1",
+     "type": "exclusiveGateway",
+     "name": "Đủ thời gian đặt trước?",
+     "lane": "web"
+    },
+    {
+     "id": "g2",
+     "type": "exclusiveGateway",
+     "name": "Ngày nhận còn trong 45 bánh?",
+     "lane": "web"
+    },
+    {
+     "id": "e1",
+     "type": "endEvent",
+     "name": "Đơn không được nhận",
+     "lane": "web"
+    },
+    {
+     "id": "g3",
+     "type": "exclusiveGateway",
+     "name": "Trang trí theo hình mẫu?",
+     "lane": "web"
+    },
+    {
+     "id": "t1",
+     "type": "serviceTask",
+     "name": "Tính giá theo cỡ và cốt bánh",
+     "lane": "web"
+    },
+    {
+     "id": "t2",
+     "type": "userTask",
+     "name": "Xem ảnh mẫu và báo giá",
+     "lane": "chu"
+    },
+    {
+     "id": "g4",
+     "type": "exclusiveGateway",
+     "name": "Đã có giá?",
+     "lane": "web"
+    },
+    {
+     "id": "t3",
+     "type": "receiveTask",
+     "name": "Chờ khách đồng ý bản mô tả",
+     "lane": "web"
+    },
+    {
+     "id": "g5",
+     "type": "exclusiveGateway",
+     "name": "Khách quen lâu năm?",
+     "lane": "chu"
+    },
+    {
+     "id": "t4",
+     "type": "receiveTask",
+     "name": "Nhận cọc 50%",
+     "lane": "chu"
+    },
+    {
+     "id": "g6",
+     "type": "exclusiveGateway",
+     "name": "Được làm bánh?",
+     "lane": "chu"
+    },
+    {
+     "id": "t5",
+     "type": "manualTask",
+     "name": "Làm bánh",
+     "lane": "tho"
+    },
+    {
+     "id": "e2",
+     "type": "endEvent",
+     "name": "Bánh đã làm xong",
+     "lane": "tho"
+    },
+    {
+     "id": "b1",
+     "type": "boundaryEvent",
+     "name": "Khách hủy đơn",
+     "lane": "tho",
+     "event": "message",
+     "attachedTo": "t5",
+     "interrupting": true
+    },
+    {
+     "id": "g7",
+     "type": "exclusiveGateway",
+     "name": "Dưới 24 tiếng trước giờ nhận?",
+     "lane": "chu"
+    },
+    {
+     "id": "t6",
+     "type": "task",
+     "name": "Giữ tiền cọc",
+     "lane": "chu"
+    },
+    {
+     "id": "e3",
+     "type": "endEvent",
+     "name": "Đơn hủy muộn, mất cọc",
+     "lane": "chu"
+    },
+    {
+     "id": "e4",
+     "type": "endEvent",
+     "name": "Đơn đã hủy",
+     "lane": "chu"
+    }
+   ]
+  },
+  {
+   "id": "khach",
+   "name": "Khách đặt bánh"
+  }
+ ],
+ "flows": [
+  {
+   "source": "s1",
+   "target": "g1"
+  },
+  {
+   "source": "g1",
+   "target": "g2",
+   "name": "Đủ"
+  },
+  {
+   "source": "g1",
+   "target": "e1",
+   "name": "Không đủ"
+  },
+  {
+   "source": "g2",
+   "target": "g3",
+   "name": "Còn"
+  },
+  {
+   "source": "g2",
+   "target": "e1",
+   "name": "Đã đủ 45"
+  },
+  {
+   "source": "g3",
+   "target": "t1",
+   "name": "Không"
+  },
+  {
+   "source": "g3",
+   "target": "t2",
+   "name": "Có"
+  },
+  {
+   "source": "t1",
+   "target": "g4"
+  },
+  {
+   "source": "t2",
+   "target": "g4"
+  },
+  {
+   "source": "g4",
+   "target": "t3"
+  },
+  {
+   "source": "t3",
+   "target": "g5"
+  },
+  {
+   "source": "g5",
+   "target": "g6",
+   "name": "Phải, miễn cọc"
+  },
+  {
+   "source": "g5",
+   "target": "t4",
+   "name": "Không"
+  },
+  {
+   "source": "t4",
+   "target": "g6"
+  },
+  {
+   "source": "g6",
+   "target": "t5"
+  },
+  {
+   "source": "t5",
+   "target": "e2"
+  },
+  {
+   "source": "b1",
+   "target": "g7"
+  },
+  {
+   "source": "g7",
+   "target": "t6",
+   "name": "Dưới 24 tiếng"
+  },
+  {
+   "source": "g7",
+   "target": "e4",
+   "name": "Sớm hơn"
+  },
+  {
+   "source": "t6",
+   "target": "e3"
+  }
+ ],
+ "message_flows": [
+  {
+   "source": "khach",
+   "target": "s1",
+   "name": "Đơn đặt bánh"
+  },
+  {
+   "source": "khach",
+   "target": "t3",
+   "name": "Bấm đồng ý"
+  },
+  {
+   "source": "khach",
+   "target": "t4",
+   "name": "Tiền cọc"
+  },
+  {
+   "source": "khach",
+   "target": "b1",
+   "name": "Yêu cầu hủy"
+  }
+ ],
+ "can_cu": [
+  {
+   "id": "t1",
+   "trich": "Giá tính theo cỡ và cốt bánh"
+  },
+  {
+   "id": "t2",
+   "trich": "Báo giá thì chị làm, mẫu khách gửi phải xem ảnh chị mới báo được."
+  },
+  {
+   "id": "t3",
+   "trich": "chị muốn khách bấm đồng ý bản mô tả trước khi làm"
+  },
+  {
+   "id": "t4",
+   "trich": "Khách phải cọc 50% chị mới làm"
+  },
+  {
+   "id": "t5",
+   "trich": "Bếp chị có 2 thợ"
+  },
+  {
+   "id": "t6",
+   "trich": "Hủy dưới 24 tiếng trước giờ nhận là mất cọc."
+  }
+ ]
+}

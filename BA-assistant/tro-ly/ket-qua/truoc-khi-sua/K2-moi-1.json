@@ -1,0 +1,642 @@
+{
+ "yeu_cau": "Làm cho phòng khám phần mềm đặt lịch online.",
+ "y_dinh": "Solution Bias: khách nêu sẵn giải pháp là phần mềm đặt lịch online, chưa nói vấn đề cần giải quyết",
+ "hieu_la": "Bạn muốn phần mềm nhắn tin nhắc lịch cho bệnh nhân trước 1 ngày. Cách xác minh bệnh nhân và thông tin khai khi đặt thì còn để ngỏ.",
+ "so_luot_hoi": 4,
+ "hoi_thoai": [
+  "Khách: Làm cho phòng khám phần mềm đặt lịch online.",
+  "BA: Hiện giờ bệnh nhân hẹn khám bằng cách nào, từ lúc liên hệ đến lúc được khám, và hay vướng ở đâu? Khi có đặt lịch online, bạn mong điều gì thay đổi rõ nhất cho phòng khám? Những ai trong phòng khám sẽ dùng lịch hẹn, và mỗi người cần làm gì với nó?",
+  "Khách: 1. Bệnh nhân gọi điện, lễ tân ghi lịch vào sổ giấy. Buổi sáng máy bận liên tục, khoảng một phần ba cuộc gọi không có ai nghe. Tuần nào cũng có vài ca trùng giờ.\n2. Tôi muốn số cuộc gọi nhỡ giảm xuống còn dưới một phần mười.\n3. Lễ tân và bác sĩ. Bác sĩ nghỉ đột xuất thì lễ tân gọi từng người để dời lịch. Còn lý do khám thì chỉ lễ tân và bác sĩ khám được xem.",
+  "BA: Một giờ khám được nhận lịch theo quy tắc nào, xét theo từng bác sĩ, thời lượng khám và khách đến không hẹn? Khi bác sĩ nghỉ đột xuất, bạn muốn các lịch đã đặt được xử lý thế nào và bệnh nhân được báo ra sao? Khi chuyển sang phần mềm, những bệnh nhân quen gọi điện và lịch đang ghi trong sổ sẽ được xử lý ra sao?",
+  "Khách: 1. Mỗi lượt khám 20 phút, mỗi bác sĩ một người một lúc. Còn khách đến không hẹn thì chuyện đó tôi chưa nghĩ tới.\n2. Bác sĩ nghỉ đột xuất thì lễ tân gọi từng người để dời lịch.\n3. Chuyện đó tôi chưa nghĩ tới.",
+  "BA: Khi bệnh nhân muốn đổi hoặc huỷ lịch, bạn muốn họ làm thế nào, và phải báo trước giờ khám bao lâu? Khi bác sĩ nghỉ đột xuất, ai báo việc nghỉ vào phần mềm để khoá các giờ của bác sĩ đó? Nếu lễ tân gọi dời lịch mà không liên lạc được bệnh nhân thì xử lý tiếp thế nào?",
+  "Khách: 1. Bệnh nhân tự đổi hoặc huỷ được nếu còn ít nhất 4 giờ, muộn hơn thì phải gọi điện.\n2. Chuyện đó tôi chưa nghĩ tới.\n3. Chuyện đó tôi cũng chưa nghĩ tới.",
+  "BA: Khi đổi hoặc huỷ lịch trên mạng, bệnh nhân cần làm gì để chứng minh đó đúng là lịch của họ? Khi đặt lịch, bệnh nhân phải khai những gì và có được chọn bác sĩ không? Bạn có muốn bệnh nhân được xác nhận hoặc nhắc lịch không, và qua cách nào?",
+  "Khách: 1. Chứng minh đúng là lịch của họ thế nào thì chuyện đó tôi chưa nghĩ tới.\n2. Khai những gì và có được chọn bác sĩ không thì tôi cũng chưa nghĩ tới.\n3. Có, nhắc lịch bằng tin nhắn trước 1 ngày."
+ ],
+ "loi_khach": [
+  "Làm cho phòng khám phần mềm đặt lịch online.",
+  "1. Bệnh nhân gọi điện, lễ tân ghi lịch vào sổ giấy. Buổi sáng máy bận liên tục, khoảng một phần ba cuộc gọi không có ai nghe. Tuần nào cũng có vài ca trùng giờ.\n2. Tôi muốn số cuộc gọi nhỡ giảm xuống còn dưới một phần mười.\n3. Lễ tân và bác sĩ. Bác sĩ nghỉ đột xuất thì lễ tân gọi từng người để dời lịch. Còn lý do khám thì chỉ lễ tân và bác sĩ khám được xem.",
+  "1. Mỗi lượt khám 20 phút, mỗi bác sĩ một người một lúc. Còn khách đến không hẹn thì chuyện đó tôi chưa nghĩ tới.\n2. Bác sĩ nghỉ đột xuất thì lễ tân gọi từng người để dời lịch.\n3. Chuyện đó tôi chưa nghĩ tới.",
+  "1. Bệnh nhân tự đổi hoặc huỷ được nếu còn ít nhất 4 giờ, muộn hơn thì phải gọi điện.\n2. Chuyện đó tôi chưa nghĩ tới.\n3. Chuyện đó tôi cũng chưa nghĩ tới.",
+  "1. Chứng minh đúng là lịch của họ thế nào thì chuyện đó tôi chưa nghĩ tới.\n2. Khai những gì và có được chọn bác sĩ không thì tôi cũng chưa nghĩ tới.\n3. Có, nhắc lịch bằng tin nhắn trước 1 ngày."
+ ],
+ "da_biet": [
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Khách muốn phòng khám có phần mềm đặt lịch online.",
+   "trich": "cho phòng khám phần mềm đặt lịch online"
+  },
+  {
+   "tang": "chuyen_doi",
+   "noi_dung": "Hiện bệnh nhân gọi điện, lễ tân ghi lịch vào sổ giấy.",
+   "trich": "Bệnh nhân gọi điện, lễ tân ghi lịch vào sổ giấy."
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Buổi sáng máy bận liên tục, khoảng một phần ba cuộc gọi không có ai nghe.",
+   "trich": "Buổi sáng máy bận liên tục, khoảng một phần ba cuộc gọi không có ai nghe."
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Tuần nào cũng có vài ca trùng giờ.",
+   "trich": "Tuần nào cũng có vài ca trùng giờ."
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Mục tiêu: số cuộc gọi nhỡ giảm còn dưới một phần mười.",
+   "trich": "số cuộc gọi nhỡ giảm xuống còn dưới một phần mười"
+  },
+  {
+   "tang": "nguoi_lien_quan",
+   "noi_dung": "Lễ tân và bác sĩ sẽ dùng lịch hẹn.",
+   "trich": "Lễ tân và bác sĩ."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Khi bác sĩ nghỉ đột xuất, hiện lễ tân gọi từng người để dời lịch.",
+   "trich": "Bác sĩ nghỉ đột xuất thì lễ tân gọi từng người để dời lịch."
+  },
+  {
+   "tang": "chat_luong",
+   "noi_dung": "Lý do khám chỉ lễ tân và bác sĩ khám được xem.",
+   "trich": "lý do khám thì chỉ lễ tân và bác sĩ khám được xem"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Mỗi lượt khám dài 20 phút.",
+   "trich": "Mỗi lượt khám 20 phút"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Mỗi bác sĩ chỉ khám một người một lúc.",
+   "trich": "mỗi bác sĩ một người một lúc"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Nhắc lịch cho bệnh nhân bằng tin nhắn trước 1 ngày.",
+   "trich": "nhắc lịch bằng tin nhắn trước 1 ngày"
+  }
+ ],
+ "gia_dinh": [
+  "Bệnh nhân phải để lại số điện thoại khi đặt lịch.",
+  "Lịch đã huỷ thì không gửi tin nhắc nữa."
+ ],
+ "user_stories": [
+  {
+   "id": "US1",
+   "tieu_de": "Bệnh nhân đặt lịch khám online",
+   "la": "bệnh nhân muốn hẹn khám",
+   "muon": "đặt một giờ khám còn trống của bác sĩ trên mạng",
+   "de": "giữ được giờ khám mà không phải chờ gọi điện, giúp giảm cuộc gọi nhỡ và trùng giờ",
+   "invest": {
+    "I": true,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "E: chưa biết bệnh nhân phải khai gì và có được chọn bác sĩ không."
+  },
+  {
+   "id": "US2",
+   "tieu_de": "Dời lịch khi bác sĩ nghỉ đột xuất",
+   "la": "lễ tân phòng khám",
+   "muon": "gọi từng bệnh nhân bị ảnh hưởng và dời lịch của họ khi bác sĩ nghỉ đột xuất",
+   "de": "bệnh nhân không đến khám vào giờ không có bác sĩ",
+   "invest": {
+    "I": false,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "I: cần có lịch hẹn từ US1. E: chưa biết ai báo bác sĩ nghỉ và xử lý ra sao khi không gọi được."
+  },
+  {
+   "id": "US3",
+   "tieu_de": "Giới hạn người xem lý do khám",
+   "la": "bệnh nhân có lịch hẹn",
+   "muon": "lý do khám của tôi chỉ được lễ tân và bác sĩ khám xem",
+   "de": "thông tin sức khỏe của tôi được giữ kín",
+   "invest": {
+    "I": false,
+    "N": true,
+    "V": true,
+    "E": true,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "I: cần có lịch hẹn từ US1."
+  },
+  {
+   "id": "US4",
+   "tieu_de": "Bệnh nhân tự đổi hoặc huỷ lịch",
+   "la": "bệnh nhân đã có lịch hẹn",
+   "muon": "tự đổi hoặc huỷ lịch trên mạng",
+   "de": "không phải gọi điện khi đổi kế hoạch và lượt khám được dùng cho người khác",
+   "invest": {
+    "I": false,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "I: cần có lịch hẹn từ US1. E: chưa biết cách xác minh đúng bệnh nhân."
+  },
+  {
+   "id": "US5",
+   "tieu_de": "Nhắc lịch khám bằng tin nhắn",
+   "la": "bệnh nhân đã có lịch hẹn",
+   "muon": "nhận tin nhắn nhắc lịch trước 1 ngày",
+   "de": "nhớ giờ khám",
+   "invest": {
+    "I": false,
+    "N": true,
+    "V": true,
+    "E": true,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "I: cần có lịch hẹn từ US1."
+  }
+ ],
+ "acceptance_criteria": [
+  {
+   "id": "AC1",
+   "story": "US1",
+   "loai": "thuong",
+   "ten": "Đặt được giờ còn trống",
+   "given": "Bác sĩ có một lượt khám 20 phút chưa ai đặt",
+   "when": "Bệnh nhân đặt lượt đó",
+   "then": "Lịch hẹn được ghi cho bệnh nhân và lượt đó không còn trống",
+   "trich": "Mỗi lượt khám 20 phút",
+   "noi_dung": "Nếu Bác sĩ có một lượt khám 20 phút chưa ai đặt, khi Bệnh nhân đặt lượt đó, thì Lịch hẹn được ghi cho bệnh nhân và lượt đó không còn trống"
+  },
+  {
+   "id": "AC2",
+   "story": "US1",
+   "loai": "bien",
+   "ten": "Hai người cùng đặt một lượt",
+   "given": "Một lượt khám của bác sĩ đang trống và hai bệnh nhân cùng chọn",
+   "when": "Cả hai xác nhận đặt gần như cùng lúc",
+   "then": "Chỉ một người đặt được, người kia được cho biết lượt đó không còn",
+   "trich": "mỗi bác sĩ một người một lúc",
+   "noi_dung": "Nếu Một lượt khám của bác sĩ đang trống và hai bệnh nhân cùng chọn, khi Cả hai xác nhận đặt gần như cùng lúc, thì Chỉ một người đặt được, người kia được cho biết lượt đó không còn"
+  },
+  {
+   "id": "AC3",
+   "story": "US1",
+   "loai": "loi",
+   "ten": "Đặt vào giờ đã có người",
+   "given": "Bác sĩ đã có một bệnh nhân trong khoảng giờ đó",
+   "when": "Bệnh nhân khác muốn đặt trùng vào khoảng giờ đó",
+   "then": "Hệ thống không cho đặt",
+   "trich": "mỗi bác sĩ một người một lúc",
+   "noi_dung": "Nếu Bác sĩ đã có một bệnh nhân trong khoảng giờ đó, khi Bệnh nhân khác muốn đặt trùng vào khoảng giờ đó, thì Hệ thống không cho đặt"
+  },
+  {
+   "id": "AC4",
+   "story": "US2",
+   "loai": "thuong",
+   "ten": "Gọi và dời lịch",
+   "given": "Bác sĩ nghỉ đột xuất và có bệnh nhân đã đặt lịch với bác sĩ đó",
+   "when": "Lễ tân gọi từng người và chọn giờ mới",
+   "then": "Lịch của từng người được dời sang giờ mới",
+   "trich": "Bác sĩ nghỉ đột xuất thì lễ tân gọi từng người để dời lịch.",
+   "noi_dung": "Nếu Bác sĩ nghỉ đột xuất và có bệnh nhân đã đặt lịch với bác sĩ đó, khi Lễ tân gọi từng người và chọn giờ mới, thì Lịch của từng người được dời sang giờ mới"
+  },
+  {
+   "id": "AC5",
+   "story": "US2",
+   "loai": "bien",
+   "ten": "Giờ mới đã có người",
+   "given": "Giờ mà bệnh nhân muốn dời sang đã có người đặt với bác sĩ đó",
+   "when": "Lễ tân dời lịch vào giờ đó",
+   "then": "Hệ thống không cho dời vào giờ đó",
+   "trich": "mỗi bác sĩ một người một lúc",
+   "noi_dung": "Nếu Giờ mà bệnh nhân muốn dời sang đã có người đặt với bác sĩ đó, khi Lễ tân dời lịch vào giờ đó, thì Hệ thống không cho dời vào giờ đó"
+  },
+  {
+   "id": "AC6",
+   "story": "US3",
+   "loai": "thuong",
+   "ten": "Lễ tân xem lý do khám",
+   "given": "Lịch hẹn có ghi lý do khám",
+   "when": "Lễ tân mở lịch hẹn",
+   "then": "Lễ tân xem được lý do khám",
+   "trich": "lý do khám thì chỉ lễ tân và bác sĩ khám được xem",
+   "noi_dung": "Nếu Lịch hẹn có ghi lý do khám, khi Lễ tân mở lịch hẹn, thì Lễ tân xem được lý do khám"
+  },
+  {
+   "id": "AC7",
+   "story": "US3",
+   "loai": "bien",
+   "ten": "Bác sĩ khám xem lý do khám",
+   "given": "Lịch hẹn thuộc bác sĩ khám bệnh nhân đó",
+   "when": "Bác sĩ này mở lịch hẹn",
+   "then": "Bác sĩ xem được lý do khám",
+   "trich": "lý do khám thì chỉ lễ tân và bác sĩ khám được xem",
+   "noi_dung": "Nếu Lịch hẹn thuộc bác sĩ khám bệnh nhân đó, khi Bác sĩ này mở lịch hẹn, thì Bác sĩ xem được lý do khám"
+  },
+  {
+   "id": "AC8",
+   "story": "US3",
+   "loai": "loi",
+   "ten": "Người khác không xem được",
+   "given": "Người mở lịch không phải lễ tân và không phải bác sĩ khám bệnh nhân đó",
+   "when": "Người đó mở lịch hẹn",
+   "then": "Lý do khám không hiển thị",
+   "trich": "lý do khám thì chỉ lễ tân và bác sĩ khám được xem",
+   "noi_dung": "Nếu Người mở lịch không phải lễ tân và không phải bác sĩ khám bệnh nhân đó, khi Người đó mở lịch hẹn, thì Lý do khám không hiển thị"
+  },
+  {
+   "id": "AC9",
+   "story": "US4",
+   "loai": "thuong",
+   "ten": "Đổi hoặc huỷ kịp hạn",
+   "given": "Lịch hẹn còn hơn 4 giờ nữa mới đến giờ khám",
+   "when": "Bệnh nhân đổi sang lượt còn trống hoặc huỷ lịch trên mạng",
+   "then": "Lịch được đổi hoặc huỷ và lượt cũ trống trở lại",
+   "trich": "Bệnh nhân tự đổi hoặc huỷ được nếu còn ít nhất 4 giờ",
+   "noi_dung": "Nếu Lịch hẹn còn hơn 4 giờ nữa mới đến giờ khám, khi Bệnh nhân đổi sang lượt còn trống hoặc huỷ lịch trên mạng, thì Lịch được đổi hoặc huỷ và lượt cũ trống trở lại"
+  },
+  {
+   "id": "AC10",
+   "story": "US4",
+   "loai": "bien",
+   "ten": "Còn đúng 4 giờ",
+   "given": "Lịch hẹn còn đúng 4 giờ nữa mới đến giờ khám",
+   "when": "Bệnh nhân đổi hoặc huỷ trên mạng",
+   "then": "Hệ thống cho đổi hoặc huỷ",
+   "trich": "nếu còn ít nhất 4 giờ",
+   "noi_dung": "Nếu Lịch hẹn còn đúng 4 giờ nữa mới đến giờ khám, khi Bệnh nhân đổi hoặc huỷ trên mạng, thì Hệ thống cho đổi hoặc huỷ"
+  },
+  {
+   "id": "AC11",
+   "story": "US4",
+   "loai": "loi",
+   "ten": "Muộn hơn hạn",
+   "given": "Lịch hẹn còn chưa đến 4 giờ",
+   "when": "Bệnh nhân muốn đổi hoặc huỷ trên mạng",
+   "then": "Hệ thống không cho tự đổi hoặc huỷ, bệnh nhân phải gọi điện",
+   "trich": "muộn hơn thì phải gọi điện",
+   "noi_dung": "Nếu Lịch hẹn còn chưa đến 4 giờ, khi Bệnh nhân muốn đổi hoặc huỷ trên mạng, thì Hệ thống không cho tự đổi hoặc huỷ, bệnh nhân phải gọi điện"
+  },
+  {
+   "id": "AC12",
+   "story": "US5",
+   "loai": "thuong",
+   "ten": "Gửi tin nhắc",
+   "given": "Bệnh nhân có lịch hẹn",
+   "when": "Đến thời điểm trước giờ khám 1 ngày",
+   "then": "Bệnh nhân được nhắc lịch bằng tin nhắn",
+   "trich": "nhắc lịch bằng tin nhắn trước 1 ngày",
+   "noi_dung": "Nếu Bệnh nhân có lịch hẹn, khi Đến thời điểm trước giờ khám 1 ngày, thì Bệnh nhân được nhắc lịch bằng tin nhắn"
+  }
+ ],
+ "cau_hoi": [
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Khi đặt lịch, bệnh nhân phải khai những gì và có được chọn bác sĩ không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Bệnh nhân gọi điện có còn được nhận lịch không, và lễ tân ghi lịch đó vào đâu?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Khách đến không hẹn được xếp vào lịch ra sao?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Những lịch đang ghi trong sổ giấy sẽ được đưa vào phần mềm thế nào?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "loi",
+   "cau": "Nếu lễ tân không gọi được cho bệnh nhân thì lịch đó xử lý thế nào?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "thuong",
+   "cau": "Ai đánh dấu bác sĩ nghỉ, và các giờ trống của bác sĩ đó có bị khoá đặt ngay không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US3",
+   "loai": "bien",
+   "cau": "Khi bệnh nhân được dời sang bác sĩ khác thì bác sĩ cũ còn được xem lý do khám không?",
+   "quan_trong": false
+  },
+  {
+   "story": "US4",
+   "loai": "thuong",
+   "cau": "Bệnh nhân chứng minh đúng là lịch của mình bằng cách nào?",
+   "quan_trong": true
+  },
+  {
+   "story": "US4",
+   "loai": "loi",
+   "cau": "Khi bệnh nhân gọi điện để đổi hoặc huỷ muộn, ai được sửa lịch và có trường hợp nào bị từ chối không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US5",
+   "loai": "bien",
+   "cau": "Lịch được đặt khi còn chưa đến 1 ngày thì có nhắc không?",
+   "quan_trong": false
+  },
+  {
+   "story": "US5",
+   "loai": "loi",
+   "cau": "Tin nhắn gửi không được thì xử lý thế nào?",
+   "quan_trong": false
+  }
+ ],
+ "khong_ap_dung": [],
+ "bi_chuyen": 0,
+ "con_loi": [],
+ "quy_trinh": {
+  "spec": {
+   "process_name": "Đặt lịch khám online và dời lịch khi bác sĩ nghỉ",
+   "pools": [
+    {
+     "id": "benhnhan",
+     "name": "Bệnh nhân"
+    },
+    {
+     "id": "datlich",
+     "name": "Phòng khám: đặt lịch online",
+     "nodes": [
+      {
+       "id": "start1",
+       "type": "startEvent",
+       "event": "message",
+       "name": "Yêu cầu đặt lịch đã nhận"
+      },
+      {
+       "id": "kiemtra",
+       "type": "serviceTask",
+       "name": "Kiểm tra lượt khám của bác sĩ"
+      },
+      {
+       "id": "gw",
+       "type": "exclusiveGateway",
+       "name": "Lượt khám còn trống?"
+      },
+      {
+       "id": "ghilich",
+       "type": "serviceTask",
+       "name": "Ghi lịch hẹn"
+      },
+      {
+       "id": "dadat",
+       "type": "endEvent",
+       "name": "Lịch đã đặt"
+      },
+      {
+       "id": "khongdat",
+       "type": "endEvent",
+       "name": "Lượt khám bị từ chối"
+      },
+      {
+       "id": "start3",
+       "type": "startEvent",
+       "event": "message",
+       "name": "Yêu cầu đổi hoặc huỷ trên mạng đã nhận"
+      },
+      {
+       "id": "gwhan",
+       "type": "exclusiveGateway",
+       "name": "Còn ít nhất 4 giờ?"
+      },
+      {
+       "id": "doihuy",
+       "type": "serviceTask",
+       "name": "Đổi sang lượt còn trống hoặc huỷ lịch"
+      },
+      {
+       "id": "dadoihuy",
+       "type": "endEvent",
+       "name": "Lịch đã được đổi hoặc huỷ"
+      },
+      {
+       "id": "phaigoi",
+       "type": "endEvent",
+       "name": "Bệnh nhân được yêu cầu gọi điện"
+      },
+      {
+       "id": "start4",
+       "type": "startEvent",
+       "event": "timer",
+       "name": "Đã đến 1 ngày trước giờ khám"
+      },
+      {
+       "id": "nhac",
+       "type": "serviceTask",
+       "name": "Gửi tin nhắn nhắc lịch"
+      },
+      {
+       "id": "danhac",
+       "type": "endEvent",
+       "name": "Tin nhắc lịch đã gửi"
+      }
+     ]
+    },
+    {
+     "id": "doilich",
+     "name": "Phòng khám: dời lịch",
+     "lanes": [
+      {
+       "id": "letan",
+       "name": "Lễ tân"
+      }
+     ],
+     "nodes": [
+      {
+       "id": "start2",
+       "type": "startEvent",
+       "name": "Bác sĩ nghỉ đột xuất",
+       "lane": "letan"
+      },
+      {
+       "id": "goidoi",
+       "type": "userTask",
+       "name": "Gọi từng bệnh nhân và dời lịch",
+       "lane": "letan",
+       "multiInstance": true,
+       "sequential": true
+      },
+      {
+       "id": "dadoi",
+       "type": "endEvent",
+       "name": "Lịch đã được dời",
+       "lane": "letan"
+      }
+     ]
+    }
+   ],
+   "flows": [
+    {
+     "source": "start1",
+     "target": "kiemtra"
+    },
+    {
+     "source": "kiemtra",
+     "target": "gw"
+    },
+    {
+     "source": "gw",
+     "target": "ghilich",
+     "name": "Còn trống"
+    },
+    {
+     "source": "gw",
+     "target": "khongdat",
+     "name": "Đã có người"
+    },
+    {
+     "source": "ghilich",
+     "target": "dadat"
+    },
+    {
+     "source": "start3",
+     "target": "gwhan"
+    },
+    {
+     "source": "gwhan",
+     "target": "doihuy",
+     "name": "Còn đủ"
+    },
+    {
+     "source": "gwhan",
+     "target": "phaigoi",
+     "name": "Không đủ"
+    },
+    {
+     "source": "doihuy",
+     "target": "dadoihuy"
+    },
+    {
+     "source": "start4",
+     "target": "nhac"
+    },
+    {
+     "source": "nhac",
+     "target": "danhac"
+    },
+    {
+     "source": "start2",
+     "target": "goidoi"
+    },
+    {
+     "source": "goidoi",
+     "target": "dadoi"
+    }
+   ],
+   "message_flows": [
+    {
+     "source": "benhnhan",
+     "target": "start1",
+     "name": "Yêu cầu đặt lịch"
+    },
+    {
+     "source": "benhnhan",
+     "target": "start3",
+     "name": "Yêu cầu đổi hoặc huỷ"
+    },
+    {
+     "source": "nhac",
+     "target": "benhnhan",
+     "name": "Tin nhắn nhắc lịch"
+    },
+    {
+     "source": "goidoi",
+     "target": "benhnhan",
+     "name": "Cuộc gọi dời lịch"
+    }
+   ],
+   "can_cu": [
+    {
+     "id": "kiemtra",
+     "trich": "Mỗi lượt khám 20 phút, mỗi bác sĩ một người một lúc."
+    },
+    {
+     "id": "ghilich",
+     "trich": "phần mềm đặt lịch online"
+    },
+    {
+     "id": "doihuy",
+     "trich": "Bệnh nhân tự đổi hoặc huỷ được nếu còn ít nhất 4 giờ"
+    },
+    {
+     "id": "nhac",
+     "trich": "nhắc lịch bằng tin nhắn trước 1 ngày"
+    },
+    {
+     "id": "goidoi",
+     "trich": "Bác sĩ nghỉ đột xuất thì lễ tân gọi từng người để dời lịch."
+    }
+   ]
+  },
+  "khong_can_cu": [],
+  "lo_hong": [
+   {
+    "cho": "Ghi lịch hẹn",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Hai bệnh nhân cùng đặt một lượt, cả hai đều được kiểm tra là còn trống.",
+    "hau_qua": "Trùng giờ khám, đúng vấn đề đang muốn hết.",
+    "de_xuat": "Kiểm lại ngay lúc ghi lịch, chỉ người xác nhận trước được nhận.",
+    "cau_hoi": "Khi bệnh nhân đang đặt, có giữ lượt cho họ không và giữ bao lâu?"
+   },
+   {
+    "cho": "Đổi sang lượt còn trống hoặc huỷ lịch",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Bệnh nhân đổi lịch nhưng lượt mới vừa bị người khác đặt mất.",
+    "hau_qua": "Bệnh nhân có thể mất lịch cũ mà không có lịch mới.",
+    "de_xuat": "Chỉ bỏ lịch cũ khi đã giữ được lượt mới.",
+    "cau_hoi": "Nếu không lấy được lượt mới thì bạn muốn giữ nguyên lịch cũ chứ?"
+   },
+   {
+    "cho": "Gọi từng bệnh nhân và dời lịch",
+    "muc": "nen_xem",
+    "tinh_huong": "Bệnh nhân không nhận giờ mới nào hoặc muốn huỷ luôn.",
+    "hau_qua": "Lịch cũ vẫn nằm đó và bệnh nhân vẫn có thể nhận tin nhắc.",
+    "de_xuat": "Cho lễ tân huỷ lịch ngay trong lúc gọi.",
+    "cau_hoi": "Bệnh nhân không muốn dời thì lịch đó có được huỷ luôn không?"
+   },
+   {
+    "cho": "Gửi tin nhắn nhắc lịch",
+    "muc": "nen_xem",
+    "tinh_huong": "Bệnh nhân đặt hoặc được dời sang lượt còn chưa đến 1 ngày.",
+    "hau_qua": "Mốc nhắc đã qua nên bệnh nhân không được nhắc.",
+    "de_xuat": "Chốt cách nhắc cho lịch đặt sát giờ.",
+    "cau_hoi": "Lịch đặt khi còn chưa đến 1 ngày thì có nhắc không, và nhắc lúc nào?"
+   }
+  ]
+ },
+ "khach_da_noi": [
+  "F1",
+  "F2",
+  "F3",
+  "F5",
+  "F7",
+  "F9",
+  "F10",
+  "F11"
+ ],
+ "giay": 371
+}

@@ -1,9 +1,9 @@
 // Các chốt do code giữ cho phần nâng cấp.
 import { execFileSync } from 'node:child_process';
-import { mkdtempSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { coTrong, kiemKhuon } from '../src/chung.js';
+import { coTrong, goc, kiemKhuon } from '../src/chung.js';
 import { STORY } from './prompt.js';
 
 export const LOAI = ['thuong', 'bien', 'loi'];
@@ -27,7 +27,8 @@ export async function vietStory(mt, pb, yeuCau) {
   return { ...locStory(d, yeuCau), chua_xet: chuaXet(d) };
 }
 
-const LENH = process.env.BPMN_SKILL; // thư mục bpmn-process-modeler tải từ GitHub của BA Zone
+// Thư mục bpmn-process-modeler tải từ GitHub của BA Zone. Không đặt BPMN_SKILL thì lấy bản đã cài trong Claude Code.
+const LENH = process.env.BPMN_SKILL ?? [goc('../.claude/skills/bpmn-assistant')].find(existsSync);
 const py = (file, ...a) => { if (!LENH) throw new Error('Cần đặt BPMN_SKILL'); return execFileSync('python3', ['-I', join(LENH, 'scripts', file), ...a], { encoding: 'utf8', stdio: 'pipe' }); };
 export const xuat = (specFile, ra, dang) => py('build_bpmn.py', specFile, ra, '--format', dang).trim();
 export const ra = (bpmn, html) => py('review_bpmn.py', bpmn, html).trim();

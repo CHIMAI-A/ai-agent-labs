@@ -1,0 +1,252 @@
+{
+ "ly_do_dung": "cham_gioi_han_vong",
+ "so_luot_hoi": 4,
+ "loi_khach": [
+  "Tôi muốn nhân viên nộp đơn xin mua đồ dùng trên máy thay vì giấy.",
+  "Đơn giấy hay thất lạc, người xin không biết đơn của mình đang nằm ở ai. Một đơn thì dưới 2 triệu trưởng nhóm duyệt, từ 2 triệu trở lên giám đốc duyệt thêm, duyệt xong kế toán đi mua và ghi ngày dự kiến có hàng. Từ lúc xin tới lúc có đồ đang mất khoảng 10 ngày, tôi muốn còn 4 ngày.",
+  "Đợt này gồm những gì thì chuyện đó tôi chưa nghĩ tới. Đơn bị từ chối thì phải ghi lý do, người xin được sửa và gửi lại một lần. Người duyệt không trả lời sau 2 ngày làm việc thì hệ thống nhắc, sau 4 ngày thì chuyển lên giám đốc. Người xin muốn rút đơn thì rút được khi chưa duyệt xong. Còn chạy thử thấy gì thì coi là đúng, tôi cũng chưa nghĩ tới.",
+  "Đợt đầu gồm gì, để lại gì thì tôi chưa nghĩ tới. Riêng ngân sách thì mỗi nhóm có 10 triệu đồng một tháng, vượt thì giám đốc phải duyệt. Còn ba ý kia đúng ý tôi: dưới 2 triệu trưởng nhóm duyệt, từ 2 triệu qua thêm giám đốc; người xin phải biết đơn đang ở ai; quá 2 ngày làm việc thì nhắc, quá 4 ngày thì chuyển lên giám đốc. Cần thêm gì nữa thì tôi chưa nghĩ tới.",
+  "Chuyện ngân sách thì đúng, mỗi nhóm 10 triệu một tháng, vượt là giám đốc phải duyệt. Còn chốt đợt đầu làm gì, bớt gì, hay có việc nào trong số để sau mà cần ngay không thì tôi chưa nghĩ tới."
+ ],
+ "da_biet": [
+  {
+   "noi_dung": "Nhân viên là người nộp đơn xin mua đồ dùng"
+  },
+  {
+   "noi_dung": "Đơn giấy hay thất lạc, người xin không biết đơn đang nằm ở ai. Mục tiêu: thời gian từ lúc xin tới lúc có đồ giảm từ khoảng 10 ngày còn 4 ngày."
+  },
+  {
+   "noi_dung": "Mỗi nhóm có ngân sách 10 triệu đồng một tháng, vượt thì giám đốc phải duyệt."
+  },
+  {
+   "noi_dung": "Từ chối phải ghi lý do, người xin được sửa và gửi lại một lần; người duyệt không trả lời sau 2 ngày làm việc thì nhắc, sau 4 ngày chuyển lên giám đốc; người xin rút được đơn khi chưa duyệt xong."
+  },
+  {
+   "noi_dung": "Đơn dưới 2 triệu trưởng nhóm duyệt, từ 2 triệu qua thêm giám đốc; người xin biết đơn đang ở ai; quá 2 ngày làm việc thì nhắc, quá 4 ngày chuyển lên giám đốc."
+  }
+ ],
+ "user_stories": [
+  {
+   "id": "US1",
+   "noi_dung": "Là nhân viên, tôi muốn nộp đơn xin mua đồ dùng trên máy, để đơn không bị thất lạc như đơn giấy."
+  },
+  {
+   "id": "US2",
+   "noi_dung": "Là nhân viên đã nộp đơn, tôi muốn xem đơn đang ở ai, để biết cần chờ hay hỏi người nào."
+  },
+  {
+   "id": "US3",
+   "noi_dung": "Là trưởng nhóm, tôi muốn duyệt hoặc từ chối đơn của nhóm, để đơn hợp lệ được đi mua và đơn không hợp lệ được trả lại."
+  },
+  {
+   "id": "US4",
+   "noi_dung": "Là giám đốc, tôi muốn duyệt thêm đơn giá trị lớn hoặc vượt ngân sách nhóm, để kiểm soát được các khoản chi lớn."
+  },
+  {
+   "id": "US5",
+   "noi_dung": "Là nhân viên có đơn bị từ chối, tôi muốn sửa và gửi lại đơn, để vẫn xin được đồ cần dùng mà không phải làm lại từ đầu."
+  },
+  {
+   "id": "US6",
+   "noi_dung": "Là nhân viên có đơn chưa duyệt xong, tôi muốn rút đơn, để người duyệt không phải xử lý đơn tôi không còn cần."
+  },
+  {
+   "id": "US7",
+   "noi_dung": "Là kế toán, tôi muốn ghi ngày dự kiến có hàng cho đơn đã duyệt, để việc đi mua có mốc theo dõi được."
+  },
+  {
+   "id": "US8",
+   "noi_dung": "Là nhân viên đang chờ duyệt, tôi muốn đơn quá hạn được nhắc và chuyển lên giám đốc, để đơn không bị nằm chờ vô thời hạn."
+  }
+ ],
+ "acceptance_criteria": [
+  {
+   "id": "AC1",
+   "story": "US1",
+   "loai": "thuong",
+   "noi_dung": "Khi nhân viên nộp đơn xin mua đồ dùng trên máy, nếu việc nộp thành công, thì đơn xuất hiện ở trưởng nhóm để duyệt.",
+   "trich": "dưới 2 triệu trưởng nhóm duyệt"
+  },
+  {
+   "id": "AC2",
+   "story": "US2",
+   "loai": "thuong",
+   "noi_dung": "Khi người xin mở đơn của mình, nếu đơn đang chờ duyệt, thì người xin thấy tên người đang giữ đơn.",
+   "trich": "người xin phải biết đơn đang ở ai"
+  },
+  {
+   "id": "AC3",
+   "story": "US2",
+   "loai": "bien",
+   "noi_dung": "Khi người xin mở đơn, nếu đơn vừa được chuyển lên giám đốc do quá hạn, thì người xin thấy đơn đang ở giám đốc.",
+   "trich": "sau 4 ngày thì chuyển lên giám đốc"
+  },
+  {
+   "id": "AC4",
+   "story": "US3",
+   "loai": "thuong",
+   "noi_dung": "Khi trưởng nhóm duyệt đơn, nếu đơn dưới 2 triệu đồng và không vượt ngân sách nhóm, thì đơn được duyệt xong và chuyển sang kế toán.",
+   "trich": "Một đơn thì dưới 2 triệu trưởng nhóm duyệt"
+  },
+  {
+   "id": "AC5",
+   "story": "US3",
+   "loai": "loi",
+   "noi_dung": "Khi trưởng nhóm từ chối đơn, nếu không ghi lý do, thì việc từ chối không được ghi nhận.",
+   "trich": "Đơn bị từ chối thì phải ghi lý do"
+  },
+  {
+   "id": "AC6",
+   "story": "US4",
+   "loai": "thuong",
+   "noi_dung": "Khi trưởng nhóm duyệt đơn, nếu đơn trên 2 triệu đồng, thì đơn chuyển sang giám đốc và chỉ duyệt xong khi giám đốc duyệt.",
+   "trich": "từ 2 triệu trở lên giám đốc duyệt thêm"
+  },
+  {
+   "id": "AC7",
+   "story": "US4",
+   "loai": "bien",
+   "noi_dung": "Khi trưởng nhóm duyệt đơn, nếu đơn đúng 2 triệu đồng, thì đơn chuyển sang giám đốc.",
+   "trich": "từ 2 triệu trở lên giám đốc duyệt thêm"
+  },
+  {
+   "id": "AC8",
+   "story": "US4",
+   "loai": "bien",
+   "noi_dung": "Khi trưởng nhóm duyệt đơn, nếu đơn làm tổng chi trong tháng của nhóm vượt 10 triệu đồng, thì đơn phải được giám đốc duyệt.",
+   "trich": "mỗi nhóm có 10 triệu đồng một tháng, vượt thì giám đốc phải duyệt"
+  },
+  {
+   "id": "AC9",
+   "story": "US4",
+   "loai": "loi",
+   "noi_dung": "Khi giám đốc từ chối đơn, nếu không ghi lý do, thì việc từ chối không được ghi nhận.",
+   "trich": "Đơn bị từ chối thì phải ghi lý do"
+  },
+  {
+   "id": "AC10",
+   "story": "US5",
+   "loai": "thuong",
+   "noi_dung": "Khi người xin sửa đơn bị từ chối và gửi lại, nếu đơn chưa gửi lại lần nào, thì đơn được đưa vào duyệt lại.",
+   "trich": "người xin được sửa và gửi lại một lần"
+  },
+  {
+   "id": "AC11",
+   "story": "US5",
+   "loai": "bien",
+   "noi_dung": "Khi người xin muốn gửi lại lần thứ hai, nếu đơn đã được gửi lại một lần rồi bị từ chối, thì đơn không được gửi lại.",
+   "trich": "người xin được sửa và gửi lại một lần"
+  },
+  {
+   "id": "AC12",
+   "story": "US6",
+   "loai": "thuong",
+   "noi_dung": "Khi người xin rút đơn, nếu đơn chưa duyệt xong, thì đơn được rút và không còn chờ người duyệt nào.",
+   "trich": "Người xin muốn rút đơn thì rút được khi chưa duyệt xong"
+  },
+  {
+   "id": "AC13",
+   "story": "US6",
+   "loai": "loi",
+   "noi_dung": "Khi người xin rút đơn, nếu đơn đã duyệt xong, thì đơn không được rút.",
+   "trich": "rút được khi chưa duyệt xong"
+  },
+  {
+   "id": "AC14",
+   "story": "US7",
+   "loai": "thuong",
+   "noi_dung": "Khi kế toán ghi ngày dự kiến có hàng, nếu đơn đã duyệt xong, thì ngày đó được lưu vào đơn.",
+   "trich": "duyệt xong kế toán đi mua và ghi ngày dự kiến có hàng"
+  },
+  {
+   "id": "AC15",
+   "story": "US8",
+   "loai": "thuong",
+   "noi_dung": "Khi đơn chờ duyệt quá 2 ngày làm việc, nếu người duyệt chưa trả lời, thì người duyệt nhận lời nhắc từ hệ thống.",
+   "trich": "Người duyệt không trả lời sau 2 ngày làm việc thì hệ thống nhắc"
+  },
+  {
+   "id": "AC16",
+   "story": "US8",
+   "loai": "bien",
+   "noi_dung": "Khi đơn chờ duyệt quá 4 ngày, nếu người duyệt vẫn chưa trả lời, thì đơn được chuyển lên giám đốc.",
+   "trich": "quá 4 ngày thì chuyển lên giám đốc"
+  }
+ ],
+ "cau_hoi": [
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Đơn gồm những thông tin bắt buộc nào, và giá trị đơn do ai nhập?"
+  },
+  {
+   "story": "US1",
+   "loai": "loi",
+   "cau": "Đơn thiếu thông tin hoặc giá trị không hợp lệ thì xử lý thế nào?"
+  },
+  {
+   "story": "US2",
+   "loai": "loi",
+   "cau": "Người khác ngoài người xin và người duyệt có được xem đơn không?"
+  },
+  {
+   "story": "US3",
+   "loai": "bien",
+   "cau": "Đơn do chính trưởng nhóm nộp thì ai duyệt?"
+  },
+  {
+   "story": "US4",
+   "loai": "bien",
+   "cau": "Ngân sách 10 triệu tính theo tháng nộp đơn, tháng duyệt hay tháng mua, và đơn đang chờ duyệt có được cộng vào không?"
+  },
+  {
+   "story": "US4",
+   "loai": "loi",
+   "cau": "Giám đốc vắng hoặc không trả lời thì xử lý thế nào?"
+  },
+  {
+   "story": "US5",
+   "loai": "loi",
+   "cau": "Đơn gửi lại đi duyệt lại từ trưởng nhóm hay đến thẳng người đã từ chối?"
+  },
+  {
+   "story": "US6",
+   "loai": "bien",
+   "cau": "Đơn đang bị từ chối, chờ sửa, thì có rút được không?"
+  },
+  {
+   "story": "US7",
+   "loai": "bien",
+   "cau": "Kế toán có được sửa ngày dự kiến không, và người xin có được xem ngày đó không?"
+  },
+  {
+   "story": "US7",
+   "loai": "loi",
+   "cau": "Ngày dự kiến trước ngày duyệt, hoặc không mua được hàng, thì xử lý thế nào?"
+  },
+  {
+   "story": "US8",
+   "loai": "bien",
+   "cau": "Mốc 4 ngày là ngày làm việc và tính từ lúc đơn đến người duyệt đúng không?"
+  },
+  {
+   "story": "US8",
+   "loai": "loi",
+   "cau": "Đơn đã ở giám đốc mà quá hạn thì chuyển cho ai?"
+  }
+ ],
+ "khong_ap_dung": [],
+ "bi_chuyen": 0,
+ "chua_xet": [],
+ "khach_da_noi": [
+  "F1",
+  "F2",
+  "F3",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F12"
+ ],
+ "giay": 147
+}

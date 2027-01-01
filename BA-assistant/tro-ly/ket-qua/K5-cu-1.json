@@ -1,0 +1,286 @@
+{
+ "ly_do_dung": "du_thong_tin",
+ "so_luot_hoi": 3,
+ "loi_khach": [
+  "Chị cần làm cái web cho khách tự đặt bánh, đỡ phải trả lời tin nhắn.",
+  "Hỏi giá thì giá tính theo cỡ bánh với cốt bánh, còn trang trí theo hình mẫu khách gửi thì chị phải xem ảnh mới báo được. Giờ khách nhắn qua mạng xã hội với gọi điện, chị chép đơn lên tấm bảng trắng trong bếp. Sai sót có chứ: tháng rồi chị làm sai chữ trên bánh 2 lần và quên 1 đơn, phải đền tiền, còn bị chê trên mạng. Mỗi ngày bao nhiêu tin nhắn hay mất bao lâu thì chị chưa nghĩ tới. Còn thế nào là được: chị mong 10 đơn thì 7 đơn khách tự đặt trên web, chị không phải nhắn qua lại.",
+  "Bánh thường phải đặt trước ít nhất 1 ngày, bánh tạo hình 3D phải đặt trước 3 ngày. Bếp có 2 thợ, một ngày làm nhiều nhất 45 bánh, quá là phải ngưng nhận. Khách phải cọc 50% chị mới làm, khách quen lâu năm thì chị không bắt cọc. Hủy trước giờ nhận dưới 24 tiếng thì mất cọc. Web thì chị muốn khách bấm đồng ý bản mô tả trước khi làm, vì khách hay phàn nàn bánh nhận về không giống ảnh mẫu. Giao hàng thì tiệm giao trong 7 km, phí 30.000 đồng, đơn từ 500.000 đồng thì miễn phí. Còn đơn gọi điện nhập hay để ngoài, đổi chữ đổi mẫu hay khách không tới lấy thì chị chưa nghĩ tới.",
+  "Chọn mức nào, đơn gọi điện có nhập chung không, đổi chữ đổi mẫu tới lúc nào, khách không tới lấy thì tính sao, mấy chuyện đó chị chưa nghĩ tới. Dùng thử thì chị xem 10 đơn có được 7 đơn khách tự đặt trên web mà chị không phải nhắn qua lại không."
+ ],
+ "da_biet": [
+  {
+   "noi_dung": "7 trên 10 đơn do khách tự đặt trên web, không phải nhắn qua lại"
+  },
+  {
+   "noi_dung": "Khách mua bánh tự đặt trên web"
+  },
+  {
+   "noi_dung": "Giao trong 7 km, phí 30.000 đ, đơn từ 500.000 đ miễn phí"
+  },
+  {
+   "noi_dung": "Hủy trước giờ nhận dưới 24 tiếng thì mất cọc"
+  },
+  {
+   "noi_dung": "Khách bấm đồng ý bản mô tả trên web trước khi làm"
+  },
+  {
+   "noi_dung": "Dùng thử: 10 đơn có 7 đơn khách tự đặt trên web, chị không phải nhắn qua lại"
+  }
+ ],
+ "user_stories": [
+  {
+   "id": "US1",
+   "noi_dung": "Là khách đặt bánh, tôi muốn gửi đơn trên web gồm cỡ bánh, cốt bánh và ảnh mẫu trang trí, để đặt được bánh mà không phải nhắn tin qua lại."
+  },
+  {
+   "id": "US2",
+   "noi_dung": "Là chủ tiệm bánh, tôi muốn xem ảnh mẫu của đơn rồi báo giá trên web, để khách biết đúng giá cho mẫu họ muốn."
+  },
+  {
+   "id": "US3",
+   "noi_dung": "Là khách đã gửi đơn, tôi muốn bấm đồng ý bản mô tả bánh trước khi tiệm làm, để bánh nhận về đúng với điều hai bên đã thống nhất."
+  },
+  {
+   "id": "US4",
+   "noi_dung": "Là khách đặt bánh, tôi muốn chỉ chọn được ngày nhận đủ thời gian đặt trước, để không đặt một đơn mà tiệm không kịp làm."
+  },
+  {
+   "id": "US5",
+   "noi_dung": "Là chủ tiệm bánh, tôi muốn web ngưng nhận đơn cho ngày đã đủ 45 bánh, để 2 thợ không bị quá tải."
+  },
+  {
+   "id": "US6",
+   "noi_dung": "Là chủ tiệm bánh, tôi muốn chỉ đơn đã cọc 50% hoặc của khách quen mới được đưa vào làm, để tiệm không mất công làm bánh cho đơn không chắc chắn."
+  },
+  {
+   "id": "US7",
+   "noi_dung": "Là khách đã cọc, tôi muốn hủy đơn trên web và biết tiền cọc có bị mất không, để quyết định mà không phải nhắn hỏi tiệm."
+  },
+  {
+   "id": "US8",
+   "noi_dung": "Là khách đặt bánh, tôi muốn chọn giao hàng và thấy phí giao, để biết tổng tiền phải trả trước khi đặt."
+  }
+ ],
+ "acceptance_criteria": [
+  {
+   "id": "AC1",
+   "story": "US1",
+   "loai": "thuong",
+   "noi_dung": "Khi khách gửi đơn, nếu đơn có cỡ bánh, cốt bánh và ảnh mẫu trang trí, thì đơn được ghi nhận và chủ tiệm xem được đủ ba thông tin đó.",
+   "trich": "giá tính theo cỡ bánh với cốt bánh, còn trang trí theo hình mẫu khách gửi thì chị phải xem ảnh mới báo được"
+  },
+  {
+   "id": "AC2",
+   "story": "US2",
+   "loai": "thuong",
+   "noi_dung": "Khi chủ tiệm đã xem ảnh mẫu và nhập giá cho đơn, nếu khách mở đơn đó, thì khách thấy đúng giá đã nhập.",
+   "trich": "trang trí theo hình mẫu khách gửi thì chị phải xem ảnh mới báo được"
+  },
+  {
+   "id": "AC3",
+   "story": "US2",
+   "loai": "loi",
+   "noi_dung": "Khi khách mở đơn có ảnh mẫu trang trí, nếu chủ tiệm chưa xem ảnh và báo giá, thì đơn không hiện giá chốt.",
+   "trich": "chị phải xem ảnh mới báo được"
+  },
+  {
+   "id": "AC4",
+   "story": "US3",
+   "loai": "thuong",
+   "noi_dung": "Khi khách bấm đồng ý bản mô tả, nếu đơn đang chờ khách đồng ý, thì đơn được ghi là khách đã đồng ý và chủ tiệm thấy được.",
+   "trich": "khách bấm đồng ý bản mô tả trước khi làm"
+  },
+  {
+   "id": "AC5",
+   "story": "US3",
+   "loai": "loi",
+   "noi_dung": "Khi chủ tiệm đưa đơn vào làm, nếu khách chưa bấm đồng ý bản mô tả, thì đơn không được chuyển sang làm.",
+   "trich": "khách bấm đồng ý bản mô tả trước khi làm"
+  },
+  {
+   "id": "AC6",
+   "story": "US4",
+   "loai": "thuong",
+   "noi_dung": "Khi khách chọn ngày nhận bánh thường, nếu ngày đó cách lúc đặt hơn 1 ngày và còn chỗ, thì web nhận ngày đó.",
+   "trich": "Bánh thường phải đặt trước ít nhất 1 ngày"
+  },
+  {
+   "id": "AC7",
+   "story": "US4",
+   "loai": "bien",
+   "noi_dung": "Khi khách đặt bánh thường, nếu ngày nhận cách lúc đặt đúng 1 ngày, thì web nhận ngày đó.",
+   "trich": "Bánh thường phải đặt trước ít nhất 1 ngày"
+  },
+  {
+   "id": "AC8",
+   "story": "US4",
+   "loai": "bien",
+   "noi_dung": "Khi khách đặt bánh tạo hình 3D, nếu ngày nhận cách lúc đặt đúng 3 ngày, thì web nhận ngày đó.",
+   "trich": "bánh tạo hình 3D phải đặt trước 3 ngày"
+  },
+  {
+   "id": "AC9",
+   "story": "US4",
+   "loai": "loi",
+   "noi_dung": "Khi khách đặt bánh thường, nếu ngày nhận cách lúc đặt chưa đủ 1 ngày, thì web không nhận ngày đó.",
+   "trich": "Bánh thường phải đặt trước ít nhất 1 ngày"
+  },
+  {
+   "id": "AC10",
+   "story": "US4",
+   "loai": "loi",
+   "noi_dung": "Khi khách đặt bánh tạo hình 3D, nếu ngày nhận cách lúc đặt chưa đủ 3 ngày, thì web không nhận ngày đó.",
+   "trich": "bánh tạo hình 3D phải đặt trước 3 ngày"
+  },
+  {
+   "id": "AC11",
+   "story": "US5",
+   "loai": "thuong",
+   "noi_dung": "Khi khách đặt bánh cho một ngày, nếu tổng số bánh của ngày đó sau khi thêm đơn vẫn dưới 45, thì web nhận đơn.",
+   "trich": "một ngày làm nhiều nhất 45 bánh"
+  },
+  {
+   "id": "AC12",
+   "story": "US5",
+   "loai": "bien",
+   "noi_dung": "Khi khách đặt 1 bánh, nếu ngày đó đang có 44 bánh, thì web nhận đơn và ngưng nhận thêm cho ngày đó.",
+   "trich": "một ngày làm nhiều nhất 45 bánh, quá là phải ngưng nhận"
+  },
+  {
+   "id": "AC13",
+   "story": "US5",
+   "loai": "loi",
+   "noi_dung": "Khi khách đặt thêm bánh cho một ngày, nếu ngày đó đã đủ 45 bánh, thì web không nhận đơn cho ngày đó.",
+   "trich": "quá là phải ngưng nhận"
+  },
+  {
+   "id": "AC14",
+   "story": "US6",
+   "loai": "thuong",
+   "noi_dung": "Khi chủ tiệm đưa đơn đã được khách đồng ý mô tả vào làm, nếu đơn đã được ghi nhận cọc 50%, thì đơn được chuyển sang làm.",
+   "trich": "Khách phải cọc 50% chị mới làm"
+  },
+  {
+   "id": "AC15",
+   "story": "US6",
+   "loai": "bien",
+   "noi_dung": "Khi chủ tiệm đưa đơn đã được khách đồng ý mô tả vào làm, nếu đơn là của khách quen lâu năm và chưa cọc, thì đơn vẫn được chuyển sang làm.",
+   "trich": "khách quen lâu năm thì chị không bắt cọc"
+  },
+  {
+   "id": "AC16",
+   "story": "US6",
+   "loai": "loi",
+   "noi_dung": "Khi chủ tiệm đưa đơn vào làm, nếu khách không phải khách quen và tiền cọc chưa đủ 50%, thì đơn không được chuyển sang làm.",
+   "trich": "Khách phải cọc 50% chị mới làm"
+  },
+  {
+   "id": "AC17",
+   "story": "US7",
+   "loai": "bien",
+   "noi_dung": "Khi khách đã cọc hủy đơn, nếu còn dưới 24 tiếng tới giờ nhận, thì đơn được ghi là đã hủy và khách được báo là mất cọc.",
+   "trich": "Hủy trước giờ nhận dưới 24 tiếng thì mất cọc"
+  },
+  {
+   "id": "AC18",
+   "story": "US8",
+   "loai": "thuong",
+   "noi_dung": "Khi khách chọn giao hàng, nếu địa chỉ trong 7 km và đơn dưới 500.000 đồng, thì tổng tiền cộng thêm phí giao 30.000 đồng.",
+   "trich": "tiệm giao trong 7 km, phí 30.000 đồng"
+  },
+  {
+   "id": "AC19",
+   "story": "US8",
+   "loai": "bien",
+   "noi_dung": "Khi khách chọn giao hàng, nếu địa chỉ trong 7 km và đơn đúng 500.000 đồng, thì phí giao là 0 đồng.",
+   "trich": "đơn từ 500.000 đồng thì miễn phí"
+  },
+  {
+   "id": "AC20",
+   "story": "US8",
+   "loai": "bien",
+   "noi_dung": "Khi khách chọn giao hàng, nếu địa chỉ cách tiệm đúng 7 km, thì web nhận giao.",
+   "trich": "tiệm giao trong 7 km"
+  },
+  {
+   "id": "AC21",
+   "story": "US8",
+   "loai": "loi",
+   "noi_dung": "Khi khách chọn giao hàng, nếu địa chỉ cách tiệm hơn 7 km, thì web không nhận giao tới địa chỉ đó.",
+   "trich": "tiệm giao trong 7 km"
+  }
+ ],
+ "cau_hoi": [
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Bánh không trang trí theo mẫu thì có bắt buộc gửi ảnh không? Khách gửi cùng một đơn hai lần thì xử lý sao?"
+  },
+  {
+   "story": "US1",
+   "loai": "loi",
+   "cau": "Khách thiếu cỡ, cốt bánh hoặc ảnh tải lên không được thì web xử lý thế nào? Khách cần để lại thông tin liên lạc gì?"
+  },
+  {
+   "story": "US2",
+   "loai": "bien",
+   "cau": "Chị phải báo giá trong bao lâu, và nếu tới sát hạn đặt trước mà chưa báo giá thì đơn tính sao?"
+  },
+  {
+   "story": "US3",
+   "loai": "bien",
+   "cau": "Sau khi khách đã đồng ý, có được đổi chữ, đổi mẫu không, tới lúc nào, và có phải đồng ý lại không?"
+  },
+  {
+   "story": "US4",
+   "loai": "bien",
+   "cau": "\"1 ngày\" và \"3 ngày\" tính theo đủ 24, 72 tiếng trước giờ nhận hay theo ngày lịch? Mốc tính là lúc gửi đơn, lúc khách đồng ý hay lúc cọc?"
+  },
+  {
+   "story": "US5",
+   "loai": "bien",
+   "cau": "Đơn gọi điện hoặc nhắn tin có nhập chung để đếm đủ 45 bánh không? Đơn chưa cọc có giữ chỗ không? Đơn nhiều bánh làm vượt 45 thì từ chối cả đơn hay nhận một phần?"
+  },
+  {
+   "story": "US6",
+   "loai": "bien",
+   "cau": "Thế nào là khách quen lâu năm và ai đánh dấu? Tiền cọc trả ngay trên web hay chuyển ngoài web rồi chị ghi nhận?"
+  },
+  {
+   "story": "US7",
+   "loai": "thuong",
+   "cau": "Hủy khi còn từ 24 tiếng trở lên (kể cả đúng 24 tiếng) thì có trả lại toàn bộ cọc không, trả bằng cách nào?"
+  },
+  {
+   "story": "US7",
+   "loai": "loi",
+   "cau": "Khách không tới lấy bánh thì xử lý tiền cọc và phần còn lại ra sao? Khách quen không cọc mà hủy trễ thì sao?"
+  },
+  {
+   "story": "US8",
+   "loai": "bien",
+   "cau": "Mốc 500.000 đồng tính trên tiền bánh trước hay sau khi cộng khoản khác? Khoảng cách 7 km đo thế nào?"
+  },
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Tháng rồi chị quên 1 đơn: chị có cần web hiện danh sách đơn theo ngày hoặc nhắc đơn không?"
+  }
+ ],
+ "khong_ap_dung": [],
+ "bi_chuyen": 0,
+ "chua_xet": [],
+ "khach_da_noi": [
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F9",
+  "F10",
+  "F11"
+ ],
+ "giay": 109
+}

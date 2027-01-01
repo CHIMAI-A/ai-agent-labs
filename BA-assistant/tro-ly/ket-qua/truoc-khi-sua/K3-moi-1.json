@@ -1,0 +1,747 @@
+{
+ "yeu_cau": "Tôi muốn nhân viên nộp đơn xin mua đồ dùng trên máy thay vì giấy.",
+ "y_dinh": "Process Issue: chuyển đơn xin mua đồ dùng từ giấy sang làm trên máy",
+ "hieu_la": "Bạn nhắc lại: giá cao hơn quá 10% thì duyệt lại, vượt ngân sách thì giám đốc duyệt. Thứ tự và thời điểm cụ thể của các bước này còn để ngỏ.",
+ "so_luot_hoi": 4,
+ "hoi_thoai": [
+  "Khách: Tôi muốn nhân viên nộp đơn xin mua đồ dùng trên máy thay vì giấy.",
+  "BA: Hiện nay một tờ đơn giấy đi qua những ai, từ lúc viết đến lúc nhân viên nhận được đồ? Đơn giấy đang gây ra rắc rối gì khiến bạn muốn đổi? Khi nào một đơn được duyệt hay bị từ chối, theo quy tắc nào?",
+  "Khách: 1. Nhân viên viết đơn, dưới 2 triệu đồng thì trưởng nhóm duyệt, từ 2 triệu trở lên thì giám đốc duyệt thêm. Duyệt xong kế toán đi mua và ghi ngày dự kiến có hàng. Người xin xác nhận đã nhận hàng, thiếu hoặc hỏng thì báo lại kế toán.\n2. Đơn giấy hay thất lạc, người xin không biết đơn đang nằm ở ai. Từ lúc xin tới lúc có đồ đang mất khoảng 10 ngày, tôi muốn còn 4 ngày.\n3. Mức duyệt thì như tôi vừa nói theo mốc 2 triệu. Trưởng nhóm không được tự duyệt đơn của mình, đơn đó giám đốc duyệt. Mỗi nhóm có ngân sách 10 triệu đồng một tháng, vượt thì giám đốc phải duyệt. Từ chối thì phải ghi lý do, người xin được sửa và gửi lại một lần.",
+  "BA: Trong khoảng 10 ngày hiện nay, đơn bị chờ lâu nhất ở bước nào và vì sao? Khi người duyệt vắng mặt, đơn được xử lý thế nào? Số tiền để so mốc duyệt và ngân sách được lấy từ đâu, và xử lý ra sao nếu giá mua thật cao hơn?",
+  "Khách: 1. Chờ lâu nhất ở bước nào và vì sao thì chuyện đó tôi chưa nghĩ tới.\n2. Người duyệt không trả lời sau 2 ngày làm việc thì hệ thống nhắc, sau 4 ngày thì chuyển lên giám đốc.\n3. Số tiền lấy từ đâu thì tôi chưa nghĩ tới. Còn giá mua thật cao hơn giá trong đơn quá 10% thì phải duyệt lại.",
+  "BA: Khi giám đốc vắng hoặc không trả lời thì ai duyệt thay? Đơn chờ 4 ngày mới chuyển lên giám đốc thì đã hết mục tiêu 4 ngày để có đồ, vậy bạn muốn đổi mốc nào? Sau khi người xin báo hàng thiếu hoặc hỏng, kế toán làm gì tiếp và khi nào đơn được coi là xong?",
+  "Khách: 1. Giám đốc vắng thì ai duyệt thay, chuyện đó tôi chưa nghĩ tới.\n2. Ờ, đổi mốc nào thì tôi chưa nghĩ tới.\n3. Kế toán làm gì tiếp và khi nào coi là xong thì tôi cũng chưa nghĩ tới.",
+  "BA: Khi giá mua thật cao hơn đơn quá 10%, kế toán có phải chờ duyệt lại xong rồi mới được mua không? Ngân sách 10 triệu đồng mỗi tháng của nhóm được cộng từ những đơn nào: đơn đã nộp, đã duyệt hay đã mua? Đơn dưới 2 triệu nhưng làm nhóm vượt ngân sách thì trưởng nhóm có duyệt trước rồi mới đến giám đốc không?",
+  "Khách: 1. Cao hơn quá 10% thì phải duyệt lại, còn có phải chờ duyệt xong mới được mua không thì tôi chưa nghĩ tới.\n2. Cộng từ đơn nào thì chuyện đó tôi chưa nghĩ tới.\n3. Vượt ngân sách thì giám đốc phải duyệt, còn trưởng nhóm có duyệt trước không thì tôi chưa nghĩ tới."
+ ],
+ "loi_khach": [
+  "Tôi muốn nhân viên nộp đơn xin mua đồ dùng trên máy thay vì giấy.",
+  "1. Nhân viên viết đơn, dưới 2 triệu đồng thì trưởng nhóm duyệt, từ 2 triệu trở lên thì giám đốc duyệt thêm. Duyệt xong kế toán đi mua và ghi ngày dự kiến có hàng. Người xin xác nhận đã nhận hàng, thiếu hoặc hỏng thì báo lại kế toán.\n2. Đơn giấy hay thất lạc, người xin không biết đơn đang nằm ở ai. Từ lúc xin tới lúc có đồ đang mất khoảng 10 ngày, tôi muốn còn 4 ngày.\n3. Mức duyệt thì như tôi vừa nói theo mốc 2 triệu. Trưởng nhóm không được tự duyệt đơn của mình, đơn đó giám đốc duyệt. Mỗi nhóm có ngân sách 10 triệu đồng một tháng, vượt thì giám đốc phải duyệt. Từ chối thì phải ghi lý do, người xin được sửa và gửi lại một lần.",
+  "1. Chờ lâu nhất ở bước nào và vì sao thì chuyện đó tôi chưa nghĩ tới.\n2. Người duyệt không trả lời sau 2 ngày làm việc thì hệ thống nhắc, sau 4 ngày thì chuyển lên giám đốc.\n3. Số tiền lấy từ đâu thì tôi chưa nghĩ tới. Còn giá mua thật cao hơn giá trong đơn quá 10% thì phải duyệt lại.",
+  "1. Giám đốc vắng thì ai duyệt thay, chuyện đó tôi chưa nghĩ tới.\n2. Ờ, đổi mốc nào thì tôi chưa nghĩ tới.\n3. Kế toán làm gì tiếp và khi nào coi là xong thì tôi cũng chưa nghĩ tới.",
+  "1. Cao hơn quá 10% thì phải duyệt lại, còn có phải chờ duyệt xong mới được mua không thì tôi chưa nghĩ tới.\n2. Cộng từ đơn nào thì chuyện đó tôi chưa nghĩ tới.\n3. Vượt ngân sách thì giám đốc phải duyệt, còn trưởng nhóm có duyệt trước không thì tôi chưa nghĩ tới."
+ ],
+ "da_biet": [
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Nhân viên nộp đơn xin mua đồ dùng trên máy.",
+   "trich": "nhân viên nộp đơn xin mua đồ dùng trên máy"
+  },
+  {
+   "tang": "chuyen_doi",
+   "noi_dung": "Cách làm trên máy sẽ thay cho đơn giấy.",
+   "trich": "trên máy thay vì giấy"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Đơn dưới 2 triệu do trưởng nhóm duyệt, từ 2 triệu trở lên giám đốc duyệt thêm.",
+   "trich": "dưới 2 triệu đồng thì trưởng nhóm duyệt, từ 2 triệu trở lên thì giám đốc duyệt thêm"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Duyệt xong kế toán đi mua và ghi ngày dự kiến có hàng.",
+   "trich": "Duyệt xong kế toán đi mua và ghi ngày dự kiến có hàng."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Người xin xác nhận đã nhận hàng; thiếu hoặc hỏng thì báo lại kế toán.",
+   "trich": "Người xin xác nhận đã nhận hàng, thiếu hoặc hỏng thì báo lại kế toán."
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Đơn giấy hay thất lạc, người xin không biết đơn đang ở ai.",
+   "trich": "Đơn giấy hay thất lạc, người xin không biết đơn đang nằm ở ai."
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Thời gian từ lúc xin đến lúc có đồ đang khoảng 10 ngày, muốn còn 4 ngày.",
+   "trich": "Từ lúc xin tới lúc có đồ đang mất khoảng 10 ngày, tôi muốn còn 4 ngày."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Trưởng nhóm không được tự duyệt đơn của mình; đơn đó giám đốc duyệt.",
+   "trich": "Trưởng nhóm không được tự duyệt đơn của mình, đơn đó giám đốc duyệt."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Mỗi nhóm có ngân sách 10 triệu đồng một tháng, vượt thì giám đốc phải duyệt.",
+   "trich": "Mỗi nhóm có ngân sách 10 triệu đồng một tháng, vượt thì giám đốc phải duyệt."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Từ chối phải ghi lý do; người xin được sửa và gửi lại một lần.",
+   "trich": "Từ chối thì phải ghi lý do, người xin được sửa và gửi lại một lần."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Người duyệt không trả lời sau 2 ngày làm việc thì hệ thống nhắc, sau 4 ngày thì chuyển lên giám đốc.",
+   "trich": "Người duyệt không trả lời sau 2 ngày làm việc thì hệ thống nhắc, sau 4 ngày thì chuyển lên giám đốc."
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Giá mua thật cao hơn giá trong đơn quá 10% thì phải duyệt lại.",
+   "trich": "giá mua thật cao hơn giá trong đơn quá 10% thì phải duyệt lại"
+  }
+ ],
+ "gia_dinh": [
+  "Người xin nộp mỗi đơn cho một lần mua, đơn có thể gồm nhiều món."
+ ],
+ "user_stories": [
+  {
+   "id": "US1",
+   "tieu_de": "Nộp và theo dõi đơn xin mua",
+   "la": "nhân viên cần đồ dùng",
+   "muon": "nộp đơn xin mua trên máy và xem đơn đang ở ai",
+   "de": "đơn không thất lạc và tôi biết phải chờ ai",
+   "invest": {
+    "I": true,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "E: chưa biết đơn gồm những mục gì và số tiền lấy từ đâu."
+  },
+  {
+   "id": "US2",
+   "tieu_de": "Duyệt đơn xin mua đúng cấp",
+   "la": "người duyệt đơn (trưởng nhóm hoặc giám đốc)",
+   "muon": "nhận đúng đơn của mình để duyệt hoặc từ chối",
+   "de": "chi tiêu đúng mức duyệt, đúng ngân sách và đơn không bị bỏ quên, để có đồ trong 4 ngày",
+   "invest": {
+    "I": false,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "I: cần đơn từ US1. E: chưa rõ số tiền để so mốc lấy từ đâu, ngân sách cộng từ đơn nào và ai thay giám đốc."
+  },
+  {
+   "id": "US3",
+   "tieu_de": "Mua và nhận hàng",
+   "la": "người xin mua",
+   "muon": "biết ngày dự kiến có hàng và xác nhận hoặc báo lỗi khi nhận",
+   "de": "nhận đủ đồ dùng được và kế toán biết khi có vấn đề",
+   "invest": {
+    "I": false,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "I: cần đơn đã duyệt từ US2. E: chưa biết xử lý tiếp ra sao khi hàng thiếu hoặc hỏng, và có phải chờ duyệt lại mới mua."
+  }
+ ],
+ "acceptance_criteria": [
+  {
+   "id": "AC1",
+   "story": "US1",
+   "loai": "thuong",
+   "ten": "Nộp đơn và xem vị trí đơn",
+   "given": "Nhân viên đã điền đơn xin mua",
+   "when": "Nhân viên nộp đơn",
+   "then": "Đơn được chuyển đến người duyệt và nhân viên thấy đơn đang chờ ai",
+   "trich": "người xin không biết đơn đang nằm ở ai",
+   "noi_dung": "Nếu Nhân viên đã điền đơn xin mua, khi Nhân viên nộp đơn, thì Đơn được chuyển đến người duyệt và nhân viên thấy đơn đang chờ ai"
+  },
+  {
+   "id": "AC2",
+   "story": "US1",
+   "loai": "bien",
+   "ten": "Sửa và gửi lại lần đầu",
+   "given": "Đơn bị từ chối lần đầu và có ghi lý do",
+   "when": "Người xin sửa đơn và gửi lại",
+   "then": "Đơn được gửi duyệt lại",
+   "trich": "người xin được sửa và gửi lại một lần",
+   "noi_dung": "Nếu Đơn bị từ chối lần đầu và có ghi lý do, khi Người xin sửa đơn và gửi lại, thì Đơn được gửi duyệt lại"
+  },
+  {
+   "id": "AC3",
+   "story": "US1",
+   "loai": "loi",
+   "ten": "Gửi lại quá một lần",
+   "given": "Đơn đã được sửa gửi lại một lần và lại bị từ chối",
+   "when": "Người xin muốn gửi lại lần nữa",
+   "then": "Hệ thống không cho gửi lại đơn đó",
+   "trich": "người xin được sửa và gửi lại một lần",
+   "noi_dung": "Nếu Đơn đã được sửa gửi lại một lần và lại bị từ chối, khi Người xin muốn gửi lại lần nữa, thì Hệ thống không cho gửi lại đơn đó"
+  },
+  {
+   "id": "AC4",
+   "story": "US2",
+   "loai": "thuong",
+   "ten": "Đơn dưới 2 triệu trong ngân sách",
+   "given": "Đơn dưới 2 triệu đồng, không phải của trưởng nhóm, chưa làm nhóm vượt ngân sách tháng",
+   "when": "Trưởng nhóm duyệt",
+   "then": "Đơn được duyệt và chuyển cho kế toán",
+   "trich": "dưới 2 triệu đồng thì trưởng nhóm duyệt",
+   "noi_dung": "Nếu Đơn dưới 2 triệu đồng, không phải của trưởng nhóm, chưa làm nhóm vượt ngân sách tháng, khi Trưởng nhóm duyệt, thì Đơn được duyệt và chuyển cho kế toán"
+  },
+  {
+   "id": "AC5",
+   "story": "US2",
+   "loai": "bien",
+   "ten": "Đơn từ 2 triệu trở lên",
+   "given": "Đơn đúng 2 triệu đồng hoặc cao hơn, không phải của trưởng nhóm",
+   "when": "Trưởng nhóm duyệt",
+   "then": "Đơn chuyển tiếp cho giám đốc duyệt, chưa đến kế toán",
+   "trich": "từ 2 triệu trở lên thì giám đốc duyệt thêm",
+   "noi_dung": "Nếu Đơn đúng 2 triệu đồng hoặc cao hơn, không phải của trưởng nhóm, khi Trưởng nhóm duyệt, thì Đơn chuyển tiếp cho giám đốc duyệt, chưa đến kế toán"
+  },
+  {
+   "id": "AC6",
+   "story": "US2",
+   "loai": "bien",
+   "ten": "Đơn của chính trưởng nhóm",
+   "given": "Trưởng nhóm là người xin mua",
+   "when": "Trưởng nhóm nộp đơn",
+   "then": "Đơn chuyển cho giám đốc duyệt, trưởng nhóm không tự duyệt được",
+   "trich": "Trưởng nhóm không được tự duyệt đơn của mình, đơn đó giám đốc duyệt.",
+   "noi_dung": "Nếu Trưởng nhóm là người xin mua, khi Trưởng nhóm nộp đơn, thì Đơn chuyển cho giám đốc duyệt, trưởng nhóm không tự duyệt được"
+  },
+  {
+   "id": "AC7",
+   "story": "US2",
+   "loai": "bien",
+   "ten": "Vượt ngân sách tháng của nhóm",
+   "given": "Đơn làm tổng chi trong tháng của nhóm vượt 10 triệu đồng",
+   "when": "Đơn được nộp",
+   "then": "Đơn bắt buộc phải có giám đốc duyệt, dù giá trị dưới 2 triệu đồng",
+   "trich": "Mỗi nhóm có ngân sách 10 triệu đồng một tháng, vượt thì giám đốc phải duyệt.",
+   "noi_dung": "Nếu Đơn làm tổng chi trong tháng của nhóm vượt 10 triệu đồng, khi Đơn được nộp, thì Đơn bắt buộc phải có giám đốc duyệt, dù giá trị dưới 2 triệu đồng"
+  },
+  {
+   "id": "AC8",
+   "story": "US2",
+   "loai": "loi",
+   "ten": "Từ chối không ghi lý do",
+   "given": "Người duyệt đang xử lý một đơn",
+   "when": "Người duyệt từ chối mà không ghi lý do",
+   "then": "Hệ thống không cho từ chối cho đến khi có lý do",
+   "trich": "Từ chối thì phải ghi lý do",
+   "noi_dung": "Nếu Người duyệt đang xử lý một đơn, khi Người duyệt từ chối mà không ghi lý do, thì Hệ thống không cho từ chối cho đến khi có lý do"
+  },
+  {
+   "id": "AC9",
+   "story": "US2",
+   "loai": "bien",
+   "ten": "Nhắc người duyệt",
+   "given": "Đơn đang chờ và người duyệt chưa trả lời",
+   "when": "Đã qua 2 ngày làm việc",
+   "then": "Hệ thống nhắc người duyệt",
+   "trich": "Người duyệt không trả lời sau 2 ngày làm việc thì hệ thống nhắc",
+   "noi_dung": "Nếu Đơn đang chờ và người duyệt chưa trả lời, khi Đã qua 2 ngày làm việc, thì Hệ thống nhắc người duyệt"
+  },
+  {
+   "id": "AC10",
+   "story": "US2",
+   "loai": "bien",
+   "ten": "Chuyển lên giám đốc",
+   "given": "Đơn đã được nhắc mà người duyệt vẫn chưa trả lời",
+   "when": "Đến mốc 4 ngày",
+   "then": "Đơn được chuyển lên giám đốc",
+   "trich": "sau 4 ngày thì chuyển lên giám đốc",
+   "noi_dung": "Nếu Đơn đã được nhắc mà người duyệt vẫn chưa trả lời, khi Đến mốc 4 ngày, thì Đơn được chuyển lên giám đốc"
+  },
+  {
+   "id": "AC11",
+   "story": "US3",
+   "loai": "thuong",
+   "ten": "Mua và xác nhận nhận hàng",
+   "given": "Đơn đã được duyệt",
+   "when": "Kế toán đi mua và ghi ngày dự kiến có hàng, sau đó người xin xác nhận đã nhận",
+   "then": "Người xin xem được ngày dự kiến và đơn ghi nhận đã nhận hàng",
+   "trich": "Duyệt xong kế toán đi mua và ghi ngày dự kiến có hàng. Người xin xác nhận đã nhận hàng",
+   "noi_dung": "Nếu Đơn đã được duyệt, khi Kế toán đi mua và ghi ngày dự kiến có hàng, sau đó người xin xác nhận đã nhận, thì Người xin xem được ngày dự kiến và đơn ghi nhận đã nhận hàng"
+  },
+  {
+   "id": "AC12",
+   "story": "US3",
+   "loai": "loi",
+   "ten": "Hàng thiếu hoặc hỏng",
+   "given": "Hàng giao đến bị thiếu hoặc hỏng",
+   "when": "Người xin báo lại",
+   "then": "Kế toán nhận được thông tin thiếu hoặc hỏng",
+   "trich": "thiếu hoặc hỏng thì báo lại kế toán",
+   "noi_dung": "Nếu Hàng giao đến bị thiếu hoặc hỏng, khi Người xin báo lại, thì Kế toán nhận được thông tin thiếu hoặc hỏng"
+  },
+  {
+   "id": "AC13",
+   "story": "US3",
+   "loai": "bien",
+   "ten": "Giá thật cao hơn quá 10%",
+   "given": "Giá mua thật cao hơn giá trong đơn quá 10%",
+   "when": "Giá mua thật được ghi nhận",
+   "then": "Đơn phải được duyệt lại",
+   "trich": "Cao hơn quá 10% thì phải duyệt lại",
+   "noi_dung": "Nếu Giá mua thật cao hơn giá trong đơn quá 10%, khi Giá mua thật được ghi nhận, thì Đơn phải được duyệt lại"
+  }
+ ],
+ "cau_hoi": [
+  {
+   "story": "US2",
+   "loai": "bien",
+   "cau": "Mốc 4 ngày chuyển lên giám đốc đã bằng cả mục tiêu 4 ngày, bạn muốn đổi mốc nào?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "loi",
+   "cau": "Khi giám đốc vắng hoặc không trả lời thì ai duyệt thay?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "thuong",
+   "cau": "Số tiền để so mốc 2 triệu và ngân sách lấy từ đâu?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "bien",
+   "cau": "Ngân sách tháng cộng từ đơn đã nộp, đã duyệt hay đã mua?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "bien",
+   "cau": "Đơn dưới 2 triệu mà vượt ngân sách thì trưởng nhóm có duyệt trước giám đốc không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US3",
+   "loai": "bien",
+   "cau": "Khi giá thật cao hơn quá 10% thì có phải chờ duyệt lại xong mới được mua không, và ai duyệt lại?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Một đơn cần có những thông tin gì?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Đơn giấy đang làm dở khi chuyển sang làm trên máy được xử lý thế nào?",
+   "quan_trong": false
+  },
+  {
+   "story": "US3",
+   "loai": "loi",
+   "cau": "Sau khi báo thiếu hoặc hỏng, kế toán làm gì tiếp và khi nào đơn được coi là xong?",
+   "quan_trong": true
+  }
+ ],
+ "khong_ap_dung": [],
+ "bi_chuyen": 0,
+ "con_loi": [],
+ "quy_trinh": {
+  "spec": {
+   "process_name": "Xin mua đồ dùng trên máy",
+   "pools": [
+    {
+     "id": "congty",
+     "name": "Công ty",
+     "lanes": [
+      {
+       "id": "nv",
+       "name": "Người xin mua"
+      },
+      {
+       "id": "tn",
+       "name": "Trưởng nhóm"
+      },
+      {
+       "id": "gd",
+       "name": "Giám đốc"
+      },
+      {
+       "id": "kt",
+       "name": "Kế toán"
+      },
+      {
+       "id": "ht",
+       "name": "Hệ thống"
+      }
+     ],
+     "nodes": [
+      {
+       "id": "start",
+       "type": "startEvent",
+       "name": "Nhu cầu mua đã phát sinh",
+       "lane": "nv"
+      },
+      {
+       "id": "nop",
+       "type": "userTask",
+       "name": "Nộp đơn xin mua",
+       "lane": "nv"
+      },
+      {
+       "id": "gwtuduyet",
+       "type": "exclusiveGateway",
+       "name": "Người xin là trưởng nhóm?",
+       "lane": "ht"
+      },
+      {
+       "id": "duyettn",
+       "type": "userTask",
+       "name": "Duyệt đơn hoặc từ chối kèm lý do",
+       "lane": "tn"
+      },
+      {
+       "id": "nhac2tn",
+       "type": "boundaryEvent",
+       "event": "timer",
+       "name": "2 ngày làm việc",
+       "attachedTo": "duyettn",
+       "interrupting": false,
+       "lane": "tn"
+      },
+      {
+       "id": "qua4",
+       "type": "boundaryEvent",
+       "event": "timer",
+       "name": "4 ngày",
+       "attachedTo": "duyettn",
+       "lane": "tn"
+      },
+      {
+       "id": "nhactn",
+       "type": "serviceTask",
+       "name": "Nhắc trưởng nhóm",
+       "lane": "ht"
+      },
+      {
+       "id": "danhactn",
+       "type": "endEvent",
+       "name": "Trưởng nhóm đã được nhắc",
+       "lane": "ht"
+      },
+      {
+       "id": "gwtn",
+       "type": "exclusiveGateway",
+       "name": "Trưởng nhóm đồng ý?",
+       "lane": "tn"
+      },
+      {
+       "id": "gwmuc",
+       "type": "exclusiveGateway",
+       "name": "Từ 2 triệu hoặc vượt ngân sách nhóm?",
+       "lane": "ht"
+      },
+      {
+       "id": "duyetgd",
+       "type": "userTask",
+       "name": "Giám đốc duyệt hoặc từ chối kèm lý do",
+       "lane": "gd"
+      },
+      {
+       "id": "nhac2gd",
+       "type": "boundaryEvent",
+       "event": "timer",
+       "name": "2 ngày làm việc",
+       "attachedTo": "duyetgd",
+       "interrupting": false,
+       "lane": "gd"
+      },
+      {
+       "id": "nhacgd",
+       "type": "serviceTask",
+       "name": "Nhắc giám đốc",
+       "lane": "ht"
+      },
+      {
+       "id": "danhacgd",
+       "type": "endEvent",
+       "name": "Giám đốc đã được nhắc",
+       "lane": "ht"
+      },
+      {
+       "id": "gwgd",
+       "type": "exclusiveGateway",
+       "name": "Giám đốc đồng ý?",
+       "lane": "gd"
+      },
+      {
+       "id": "gwlai",
+       "type": "exclusiveGateway",
+       "name": "Còn được gửi lại?",
+       "lane": "ht"
+      },
+      {
+       "id": "sua",
+       "type": "userTask",
+       "name": "Sửa đơn và gửi lại",
+       "lane": "nv"
+      },
+      {
+       "id": "tuchoi",
+       "type": "endEvent",
+       "name": "Đơn bị từ chối",
+       "lane": "nv"
+      },
+      {
+       "id": "mua",
+       "type": "userTask",
+       "name": "Đi mua và ghi ngày dự kiến có hàng",
+       "lane": "kt"
+      },
+      {
+       "id": "gwgia",
+       "type": "exclusiveGateway",
+       "name": "Giá thật cao hơn đơn quá 10%?",
+       "lane": "kt"
+      },
+      {
+       "id": "nhan",
+       "type": "userTask",
+       "name": "Xác nhận tình trạng hàng nhận",
+       "lane": "nv"
+      },
+      {
+       "id": "gwhang",
+       "type": "exclusiveGateway",
+       "name": "Hàng đủ và tốt?",
+       "lane": "nv"
+      },
+      {
+       "id": "bao",
+       "type": "userTask",
+       "name": "Báo thiếu hoặc hỏng cho kế toán",
+       "lane": "nv"
+      },
+      {
+       "id": "xong",
+       "type": "endEvent",
+       "name": "Hàng đã được nhận",
+       "lane": "nv"
+      },
+      {
+       "id": "dabao",
+       "type": "endEvent",
+       "name": "Kế toán đã được báo",
+       "lane": "kt"
+      }
+     ]
+    }
+   ],
+   "flows": [
+    {
+     "source": "start",
+     "target": "nop"
+    },
+    {
+     "source": "nop",
+     "target": "gwtuduyet"
+    },
+    {
+     "source": "gwtuduyet",
+     "target": "duyettn",
+     "name": "Không"
+    },
+    {
+     "source": "gwtuduyet",
+     "target": "duyetgd",
+     "name": "Có"
+    },
+    {
+     "source": "nhac2tn",
+     "target": "nhactn"
+    },
+    {
+     "source": "nhactn",
+     "target": "danhactn"
+    },
+    {
+     "source": "qua4",
+     "target": "duyetgd"
+    },
+    {
+     "source": "duyettn",
+     "target": "gwtn"
+    },
+    {
+     "source": "gwtn",
+     "target": "gwmuc",
+     "name": "Đồng ý"
+    },
+    {
+     "source": "gwtn",
+     "target": "gwlai",
+     "name": "Từ chối"
+    },
+    {
+     "source": "gwmuc",
+     "target": "duyetgd",
+     "name": "Có"
+    },
+    {
+     "source": "gwmuc",
+     "target": "mua",
+     "name": "Không"
+    },
+    {
+     "source": "nhac2gd",
+     "target": "nhacgd"
+    },
+    {
+     "source": "nhacgd",
+     "target": "danhacgd"
+    },
+    {
+     "source": "duyetgd",
+     "target": "gwgd"
+    },
+    {
+     "source": "gwgd",
+     "target": "mua",
+     "name": "Đồng ý"
+    },
+    {
+     "source": "gwgd",
+     "target": "gwlai",
+     "name": "Từ chối"
+    },
+    {
+     "source": "gwlai",
+     "target": "sua",
+     "name": "Còn"
+    },
+    {
+     "source": "gwlai",
+     "target": "tuchoi",
+     "name": "Hết"
+    },
+    {
+     "source": "sua",
+     "target": "gwtuduyet"
+    },
+    {
+     "source": "mua",
+     "target": "gwgia"
+    },
+    {
+     "source": "gwgia",
+     "target": "gwtuduyet",
+     "name": "Có, duyệt lại"
+    },
+    {
+     "source": "gwgia",
+     "target": "nhan",
+     "name": "Không"
+    },
+    {
+     "source": "nhan",
+     "target": "gwhang"
+    },
+    {
+     "source": "gwhang",
+     "target": "xong",
+     "name": "Đủ và tốt"
+    },
+    {
+     "source": "gwhang",
+     "target": "bao",
+     "name": "Thiếu hoặc hỏng"
+    },
+    {
+     "source": "bao",
+     "target": "dabao"
+    }
+   ],
+   "message_flows": [],
+   "can_cu": [
+    {
+     "id": "nop",
+     "trich": "nhân viên nộp đơn xin mua đồ dùng trên máy"
+    },
+    {
+     "id": "duyettn",
+     "trich": "dưới 2 triệu đồng thì trưởng nhóm duyệt"
+    },
+    {
+     "id": "nhactn",
+     "trich": "Người duyệt không trả lời sau 2 ngày làm việc thì hệ thống nhắc"
+    },
+    {
+     "id": "duyetgd",
+     "trich": "từ 2 triệu trở lên thì giám đốc duyệt thêm"
+    },
+    {
+     "id": "nhacgd",
+     "trich": "Người duyệt không trả lời sau 2 ngày làm việc thì hệ thống nhắc"
+    },
+    {
+     "id": "sua",
+     "trich": "người xin được sửa và gửi lại một lần"
+    },
+    {
+     "id": "mua",
+     "trich": "Duyệt xong kế toán đi mua và ghi ngày dự kiến có hàng."
+    },
+    {
+     "id": "nhan",
+     "trich": "Người xin xác nhận đã nhận hàng"
+    },
+    {
+     "id": "bao",
+     "trich": "thiếu hoặc hỏng thì báo lại kế toán"
+    }
+   ]
+  },
+  "khong_can_cu": [],
+  "lo_hong": [
+   {
+    "cho": "Đi mua và ghi ngày dự kiến có hàng",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Đơn được duyệt lại vì giá cao hơn quá 10%, rồi quay về đúng bước đi mua.",
+    "hau_qua": "Kế toán có thể mua lần thứ hai, hoặc vòng duyệt giá lặp lại không dứt.",
+    "de_xuat": "Cho đơn duyệt lại đi tiếp từ chỗ đang mua, dùng giá mới làm giá trong đơn.",
+    "cau_hoi": "Duyệt lại xong thì kế toán làm tiếp việc gì, và nếu bị từ chối thì đơn xử lý thế nào?"
+   },
+   {
+    "cho": "Xác nhận tình trạng hàng nhận",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Quá ngày dự kiến mà hàng chưa về.",
+    "hau_qua": "Đơn đứng chờ, không ai được nhắc để thúc hàng.",
+    "de_xuat": "Thêm nhắc kế toán khi quá ngày dự kiến.",
+    "cau_hoi": "Hàng trễ hơn ngày dự kiến thì ai được báo và làm gì?"
+   },
+   {
+    "cho": "Giám đốc duyệt hoặc từ chối kèm lý do",
+    "muc": "nen_xem",
+    "tinh_huong": "Chính giám đốc là người xin mua.",
+    "hau_qua": "Giám đốc có thể tự duyệt đơn của mình.",
+    "de_xuat": "Quy định người duyệt riêng cho đơn của giám đốc.",
+    "cau_hoi": "Giám đốc có xin mua trên hệ thống không, và nếu có thì ai duyệt?"
+   },
+   {
+    "cho": "Nộp đơn xin mua",
+    "muc": "nen_xem",
+    "tinh_huong": "Người xin không còn cần đồ sau khi đã nộp đơn.",
+    "hau_qua": "Đơn vẫn được duyệt và mua, tốn tiền của nhóm.",
+    "de_xuat": "Cho người xin rút đơn trước khi kế toán mua.",
+    "cau_hoi": "Người xin được rút đơn đến bước nào?"
+   }
+  ]
+ },
+ "khach_da_noi": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F8",
+  "F9",
+  "F10",
+  "F12"
+ ],
+ "giay": 380
+}

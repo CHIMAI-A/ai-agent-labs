@@ -1,0 +1,614 @@
+{
+ "yeu_cau": "Anh muốn có phần mềm điểm danh bằng quét mã cho học viên.",
+ "y_dinh": "Solution Bias (anh nêu sẵn cách làm: quét mã)",
+ "hieu_la": "Anh muốn số buổi được đếm đúng và phụ huynh tự xem, tự được nhắc, để lễ tân bớt nghe điện thoại và nhiều học viên đăng ký tiếp hơn.",
+ "so_luot_hoi": 4,
+ "hoi_thoai": [
+  "Khách: Anh muốn có phần mềm điểm danh bằng quét mã cho học viên.",
+  "BA: Điểm danh hiện nay đang gây chuyện gì khiến anh muốn đổi? Ví dụ: mất nhiều thời gian đầu giờ, điểm danh hộ, ghi sót, hay khó tổng hợp để tính học phí, báo phụ huynh? Một buổi học bây giờ anh điểm danh thế nào? Ví dụ: ai điểm danh, ghi vào đâu, sau đó ai dùng số liệu đó và để làm gì? Ai sẽ quét và quét bằng gì? Ví dụ: học viên tự quét bằng điện thoại hay giáo viên quét thẻ của học viên, học viên bao nhiêu tuổi, có ai không có điện thoại không?",
+  "Khách: 1. Cái chính là phụ huynh hay cãi con còn buổi học, trong khi sổ giáo viên ghi đã hết. Với lại lương giáo viên tính theo số ca dạy thật, 150.000 đồng một ca, nên tháng nào cũng có người thắc mắc thiếu ca.\n2. Giáo viên điểm danh trên giấy, cuối tuần lễ tân mới nhập vào bảng tính. Số ca dạy thật thì dùng để tính lương giáo viên.\n3. Trẻ con không có điện thoại mà tay lại hay ướt, nên mã phải do lễ tân hoặc phụ huynh cầm. Học viên phần lớn từ 5 đến 12 tuổi, khoảng 180 em.",
+  "BA: Khi nào một buổi bị trừ và một ca được tính lương? Ví dụ: nghỉ có báo trước, nghỉ không báo, đi muộn, học bù, trung tâm huỷ lớp, dạy thay hay lớp không có em nào đến? Khi quét không suôn sẻ thì anh muốn làm sao? Ví dụ: quên hoặc mất mã, quét hai lần, em đã hết buổi mà vẫn đến, mất mạng lúc vào lớp? Khi điểm danh sai và cần sửa thì thế nào? Ví dụ: ai được sửa, sửa được tới lúc nào, có cần ghi lý do và giữ số cũ để đưa phụ huynh, giáo viên xem không?",
+  "Khách: 1. Một khóa có 12 buổi, học trong tối đa 2 tháng, quá hạn thì mất các buổi còn lại. Nghỉ có báo trước 4 tiếng thì được học bù, mỗi khóa tối đa 3 buổi. Trời mưa có sấm sét thì hủy ca, buổi đó không bị trừ. Lương giáo viên tính theo số ca dạy thật, 150.000 đồng một ca. Đi muộn, dạy thay hay lớp không có em nào đến thì anh chưa nghĩ tới.\n2. Mấy chuyện đó anh chưa nghĩ tới.\n3. Chuyện sửa điểm danh anh cũng chưa nghĩ tới.",
+  "BA: Ai được làm gì và xem gì? Ví dụ: ai được điểm danh, ghi nghỉ, huỷ ca; giáo viên có xem được số ca của mình không; ai được xem lương và thông tin của các em? Ai cần được báo gì, lúc nào, bằng cách nào? Ví dụ: phụ huynh có được biết số buổi còn lại, sắp hết hạn khoá, ca bị huỷ không; giáo viên có được gửi bảng ca để đối chiếu trước khi tính lương không? Làm phần mềm này có giới hạn gì không? Ví dụ: chi phí chấp nhận được, khi nào cần dùng, lễ tân có máy gì để quét, chỗ học có mạng và bị ướt không, mấy ca cùng lúc?",
+  "Khách: 1. Anh muốn phụ huynh tự xem được con còn mấy buổi. Còn ai được điểm danh, huỷ ca, xem lương hay thông tin các em thì anh chưa nghĩ tới.\n2. Phụ huynh thì tự xem số buổi còn lại, để lễ tân bớt khoảng 20 cuộc gọi mỗi ngày. Với anh muốn nhắc khi còn 2 buổi, vì giờ chỉ khoảng 60% học viên đăng ký tiếp, anh muốn lên 75%. Báo hết hạn, báo huỷ ca hay gửi bảng ca cho giáo viên thì anh chưa nghĩ tới.\n3. Trẻ con không có điện thoại, tay lại hay ướt, nên mã phải do lễ tân hoặc phụ huynh cầm. Chi phí, thời hạn, máy quét, mạng thì anh chưa nghĩ tới.",
+  "BA: Em vắng mà không báo, hoặc báo muộn hơn 4 tiếng, thì có bị trừ buổi không? Còn buổi học bù thì xếp thế nào, có phải học trong hạn 2 tháng của khoá không? Phụ huynh muốn xem số buổi còn lại thì xem ở đâu là tiện nhất (tin nhắn, trang web, ứng dụng)? Làm sao để nhà nào chỉ xem được con mình, và nhà có hai con thì sao? Khi bắt đầu dùng, số buổi còn lại của khoảng 180 em đang học lấy từ đâu? Nếu sổ giáo viên và bảng tính lệch nhau thì tin bên nào, ai chốt?",
+  "Khách: 1. Nghỉ có báo trước 4 tiếng thì được học bù, mỗi khóa tối đa 3 buổi. Còn vắng không báo hay báo muộn có trừ không, buổi bù xếp thế nào thì anh chưa nghĩ tới.\n2. Anh muốn phụ huynh tự xem được, còn xem ở đâu, làm sao chỉ thấy con mình thì anh chưa nghĩ tới.\n3. Giờ thì giáo viên điểm danh trên giấy, cuối tuần lễ tân nhập vào bảng tính. Lấy số đầu kỳ từ đâu, lệch thì tin bên nào, ai chốt thì anh chưa nghĩ tới."
+ ],
+ "loi_khach": [
+  "Anh muốn có phần mềm điểm danh bằng quét mã cho học viên.",
+  "1. Cái chính là phụ huynh hay cãi con còn buổi học, trong khi sổ giáo viên ghi đã hết. Với lại lương giáo viên tính theo số ca dạy thật, 150.000 đồng một ca, nên tháng nào cũng có người thắc mắc thiếu ca.\n2. Giáo viên điểm danh trên giấy, cuối tuần lễ tân mới nhập vào bảng tính. Số ca dạy thật thì dùng để tính lương giáo viên.\n3. Trẻ con không có điện thoại mà tay lại hay ướt, nên mã phải do lễ tân hoặc phụ huynh cầm. Học viên phần lớn từ 5 đến 12 tuổi, khoảng 180 em.",
+  "1. Một khóa có 12 buổi, học trong tối đa 2 tháng, quá hạn thì mất các buổi còn lại. Nghỉ có báo trước 4 tiếng thì được học bù, mỗi khóa tối đa 3 buổi. Trời mưa có sấm sét thì hủy ca, buổi đó không bị trừ. Lương giáo viên tính theo số ca dạy thật, 150.000 đồng một ca. Đi muộn, dạy thay hay lớp không có em nào đến thì anh chưa nghĩ tới.\n2. Mấy chuyện đó anh chưa nghĩ tới.\n3. Chuyện sửa điểm danh anh cũng chưa nghĩ tới.",
+  "1. Anh muốn phụ huynh tự xem được con còn mấy buổi. Còn ai được điểm danh, huỷ ca, xem lương hay thông tin các em thì anh chưa nghĩ tới.\n2. Phụ huynh thì tự xem số buổi còn lại, để lễ tân bớt khoảng 20 cuộc gọi mỗi ngày. Với anh muốn nhắc khi còn 2 buổi, vì giờ chỉ khoảng 60% học viên đăng ký tiếp, anh muốn lên 75%. Báo hết hạn, báo huỷ ca hay gửi bảng ca cho giáo viên thì anh chưa nghĩ tới.\n3. Trẻ con không có điện thoại, tay lại hay ướt, nên mã phải do lễ tân hoặc phụ huynh cầm. Chi phí, thời hạn, máy quét, mạng thì anh chưa nghĩ tới.",
+  "1. Nghỉ có báo trước 4 tiếng thì được học bù, mỗi khóa tối đa 3 buổi. Còn vắng không báo hay báo muộn có trừ không, buổi bù xếp thế nào thì anh chưa nghĩ tới.\n2. Anh muốn phụ huynh tự xem được, còn xem ở đâu, làm sao chỉ thấy con mình thì anh chưa nghĩ tới.\n3. Giờ thì giáo viên điểm danh trên giấy, cuối tuần lễ tân nhập vào bảng tính. Lấy số đầu kỳ từ đâu, lệch thì tin bên nào, ai chốt thì anh chưa nghĩ tới."
+ ],
+ "da_biet": [
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Điểm danh học viên bằng quét mã (giải pháp đề xuất).",
+   "trich": "điểm danh bằng quét mã cho học viên"
+  },
+  {
+   "tang": "nguoi_lien_quan",
+   "noi_dung": "Người được điểm danh là học viên.",
+   "trich": "cho học viên"
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Phụ huynh hay thắc mắc con còn buổi học trong khi sổ giáo viên ghi đã hết.",
+   "trich": "phụ huynh hay cãi con còn buổi học, trong khi sổ giáo viên ghi đã hết"
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Tháng nào cũng có giáo viên thắc mắc bị thiếu ca khi tính lương.",
+   "trich": "tháng nào cũng có người thắc mắc thiếu ca"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Lương giáo viên tính theo số ca dạy thật, 150.000 đồng một ca.",
+   "trich": "lương giáo viên tính theo số ca dạy thật, 150.000 đồng một ca"
+  },
+  {
+   "tang": "chuyen_doi",
+   "noi_dung": "Hiện giáo viên điểm danh trên giấy, cuối tuần lễ tân mới nhập vào bảng tính.",
+   "trich": "Giáo viên điểm danh trên giấy, cuối tuần lễ tân mới nhập vào bảng tính"
+  },
+  {
+   "tang": "nguoi_lien_quan",
+   "noi_dung": "Học viên không có điện thoại và tay hay ướt, nên mã do lễ tân hoặc phụ huynh cầm.",
+   "trich": "Trẻ con không có điện thoại mà tay lại hay ướt, nên mã phải do lễ tân hoặc phụ huynh cầm"
+  },
+  {
+   "tang": "chat_luong",
+   "noi_dung": "Khoảng 180 học viên, phần lớn từ 5 đến 12 tuổi.",
+   "trich": "Học viên phần lớn từ 5 đến 12 tuổi, khoảng 180 em"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Một khoá có 12 buổi, học trong tối đa 2 tháng, quá hạn thì mất buổi còn lại.",
+   "trich": "Một khóa có 12 buổi, học trong tối đa 2 tháng, quá hạn thì mất các buổi còn lại"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Nghỉ báo trước 4 tiếng thì được học bù, mỗi khoá tối đa 3 buổi.",
+   "trich": "Nghỉ có báo trước 4 tiếng thì được học bù, mỗi khóa tối đa 3 buổi"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Trời mưa có sấm sét thì huỷ ca, buổi đó không bị trừ.",
+   "trich": "Trời mưa có sấm sét thì hủy ca, buổi đó không bị trừ"
+  },
+  {
+   "tang": "nguoi_lien_quan",
+   "noi_dung": "Phụ huynh cần tự xem được con còn mấy buổi.",
+   "trich": "Anh muốn phụ huynh tự xem được con còn mấy buổi"
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Muốn lễ tân bớt khoảng 20 cuộc gọi mỗi ngày.",
+   "trich": "để lễ tân bớt khoảng 20 cuộc gọi mỗi ngày"
+  },
+  {
+   "tang": "chuc_nang",
+   "noi_dung": "Nhắc khi học viên còn 2 buổi.",
+   "trich": "muốn nhắc khi còn 2 buổi"
+  },
+  {
+   "tang": "muc_tieu",
+   "noi_dung": "Hiện khoảng 60% học viên đăng ký tiếp, muốn lên 75%.",
+   "trich": "giờ chỉ khoảng 60% học viên đăng ký tiếp, anh muốn lên 75%"
+  }
+ ],
+ "gia_dinh": [
+  "Lời nhắc khi còn 2 buổi gửi cho phụ huynh.",
+  "Một phần trong khoảng 20 cuộc gọi mỗi ngày là để hỏi số buổi còn lại."
+ ],
+ "user_stories": [
+  {
+   "id": "US1",
+   "tieu_de": "Điểm danh bằng mã và trừ buổi đúng quy tắc",
+   "la": "lễ tân trung tâm",
+   "muon": "quét mã của học viên để ghi buổi học ngay tại buổi đó",
+   "de": "số buổi còn lại đúng, phụ huynh không còn cãi vì lệch sổ",
+   "invest": {
+    "I": true,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "E: chưa rõ ai được điểm danh, thiết bị quét, mạng, cách sửa sai và số buổi đầu kỳ."
+  },
+  {
+   "id": "US2",
+   "tieu_de": "Phụ huynh tự xem số buổi và được nhắc",
+   "la": "phụ huynh của học viên nhỏ tuổi",
+   "muon": "tự xem con còn mấy buổi và được nhắc khi sắp hết",
+   "de": "khỏi phải gọi lễ tân và kịp đăng ký khoá tiếp",
+   "invest": {
+    "I": false,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "I: cần dữ liệu điểm danh ở US1. E: chưa rõ cách phụ huynh xem và cách gửi nhắc."
+  },
+  {
+   "id": "US3",
+   "tieu_de": "Tính lương giáo viên theo ca dạy thật",
+   "la": "người tính lương của trung tâm",
+   "muon": "có số ca dạy thật của từng giáo viên",
+   "de": "tính đúng lương và hết thắc mắc thiếu ca hằng tháng",
+   "invest": {
+    "I": false,
+    "N": true,
+    "V": true,
+    "E": false,
+    "S": true,
+    "T": true
+   },
+   "invest_ghi_chu": "I: lấy ca từ US1. E: chưa rõ thế nào là một ca dạy thật khi dạy thay hoặc lớp vắng, ai được xem lương."
+  }
+ ],
+ "acceptance_criteria": [
+  {
+   "id": "AC1",
+   "story": "US1",
+   "loai": "thuong",
+   "ten": "Quét mã ghi buổi học",
+   "given": "Học viên có khoá còn hạn, còn buổi, mã do lễ tân hoặc phụ huynh cầm",
+   "when": "Mã được quét vào buổi học",
+   "then": "Buổi học được ghi và số buổi còn lại giảm 1",
+   "trich": "mã phải do lễ tân hoặc phụ huynh cầm",
+   "noi_dung": "Nếu Học viên có khoá còn hạn, còn buổi, mã do lễ tân hoặc phụ huynh cầm, khi Mã được quét vào buổi học, thì Buổi học được ghi và số buổi còn lại giảm 1"
+  },
+  {
+   "id": "AC2",
+   "story": "US1",
+   "loai": "bien",
+   "ten": "Khoá 12 buổi hết hạn 2 tháng",
+   "given": "Khoá 12 buổi đã quá 2 tháng và còn buổi chưa học",
+   "when": "Xem số buổi còn lại",
+   "then": "Các buổi còn lại bị mất, không dùng được nữa",
+   "trich": "Một khóa có 12 buổi, học trong tối đa 2 tháng, quá hạn thì mất các buổi còn lại",
+   "noi_dung": "Nếu Khoá 12 buổi đã quá 2 tháng và còn buổi chưa học, khi Xem số buổi còn lại, thì Các buổi còn lại bị mất, không dùng được nữa"
+  },
+  {
+   "id": "AC3",
+   "story": "US1",
+   "loai": "bien",
+   "ten": "Nghỉ báo trước được học bù",
+   "given": "Học viên báo nghỉ trước ít nhất 4 tiếng và khoá mới học bù dưới 3 buổi",
+   "when": "Ghi nghỉ cho buổi đó",
+   "then": "Học viên được học bù buổi đó",
+   "trich": "Nghỉ có báo trước 4 tiếng thì được học bù, mỗi khóa tối đa 3 buổi",
+   "noi_dung": "Nếu Học viên báo nghỉ trước ít nhất 4 tiếng và khoá mới học bù dưới 3 buổi, khi Ghi nghỉ cho buổi đó, thì Học viên được học bù buổi đó"
+  },
+  {
+   "id": "AC4",
+   "story": "US1",
+   "loai": "loi",
+   "ten": "Hết lượt học bù",
+   "given": "Khoá đã dùng đủ 3 buổi học bù",
+   "when": "Học viên xin học bù thêm",
+   "then": "Không cho thêm buổi học bù",
+   "trich": "mỗi khóa tối đa 3 buổi",
+   "noi_dung": "Nếu Khoá đã dùng đủ 3 buổi học bù, khi Học viên xin học bù thêm, thì Không cho thêm buổi học bù"
+  },
+  {
+   "id": "AC5",
+   "story": "US1",
+   "loai": "bien",
+   "ten": "Huỷ ca vì sấm sét",
+   "given": "Trời mưa có sấm sét",
+   "when": "Ca bị huỷ",
+   "then": "Học viên của ca đó không bị trừ buổi",
+   "trich": "Trời mưa có sấm sét thì hủy ca, buổi đó không bị trừ",
+   "noi_dung": "Nếu Trời mưa có sấm sét, khi Ca bị huỷ, thì Học viên của ca đó không bị trừ buổi"
+  },
+  {
+   "id": "AC6",
+   "story": "US2",
+   "loai": "thuong",
+   "ten": "Xem số buổi còn lại",
+   "given": "Con đang có khoá học",
+   "when": "Phụ huynh vào xem",
+   "then": "Thấy đúng số buổi còn lại của con mà không cần gọi lễ tân",
+   "trich": "Anh muốn phụ huynh tự xem được con còn mấy buổi",
+   "noi_dung": "Nếu Con đang có khoá học, khi Phụ huynh vào xem, thì Thấy đúng số buổi còn lại của con mà không cần gọi lễ tân"
+  },
+  {
+   "id": "AC7",
+   "story": "US2",
+   "loai": "bien",
+   "ten": "Nhắc khi còn 2 buổi",
+   "given": "Khoá của học viên còn 3 buổi",
+   "when": "Một buổi nữa được ghi, còn 2 buổi",
+   "then": "Phụ huynh được nhắc sắp hết buổi",
+   "trich": "muốn nhắc khi còn 2 buổi",
+   "noi_dung": "Nếu Khoá của học viên còn 3 buổi, khi Một buổi nữa được ghi, còn 2 buổi, thì Phụ huynh được nhắc sắp hết buổi"
+  },
+  {
+   "id": "AC8",
+   "story": "US2",
+   "loai": "thuong",
+   "ten": "Bớt cuộc gọi và tăng đăng ký tiếp",
+   "given": "Phụ huynh đã tự xem được và có nhắc",
+   "when": "Đo sau một thời gian dùng",
+   "then": "Lễ tân bớt khoảng 20 cuộc gọi mỗi ngày và tỷ lệ đăng ký tiếp tăng từ khoảng 60% lên 75%",
+   "trich": "giờ chỉ khoảng 60% học viên đăng ký tiếp, anh muốn lên 75%",
+   "noi_dung": "Nếu Phụ huynh đã tự xem được và có nhắc, khi Đo sau một thời gian dùng, thì Lễ tân bớt khoảng 20 cuộc gọi mỗi ngày và tỷ lệ đăng ký tiếp tăng từ khoảng 60% lên 75%"
+  },
+  {
+   "id": "AC9",
+   "story": "US3",
+   "loai": "thuong",
+   "ten": "Lương theo ca dạy thật",
+   "given": "Giáo viên đã dạy các ca trong kỳ lương",
+   "when": "Tính lương kỳ đó",
+   "then": "Lương bằng số ca dạy thật nhân 150.000 đồng",
+   "trich": "Lương giáo viên tính theo số ca dạy thật, 150.000 đồng một ca",
+   "noi_dung": "Nếu Giáo viên đã dạy các ca trong kỳ lương, khi Tính lương kỳ đó, thì Lương bằng số ca dạy thật nhân 150.000 đồng"
+  }
+ ],
+ "cau_hoi": [
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Ai được điểm danh, ghi nghỉ, huỷ ca? Khi quét thì lễ tân hay giáo viên quét, bằng máy gì, chỗ học có mạng và bị ướt không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "loi",
+   "cau": "Quên mã, mất mã, quét hai lần, em đã hết buổi hay hết hạn mà vẫn đến thì xử lý sao?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "loi",
+   "cau": "Điểm danh sai thì ai được sửa, tới lúc nào, có giữ lại số cũ và lý do không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Nghỉ không báo hoặc báo dưới 4 tiếng, và đi muộn, có bị trừ buổi không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "bien",
+   "cau": "Buổi học bù xếp thế nào, có phải học trong hạn 2 tháng không, và buổi huỷ vì sấm sét có được gia hạn khoá không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Số buổi còn lại đầu kỳ lấy từ đâu, sổ giáo viên và bảng tính lệch nhau thì tin bên nào, ai chốt?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "thuong",
+   "cau": "Phụ huynh xem và nhận nhắc bằng cách nào? Có cần báo sắp hết hạn 2 tháng hoặc báo huỷ ca không?",
+   "quan_trong": true
+  },
+  {
+   "story": "US2",
+   "loai": "loi",
+   "cau": "Làm sao để phụ huynh chỉ xem được thông tin của con mình?",
+   "quan_trong": true
+  },
+  {
+   "story": "US3",
+   "loai": "bien",
+   "cau": "Dạy thay, lớp không có em nào đến, hoặc ca huỷ vì sấm sét thì có tính lương không, tính cho ai?",
+   "quan_trong": true
+  },
+  {
+   "story": "US3",
+   "loai": "loi",
+   "cau": "Giáo viên thắc mắc thiếu ca thì đối chiếu thế nào, giáo viên có được xem bảng ca của mình không, ai được xem lương?",
+   "quan_trong": true
+  },
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Chi phí tối đa và thời hạn cần có phần mềm là bao nhiêu?",
+   "quan_trong": true
+  }
+ ],
+ "khong_ap_dung": [],
+ "bi_chuyen": 0,
+ "con_loi": [],
+ "quy_trinh": {
+  "spec": {
+   "process_name": "Điểm danh học viên bằng mã và tính lương theo ca",
+   "pools": [
+    {
+     "id": "lop",
+     "name": "Điểm danh theo ca học",
+     "lanes": [
+      {
+       "id": "letan",
+       "name": "Lễ tân hoặc phụ huynh"
+      },
+      {
+       "id": "pm",
+       "name": "Phần mềm"
+      }
+     ],
+     "nodes": [
+      {
+       "id": "s1",
+       "type": "startEvent",
+       "name": "Ca học đã đến",
+       "lane": "pm"
+      },
+      {
+       "id": "g1",
+       "type": "exclusiveGateway",
+       "name": "Huỷ ca vì mưa có sấm sét?",
+       "lane": "pm"
+      },
+      {
+       "id": "e1",
+       "type": "endEvent",
+       "name": "Ca huỷ không trừ buổi",
+       "lane": "pm"
+      },
+      {
+       "id": "g2",
+       "type": "exclusiveGateway",
+       "name": "Học viên báo nghỉ trước 4 tiếng?",
+       "lane": "pm"
+      },
+      {
+       "id": "g3",
+       "type": "exclusiveGateway",
+       "name": "Khoá còn lượt học bù dưới 3 buổi?",
+       "lane": "pm"
+      },
+      {
+       "id": "t1",
+       "type": "serviceTask",
+       "name": "Ghi buổi được học bù",
+       "lane": "pm"
+      },
+      {
+       "id": "e2",
+       "type": "endEvent",
+       "name": "Buổi học bù đã được ghi",
+       "lane": "pm"
+      },
+      {
+       "id": "e3",
+       "type": "endEvent",
+       "name": "Lượt học bù đã hết",
+       "lane": "pm"
+      },
+      {
+       "id": "t2",
+       "type": "userTask",
+       "name": "Quét mã học viên",
+       "lane": "letan"
+      },
+      {
+       "id": "t3",
+       "type": "serviceTask",
+       "name": "Ghi buổi học và trừ một buổi",
+       "lane": "pm"
+      },
+      {
+       "id": "g4",
+       "type": "exclusiveGateway",
+       "name": "Còn đúng 2 buổi?",
+       "lane": "pm"
+      },
+      {
+       "id": "t4",
+       "type": "sendTask",
+       "name": "Nhắc phụ huynh sắp hết buổi",
+       "lane": "pm"
+      },
+      {
+       "id": "e4",
+       "type": "endEvent",
+       "name": "Lời nhắc đã gửi",
+       "lane": "pm"
+      },
+      {
+       "id": "e5",
+       "type": "endEvent",
+       "name": "Buổi học đã được ghi",
+       "lane": "pm"
+      }
+     ]
+    },
+    {
+     "id": "luong",
+     "name": "Tính lương giáo viên",
+     "nodes": [
+      {
+       "id": "s2",
+       "type": "startEvent",
+       "name": "Kỳ lương đã đến"
+      },
+      {
+       "id": "t5",
+       "type": "task",
+       "name": "Tính lương theo số ca dạy thật, 150.000 đồng một ca"
+      },
+      {
+       "id": "e6",
+       "type": "endEvent",
+       "name": "Lương đã được tính"
+      }
+     ]
+    },
+    {
+     "id": "ph",
+     "name": "Phụ huynh"
+    }
+   ],
+   "flows": [
+    {
+     "source": "s1",
+     "target": "g1"
+    },
+    {
+     "source": "g1",
+     "target": "e1",
+     "name": "Có"
+    },
+    {
+     "source": "g1",
+     "target": "g2",
+     "name": "Không"
+    },
+    {
+     "source": "g2",
+     "target": "g3",
+     "name": "Có"
+    },
+    {
+     "source": "g2",
+     "target": "t2",
+     "name": "Không"
+    },
+    {
+     "source": "g3",
+     "target": "t1",
+     "name": "Còn"
+    },
+    {
+     "source": "g3",
+     "target": "e3",
+     "name": "Đã đủ 3"
+    },
+    {
+     "source": "t1",
+     "target": "e2"
+    },
+    {
+     "source": "t2",
+     "target": "t3"
+    },
+    {
+     "source": "t3",
+     "target": "g4"
+    },
+    {
+     "source": "g4",
+     "target": "t4",
+     "name": "Có"
+    },
+    {
+     "source": "g4",
+     "target": "e5",
+     "name": "Không"
+    },
+    {
+     "source": "t4",
+     "target": "e4"
+    },
+    {
+     "source": "s2",
+     "target": "t5"
+    },
+    {
+     "source": "t5",
+     "target": "e6"
+    }
+   ],
+   "message_flows": [
+    {
+     "source": "t4",
+     "target": "ph",
+     "name": "Nhắc còn 2 buổi"
+    }
+   ],
+   "can_cu": [
+    {
+     "id": "t1",
+     "trich": "Nghỉ có báo trước 4 tiếng thì được học bù, mỗi khóa tối đa 3 buổi"
+    },
+    {
+     "id": "t2",
+     "trich": "mã phải do lễ tân hoặc phụ huynh cầm"
+    },
+    {
+     "id": "t3",
+     "trich": "Một khóa có 12 buổi"
+    },
+    {
+     "id": "t4",
+     "trich": "muốn nhắc khi còn 2 buổi"
+    },
+    {
+     "id": "t5",
+     "trich": "Lương giáo viên tính theo số ca dạy thật, 150.000 đồng một ca"
+    }
+   ]
+  },
+  "khong_can_cu": [],
+  "lo_hong": [
+   {
+    "cho": "Tính lương theo số ca dạy thật, 150.000 đồng một ca",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Đến kỳ lương nhưng không có bước nào ghi ca đã dạy và giáo viên nào dạy.",
+    "hau_qua": "Không có số ca để tính, giáo viên vẫn thắc mắc thiếu ca.",
+    "de_xuat": "Ghi giáo viên dạy ở mỗi ca và cho đối chiếu trước khi tính lương.",
+    "cau_hoi": "Ai xác nhận ca đã dạy, dạy thay hoặc lớp không có em nào đến thì tính thế nào?"
+   },
+   {
+    "cho": "Ghi buổi học và trừ một buổi",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Em đã hết buổi hoặc khoá đã quá 2 tháng mà vẫn đến và quét mã.",
+    "hau_qua": "Vẫn ghi buổi, số liệu sai và phụ huynh cãi.",
+    "de_xuat": "Kiểm còn buổi và còn hạn trước khi ghi.",
+    "cau_hoi": "Em hết buổi hoặc hết hạn mà vẫn đến thì cho học hay chặn, ai quyết?"
+   },
+   {
+    "cho": "Học viên báo nghỉ trước 4 tiếng?",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Em vắng mà không báo hoặc báo muộn.",
+    "hau_qua": "Nhánh này đi vào quét mã, nhưng em vắng thì không quét, nên không rõ có trừ buổi không.",
+    "de_xuat": "Thêm nhánh cho em vắng không báo, ghi rõ trừ hay không trừ.",
+    "cau_hoi": "Nghỉ không báo hoặc báo dưới 4 tiếng có bị trừ buổi không?"
+   },
+   {
+    "cho": "Quét mã học viên",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Phụ huynh quên mã, quét hai lần, quét nhầm em khác, hoặc mất mạng.",
+    "hau_qua": "Thiếu buổi hoặc trừ sai, lại phải ghi giấy và lệch số.",
+    "de_xuat": "Có cách ghi tay và sửa sai có lưu lý do, chặn quét trùng trong cùng ca.",
+    "cau_hoi": "Khi không quét được hoặc quét sai thì ai được ghi tay và sửa?"
+   },
+   {
+    "cho": "Ca học đã đến",
+    "muc": "nghiem_trong",
+    "tinh_huong": "Bắt đầu dùng phần mềm khi khoảng 180 em đang học dở khoá, sổ và bảng tính lệch nhau.",
+    "hau_qua": "Số buổi đầu kỳ sai thì đếm về sau vẫn sai, phụ huynh vẫn cãi.",
+    "de_xuat": "Chốt số buổi còn lại và hạn khoá của từng em trước khi dùng.",
+    "cau_hoi": "Lấy số đầu kỳ từ đâu, lệch thì tin bên nào, ai chốt?"
+   }
+  ]
+ },
+ "khach_da_noi": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F9",
+  "F10",
+  "F11",
+  "F12"
+ ],
+ "giay": 369
+}

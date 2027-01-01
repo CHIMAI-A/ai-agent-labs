@@ -1,0 +1,56 @@
+{
+  "K4": {
+    "ten": "Chủ dãy nhà trọ Bình Yên",
+    "yeu_cau": "Tôi muốn có cái app tính tiền trọ, chứ cuối tháng tính tay mệt quá.",
+    "biet": {
+      "F1": "Tôi có 2 dãy trọ, tổng cộng 32 phòng, đang ở kín khoảng 29 phòng.",
+      "F2": "Lý do chính là tháng trước tôi ghi nhầm số điện của 3 phòng, khách cãi và một người dọn đi luôn.",
+      "F3": "Hiện tôi ghi chỉ số điện nước vào sổ, rồi bấm máy tính và nhắn tiền phòng cho từng người, mất gần 2 ngày.",
+      "F4": "Tôi muốn việc chốt tiền cả 2 dãy xong trong 1 buổi tối, tối đa 2 tiếng.",
+      "F5": "Điện tính 3.500 đồng một số, nước tính 100.000 đồng một người một tháng, rác và wifi gộp 80.000 đồng một phòng.",
+      "F6": "Tiền phải đóng từ ngày 1 đến ngày 5, trễ thì tôi nhắc, quá ngày 10 thì phạt 50.000 đồng.",
+      "F7": "Khách vào giữa tháng thì tiền phòng tính theo số ngày ở, còn điện tính theo số lúc nhận phòng.",
+      "F8": "Khoảng 6 phòng công nhân lãnh lương ngày 15 nên tôi cho đóng trễ đến ngày 17 và không phạt.",
+      "F9": "Hay cãi nhất là tiền cọc một tháng lúc trả phòng, vì không ai nhớ lúc nhận phòng đồ đạc hư sẵn cái gì.",
+      "F10": "Em tôi trông dãy thứ hai và thu tiền mặt ở đó, nhưng tôi không muốn em tôi sửa được giá hay xóa khoản đã thu.",
+      "F11": "Gần một nửa khách chuyển khoản, hay ghi nội dung thiếu số phòng nên tôi phải dò từng cái.",
+      "F12": "Tôi chỉ dùng điện thoại, mắt kém nên chữ phải to, và tôi chỉ chịu trả tối đa 200.000 đồng một tháng."
+    }
+  },
+  "K5": {
+    "ten": "Chủ tiệm bánh kem Mây Ngọt",
+    "yeu_cau": "Chị cần làm cái web cho khách tự đặt bánh, đỡ phải trả lời tin nhắn.",
+    "biet": {
+      "F1": "Tiệm chị nhận khoảng 15 bánh đặt ngày thường và 40 bánh ngày lễ hoặc cuối tuần.",
+      "F2": "Tháng rồi chị làm sai chữ trên bánh 2 lần và quên 1 đơn, phải đền tiền và bị chê trên mạng.",
+      "F3": "Khách đang nhắn qua mạng xã hội và gọi điện, chị chép đơn lên tấm bảng trắng trong bếp.",
+      "F4": "Bánh thường phải đặt trước ít nhất 1 ngày, bánh tạo hình 3D phải đặt trước 3 ngày.",
+      "F5": "Khách phải cọc 50% thì chị mới làm, hủy trước giờ nhận dưới 24 tiếng thì mất cọc.",
+      "F6": "Khách quen lâu năm thì chị không bắt cọc.",
+      "F7": "Bếp chỉ có 2 thợ, một ngày làm nhiều nhất 45 bánh, quá số đó là phải ngưng nhận.",
+      "F8": "Giá tính theo cỡ bánh và cốt bánh, còn trang trí theo hình mẫu khách gửi thì chị phải xem ảnh mới báo giá được.",
+      "F9": "Khách hay phàn nàn bánh nhận về không giống ảnh mẫu, nên chị muốn khách bấm đồng ý bản mô tả trước khi làm.",
+      "F10": "Tiệm giao trong bán kính 7 km, phí 30.000 đồng, đơn từ 500.000 đồng thì miễn phí.",
+      "F11": "Chị mong 7 trên 10 đơn khách tự đặt được trên web mà chị không phải nhắn qua lại.",
+      "F12": "Chị muốn xong trước mùa 8 tháng 3, và chi phí làm không quá 15 triệu đồng."
+    }
+  },
+  "K6": {
+    "ten": "Chủ trung tâm dạy bơi Cá Heo Xanh",
+    "yeu_cau": "Anh muốn có phần mềm điểm danh bằng quét mã cho học viên.",
+    "biet": {
+      "F1": "Trung tâm có 1 hồ bơi, 6 giáo viên và khoảng 180 học viên, phần lớn từ 5 đến 12 tuổi.",
+      "F2": "Lý do thật là phụ huynh hay cãi con còn buổi học, trong khi sổ của giáo viên ghi đã hết.",
+      "F3": "Giáo viên đang điểm danh trên giấy, cuối tuần lễ tân mới nhập vào bảng tính.",
+      "F4": "Một khóa có 12 buổi, học trong tối đa 2 tháng, quá hạn thì mất các buổi còn lại.",
+      "F5": "Nghỉ có báo trước 4 tiếng thì được học bù, mỗi khóa tối đa 3 buổi.",
+      "F6": "Trời mưa có sấm sét thì hủy ca, và buổi đó không bị trừ.",
+      "F7": "Trẻ có giấy bác sĩ thì được bảo lưu khóa tối đa 3 tháng.",
+      "F8": "Mỗi giáo viên chỉ được kèm tối đa 8 bé một ca vì lý do an toàn.",
+      "F9": "Lương giáo viên tính theo số ca dạy thật, 150.000 đồng một ca, nên tháng nào cũng có người thắc mắc thiếu ca.",
+      "F10": "Trẻ con không có điện thoại và tay hay ướt, nên mã quét phải do lễ tân hoặc phụ huynh cầm.",
+      "F11": "Anh muốn phụ huynh tự xem được con còn mấy buổi, để lễ tân bớt khoảng 20 cuộc gọi mỗi ngày.",
+      "F12": "Hiện chỉ khoảng 60% học viên đăng ký tiếp khóa sau, anh muốn lên 75% bằng cách nhắc khi còn 2 buổi."
+    }
+  }
+}

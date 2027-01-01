@@ -1,0 +1,240 @@
+{
+ "ly_do_dung": "cham_gioi_han_vong",
+ "so_luot_hoi": 4,
+ "loi_khach": [
+  "Tôi muốn có cái app tính tiền trọ, chứ cuối tháng tính tay mệt quá.",
+  "Tôi là chủ trọ, tính tiền cho người thuê. Tôi có 2 dãy, tổng 32 phòng, đang ở khoảng 29 phòng. Tôi ghi chỉ số điện nước vào sổ, bấm máy tính rồi nhắn tiền phòng cho từng người, mất gần 2 ngày. Lúc theo dõi ai đóng rồi cũng cực: gần một nửa khách chuyển khoản, hay ghi thiếu số phòng nên tôi phải dò từng cái. Sai thì có, lý do chính tôi muốn làm app là tháng trước tôi ghi nhầm số điện 3 phòng, khách cãi và một người dọn đi luôn. Tôi muốn chốt tiền cả 2 dãy xong trong 1 buổi tối, tối đa 2 tiếng.",
+  "Người dùng thì ngoài tôi còn em tôi, nó trông dãy thứ hai và thu tiền mặt ở đó, nhưng tôi không muốn nó sửa được giá hay xóa khoản đã thu. Còn việc nào chưa cần thì chuyện đó tôi chưa nghĩ tới. Tiền thì điện 3.500 đồng một số, nước 100.000 đồng một người một tháng, rác với wifi gộp 80.000 đồng một phòng. Đóng từ ngày 1 đến ngày 5, trễ thì tôi nhắc, quá ngày 10 thì phạt 50.000 đồng. Riêng khoảng 6 phòng công nhân lãnh lương ngày 15 thì tôi cho đóng trễ đến ngày 17, không phạt. Khách vào giữa tháng thì tiền phòng tính theo số ngày ở, điện tính theo số lúc nhận phòng. Còn nhập sai số đã gửi phiếu rồi, hay khách đóng thiếu thì xử sao, tôi chưa nghĩ tới.",
+  "Chọn mục nào làm trước, cái nào để sau thì tôi chưa nghĩ tới. Chỉ biết gần một nửa khách chuyển khoản mà ghi thiếu số phòng, tôi phải dò từng cái. Phát hiện sai số sau khi gửi phiếu, hay khách đóng thiếu rồi có phạt không, tôi cũng chưa nghĩ tới. Dùng thử thì tôi muốn chốt tiền cả 2 dãy xong trong 1 buổi tối, tối đa 2 tiếng.",
+  "Đổi mục nào trong bản đầu, sai số điện thì chọn cách nào, khách đóng thiếu thì phạt hay không, mấy chuyện đó tôi chưa nghĩ tới."
+ ],
+ "da_biet": [
+  {
+   "noi_dung": "Chốt tiền cả 2 dãy trong 1 buổi tối, tối đa 2 tiếng; bớt phải dò chuyển khoản ghi thiếu số phòng"
+  },
+  {
+   "noi_dung": "Chủ trọ và em của chủ trọ (trông dãy thứ hai, thu tiền mặt)"
+  },
+  {
+   "noi_dung": "Vào giữa tháng: tiền phòng theo số ngày ở, điện tính theo số lúc nhận phòng"
+  },
+  {
+   "noi_dung": "Dùng thử: chốt tiền cả 2 dãy trong 1 buổi tối, tối đa 2 tiếng"
+  }
+ ],
+ "user_stories": [
+  {
+   "id": "US1",
+   "noi_dung": "Là chủ trọ đang chốt tiền tháng, tôi muốn nhập chỉ số điện và được tính tiền từng phòng, để khỏi bấm máy tính tay và bớt sai"
+  },
+  {
+   "id": "US2",
+   "noi_dung": "Là chủ trọ có khách vào giữa tháng, tôi muốn tính tiền tháng đầu theo thời gian khách ở thực tế, để khách không phải trả cho phần mình chưa dùng"
+  },
+  {
+   "id": "US3",
+   "noi_dung": "Là chủ trọ đã chốt tiền, tôi muốn có phiếu tiền phòng riêng cho từng phòng để gửi khách, để khỏi tự soạn từng tin nhắn"
+  },
+  {
+   "id": "US4",
+   "noi_dung": "Là người em trông dãy thứ hai, tôi muốn ghi khoản tiền mặt đã thu của từng phòng, để chủ trọ biết phòng nào đã đóng"
+  },
+  {
+   "id": "US5",
+   "noi_dung": "Là chủ trọ trong kỳ thu tiền, tôi muốn ghi khoản chuyển khoản và xem phòng nào chưa đóng, để nhắc đúng người mà không phải lật lại sổ"
+  },
+  {
+   "id": "US6",
+   "noi_dung": "Là chủ trọ trong kỳ thu tiền, tôi muốn tiền phạt trễ hạn được tính theo hạn của từng phòng, để thu phạt đúng người và không phạt nhầm phòng được đóng trễ"
+  },
+  {
+   "id": "US7",
+   "noi_dung": "Là chủ trọ cho em cùng thu tiền, tôi muốn chỉ mình được sửa giá và em không xoá được khoản đã thu, để số liệu tiền không bị thay đổi ngoài ý tôi"
+  }
+ ],
+ "acceptance_criteria": [
+  {
+   "id": "AC1",
+   "story": "US1",
+   "loai": "thuong",
+   "noi_dung": "Khi chủ trọ nhập chỉ số điện mới của một phòng, nếu phòng đã có chỉ số cũ, thì tiền điện bằng số điện dùng nhân 3.500 đồng",
+   "trich": "điện 3.500 đồng một số"
+  },
+  {
+   "id": "AC2",
+   "story": "US1",
+   "loai": "thuong",
+   "noi_dung": "Khi chủ trọ tính tiền một phòng ở đủ tháng, nếu đã biết số người ở, thì phiếu tính có tiền nước 100.000 đồng nhân số người và 80.000 đồng rác, wifi",
+   "trich": "nước 100.000 đồng một người một tháng, rác với wifi gộp 80.000 đồng một phòng"
+  },
+  {
+   "id": "AC3",
+   "story": "US1",
+   "loai": "bien",
+   "noi_dung": "Khi chủ trọ nhập chỉ số điện mới, nếu chỉ số mới bằng chỉ số cũ, thì tiền điện của phòng là 0 đồng",
+   "trich": "điện 3.500 đồng một số"
+  },
+  {
+   "id": "AC4",
+   "story": "US2",
+   "loai": "thuong",
+   "noi_dung": "Khi chủ trọ tính tiền tháng đầu cho khách vào giữa tháng, nếu đã biết ngày vào, thì tiền phòng được tính theo số ngày ở",
+   "trich": "Khách vào giữa tháng thì tiền phòng tính theo số ngày ở"
+  },
+  {
+   "id": "AC5",
+   "story": "US2",
+   "loai": "thuong",
+   "noi_dung": "Khi chủ trọ tính tiền điện tháng đầu, nếu đã ghi số điện lúc khách nhận phòng, thì số điện dùng được tính từ số lúc nhận phòng",
+   "trich": "điện tính theo số lúc nhận phòng"
+  },
+  {
+   "id": "AC6",
+   "story": "US3",
+   "loai": "thuong",
+   "noi_dung": "Khi chủ trọ chốt tiền tháng, nếu phòng đã tính xong, thì có một phiếu riêng cho phòng đó ghi tổng số tiền phải đóng",
+   "trich": "nhắn tiền phòng cho từng người"
+  },
+  {
+   "id": "AC7",
+   "story": "US4",
+   "loai": "thuong",
+   "noi_dung": "Khi người em ghi đã thu đủ tiền mặt của một phòng ở dãy thứ hai, nếu lưu thành công, thì chủ trọ thấy phòng đó đã đóng",
+   "trich": "nó trông dãy thứ hai và thu tiền mặt ở đó"
+  },
+  {
+   "id": "AC8",
+   "story": "US5",
+   "loai": "thuong",
+   "noi_dung": "Khi chủ trọ xem tình hình thu tiền tháng, nếu còn phòng chưa được ghi đã đóng, thì chủ trọ thấy danh sách đúng các phòng đó",
+   "trich": "Lúc theo dõi ai đóng rồi cũng cực"
+  },
+  {
+   "id": "AC9",
+   "story": "US5",
+   "loai": "thuong",
+   "noi_dung": "Khi chủ trọ ghi một khoản chuyển khoản đủ tiền cho một phòng, nếu lưu thành công, thì phòng đó không còn trong danh sách chưa đóng",
+   "trich": "gần một nửa khách chuyển khoản"
+  },
+  {
+   "id": "AC10",
+   "story": "US6",
+   "loai": "thuong",
+   "noi_dung": "Khi đã quá ngày 10, nếu phòng không thuộc nhóm được đóng trễ và chưa đóng, thì số phải thu thêm 50.000 đồng tiền phạt",
+   "trich": "quá ngày 10 thì phạt 50.000 đồng"
+  },
+  {
+   "id": "AC11",
+   "story": "US6",
+   "loai": "bien",
+   "noi_dung": "Khi đang là ngày 10, nếu phòng chưa đóng, thì phòng đó chưa bị tính phạt",
+   "trich": "quá ngày 10 thì phạt 50.000 đồng"
+  },
+  {
+   "id": "AC12",
+   "story": "US6",
+   "loai": "bien",
+   "noi_dung": "Khi đang là ngày 17, nếu phòng công nhân được đóng trễ chưa đóng, thì phòng đó không bị tính phạt",
+   "trich": "cho đóng trễ đến ngày 17, không phạt"
+  },
+  {
+   "id": "AC13",
+   "story": "US7",
+   "loai": "thuong",
+   "noi_dung": "Khi chủ trọ sửa đơn giá, nếu lưu thành công, thì đơn giá mới được ghi nhận",
+   "trich": "không muốn nó sửa được giá"
+  },
+  {
+   "id": "AC14",
+   "story": "US7",
+   "loai": "loi",
+   "noi_dung": "Khi người em tìm cách sửa giá, nếu đang dùng quyền của người em, thì giá không thay đổi",
+   "trich": "không muốn nó sửa được giá"
+  },
+  {
+   "id": "AC15",
+   "story": "US7",
+   "loai": "loi",
+   "noi_dung": "Khi người em tìm cách xoá một khoản đã thu, nếu đang dùng quyền của người em, thì khoản đó vẫn còn nguyên",
+   "trich": "hay xóa khoản đã thu"
+  }
+ ],
+ "cau_hoi": [
+  {
+   "story": "US1",
+   "loai": "thuong",
+   "cau": "Tiền thuê của từng phòng là bao nhiêu, và nước có cách tính nào khác theo người vào, ra trong tháng không?"
+  },
+  {
+   "story": "US1",
+   "loai": "loi",
+   "cau": "Nhập chỉ số mới nhỏ hơn chỉ số cũ, hoặc bỏ trống, thì app xử lý thế nào (kể cả khi thay công tơ)?"
+  },
+  {
+   "story": "US2",
+   "loai": "bien",
+   "cau": "Số ngày ở chia cho 30 ngày hay số ngày thực của tháng? Nước, rác, wifi tháng đầu có chia theo ngày không? Khách dọn đi giữa tháng tính thế nào?"
+  },
+  {
+   "story": "US2",
+   "loai": "loi",
+   "cau": "Quên ghi số điện lúc nhận phòng thì xử lý thế nào?"
+  },
+  {
+   "story": "US3",
+   "loai": "loi",
+   "cau": "Gửi phiếu rồi mới phát hiện sai số điện thì sửa và gửi lại, hay cộng trừ vào tháng sau?"
+  },
+  {
+   "story": "US3",
+   "loai": "bien",
+   "cau": "Phiếu gửi qua đâu, phòng trống có cần phiếu không, và có cần ghi sẵn nội dung chuyển khoản kèm số phòng không?"
+  },
+  {
+   "story": "US4",
+   "loai": "bien",
+   "cau": "Khách đóng thiếu thì ghi thế nào, phần còn lại có bị phạt không?"
+  },
+  {
+   "story": "US4",
+   "loai": "loi",
+   "cau": "Người em ghi nhầm khoản thu thì sửa bằng cách nào? Người em có được xem dãy thứ nhất không?"
+  },
+  {
+   "story": "US5",
+   "loai": "loi",
+   "cau": "Khoản chuyển khoản ghi thiếu số phòng thì app cần giúp dò đến mức nào?"
+  },
+  {
+   "story": "US5",
+   "loai": "bien",
+   "cau": "Khách đóng dư hoặc ghi trùng một khoản thì xử lý thế nào?"
+  },
+  {
+   "story": "US6",
+   "loai": "loi",
+   "cau": "Phòng công nhân quá ngày 17 chưa đóng có bị phạt 50.000 đồng không? Tiền phạt thu một lần hay cộng thêm theo thời gian?"
+  },
+  {
+   "story": "US7",
+   "loai": "bien",
+   "cau": "Chủ trọ có được xoá khoản đã thu không, và đổi giá có áp dụng cho phiếu đã gửi không?"
+  }
+ ],
+ "khong_ap_dung": [],
+ "bi_chuyen": 0,
+ "chua_xet": [],
+ "khach_da_noi": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F10",
+  "F11"
+ ],
+ "giay": 199
+}
